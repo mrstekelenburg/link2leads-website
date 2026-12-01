@@ -5361,8 +5361,8 @@ window.L2L_I18N_DATA = {
 "Hoe wij dit doen": {
 "en": "How we do this"
 },
-"Wij versturen namens klanten dagelijks duizenden mails en hebben een formeel privacyverzoek in een lopende campagne van begin tot eind afgehandeld. Wat daaruit als vaste werkwijze is overgebleven: herkomst per lead vastleggen, een suppressielijst over alle campagnes heen, elk verzoek binnen een werkdag afhandelen met verwijdering en onderdrukking, en de klant meteen informeren in plaats van het stil oplossen.": {
-"en": "On behalf of clients we send thousands of emails a day, and we have handled a formal privacy request in a running campaign from start to finish. What has remained from that as a fixed way of working: recording the origin per lead, a suppression list across all campaigns, handling every request within one working day with deletion and suppression, and informing the client straight away instead of resolving it quietly."
+"Wij versturen namens klanten dagelijks duizenden mails en hebben een formeel privacyverzoek in een lopende campagne van begin tot eind afgehandeld. Wat daaruit als vaste werkwijze is overgebleven: herkomst per lead vastleggen, een suppressielijst over alle campagnes heen, elk verzoek afhandelen met verwijdering en onderdrukking, en de klant meteen informeren in plaats van het stil oplossen.": {
+"en": "On behalf of clients we send thousands of emails a day, and we have handled a formal privacy request in a running campaign from start to finish. What has remained from that as a fixed way of working: recording the origin per lead, a suppression list across all campaigns, handling every request with deletion and suppression, and informing the client straight away instead of resolving it quietly."
 },
 "Disclaimer": {
 "en": "Disclaimer"
@@ -8523,8 +8523,8 @@ window.L2L_I18N_DATA = {
 "Een verzoek kun je sturen naar": {
 "en": "You can send a request to"
 },
-". Wij reageren binnen een werkdag en handelen het uiterlijk binnen een maand volledig af. Je kunt ook altijd een klacht indienen bij de Autoriteit Persoonsgegevens.": {
-"en": ". We respond within one working day and settle it in full within one month at the latest. You can also always file a complaint with the Dutch Data Protection Authority."
+". Wij handelen het uiterlijk binnen een maand volledig af. Je kunt ook altijd een klacht indienen bij de Autoriteit Persoonsgegevens.": {
+"en": ". We settle it in full within one month at the latest. You can also always file a complaint with the Dutch Data Protection Authority."
 },
 "Tien aanbieders naast elkaar op prijs, kanaal, contractvolume en verifieerbaarheid. Inclusief onze eigen concurrenten, met bron en controledatum bij elke claim.": {
 "en": "Ten providers side by side on price, channel, contract volume and verifiability. Including our own competitors, with a source and check date on every claim."
@@ -13818,8 +13818,8 @@ window.L2L_I18N_DATA = {
 "Bij direct marketing is het recht van bezwaar absoluut, artikel 21 lid 2 en 3 AVG. Vraag je ons om je niet meer te benaderen of je gegevens te verwijderen, dan stoppen wij direct en zonder afweging en komt je adres op een blokkeerlijst die voor al onze campagnes en leveringen geldt. Laat je alleen weten dat een aanbod niet relevant is, dan stopt die afzender met mailen.": {
 "en": "For direct marketing the right to object is absolute, Article 21(2) and (3) GDPR. If you ask us to stop contacting you or to delete your data, we stop immediately and without any balancing, and your address goes on a blocklist that applies to all our campaigns and deliveries. If you only let us know that an offer is not relevant, that sender stops emailing you."
 },
-"Wij reageren binnen een werkdag en handelen een verzoek uiterlijk binnen een maand volledig af. Ben je het niet met ons eens, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens.": {
-"en": "We respond within one working day and fully handle a request within one month at the latest. If you disagree with us, you can file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens)."
+"Wij handelen een verzoek uiterlijk binnen een maand volledig af. Ben je het niet met ons eens, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens.": {
+"en": "We fully handle a request within one month at the latest. If you disagree with us, you can file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens)."
 },
 "Cookies en bronvermelding": {
 "en": "Cookies and source tracking"
