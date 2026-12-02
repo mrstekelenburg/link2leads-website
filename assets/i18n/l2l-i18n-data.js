@@ -13853,5 +13853,14 @@ window.L2L_I18N_DATA = {
 },
 "Laatst bijgewerkt: 26 november 2026": {
 "en": "Last updated: 26 November 2026"
+},
+"Liever niet zelf uitzoeken?": {
+"en": "Rather not figure this out yourself?"
+},
+"Wij draaien e-mailcampagnes voor Nederlandse B2B-bedrijven, met deze checklist als vaste basis. In een gratis fitcheck van 30 minuten kijken we of het voor jouw markt werkt.": {
+"en": "We run email campaigns for Dutch B2B companies, with this checklist as the standard. In a free 30-minute fit check we look at whether it works for your market."
+},
+"Plan de gratis fitcheck": {
+"en": "Book the free fit check"
 }
 };
