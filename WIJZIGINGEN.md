@@ -1,3 +1,7 @@
+**2 december 2026: fitcheck-blok in artikel over koude e-mail**
+- `kennis/mag-koude-email-nederland.html`: nieuw blok "Liever niet zelf uitzoeken?" met knop "Plan de gratis fitcheck" (naar `/#plan`), direct boven "Hoe wij dit doen".
+- Engels in `assets/i18n/l2l-i18n-data.js`, pagina op `l2l-i18n.js?v=86`. Zelfde op link2leads.co.
+
 **26 november 2026: privacyverklaring herschreven en cookiemelding**
 - `privacy.html` herschreven na de AVG-doorlichting: bronnen, geen privé-adressen, geen eenmanszaken en vof's, samenvatting van de belangenafweging, onze rol als verwerker bij klantcampagnes, ontvangers in categorieën met doorgifte buiten de EER, persoonlijke pagina's, bewaartermijnen voor gesprekken en boekingen, volledige lijst met rechten en een eigen sectie Cookies (`/privacy#cookies`) met knop om de keuze te wijzigen.
 - `assets/tracking.js`: Google Analytics en de Meta Pixel laden pas na akkoord in een cookiemelding (Akkoord / Alleen noodzakelijk, even zwaar). Keuze 12 maanden in `localStorage` onder `l2l_consent`. `l2lCookies()` opent de melding opnieuw. Vercel Analytics (cookieloos) en het vastleggen van de bron blijven altijd aan. Melding volgt de taal van de pagina.
