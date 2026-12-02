@@ -1,6 +1,6 @@
 # Link2Leads, volledige tekst van alle kennispagina's
 
-Laatst bijgewerkt: 25 november 2026. Samenvatting en bedrijfsgegevens: https://www.link2leads.nl/llms.txt
+Laatst bijgewerkt: 2 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2leads.nl/llms.txt
 Alle cijfers komen uit campagnes die Link2Leads namens klanten draait, gemeten op 2 september 2026.
 
 
@@ -2563,6 +2563,12 @@ Wat je dan binnen een dag moet kunnen:
 - Beperkt aantal berichten per ontvanger
 - Bewaartermijn voor leaddata vastgelegd
 - Een vaste werkwijze voor als er een verzoek binnenkomt
+
+## Liever niet zelf uitzoeken?
+
+Wij draaien e-mailcampagnes voor Nederlandse B2B-bedrijven, met deze checklist als vaste basis. In een gratis fitcheck van 30 minuten kijken we of het voor jouw markt werkt.
+
+Plan de gratis fitcheck
 
 ## Hoe wij dit doen
 
