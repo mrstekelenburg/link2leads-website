@@ -1,5 +1,26 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"“Ik ben de hele dag druk met opvolgen, en dat is precies de bedoeling van de samenwerking. Sterke copy, echt verstand van e-mailmarketing.”": {
+"en": "“I'm busy following up all day, and that's exactly the point of the collaboration. Strong copy, real expertise in email marketing.”"
+},
+"Case study · Aanvragen voor de bouw · drie campagnes": {
+"en": "Case study · Leads for construction · three campaigns"
+},
+"CrudenVision helpt dakdekkers en aannemers aan een vaste stroom aanvragen. Die bedrijven waren vaak afhankelijk van via-via of platforms zoals Werkspot. We schreven korte mails vanuit Rafael zelf, met een concreet voorbeeld van een dakdekker en een vraag waarop ja of nee genoeg is. Na elke ronde hebben we de lijst verder aangescherpt.": {
+"en": "CrudenVision helps roofers and contractors get a steady flow of requests. Those firms often relied on word of mouth or platforms like Werkspot. We wrote short emails from Rafael himself, with a concrete roofer example and a question a simple yes or no could answer. After every round we sharpened the list further."
+},
+"Case study · Isolatie · Nederland en België": {
+"en": "Case study · Insulation · Netherlands and Belgium"
+},
+"VIP Isolutions levert ultradunne isolatie. Het product is minder bekend dan standaard isolatie en vraagt dus meer uitleg. We zetten twee campagnes op: één voor bouwbedrijven en renovatie, één alleen voor architecten. Elke opvolgmail ging in op één bezwaar dat ze vaak horen.": {
+"en": "VIP Isolutions supplies ultra-thin insulation. The product is less known than standard insulation, so it needs more explaining. We set up two campaigns: one for builders and renovation, one only for architects. Each follow-up email tackled one objection they hear often."
+},
+"Case study · Prefab dakgoten · Nederland en Vlaanderen": {
+"en": "Case study · Prefab gutters · Netherlands and Flanders"
+},
+"QuickGoot maakt prefab dakgoten en wilde meer dakdekkers en aannemers bereiken. We maakten een lijst met alleen persoonlijke adressen van dakdekkers en aannemers, en schreven korte mails over één product.": {
+"en": "QuickGoot makes prefab gutters and wanted to reach more roofers and contractors. We built a list of only personal addresses of roofers and contractors, and wrote short emails about one product."
+},
 "“De leads zijn van goede kwaliteit en je hebt hier zelf zeggenschap over.”": {
 "en": "“The leads are good quality and you keep control over them yourself.”"
 },
