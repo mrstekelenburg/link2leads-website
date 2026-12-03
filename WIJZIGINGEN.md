@@ -1,3 +1,12 @@
+**3 december 2026: homepage rustiger en visueler**
+- Bewijsblok onder de hero: klantlogo's, 4,8 op Google, 1.500.000+ mails, garantie, "Ruim 100 bedrijven geholpen" met logobalk.
+- Blauwe garantieband "Gegarandeerd resultaat, anders werken we gratis door" met penstreep.
+- "Dit gaan we voor je doen": vier stappen met bewegende, donkere visuals.
+- Cases als tegels met popup: Nafite, MIJU, L2L, CrudenVision, VIP Isolutions, QuickGoot (met akkoord van de klanten). Google-logo en sterren per tegel.
+- Reviews: alle Google-reviews met tekst letterlijk, 4,8 op basis van 16 reviews (ook in de structured data), lange reviews met "Lees de hele review".
+- Carrousels voor reviews, inbox en vergelijking; prijzen na de reviews; FAQ ingekort met "Toon alle vragen"; footer vernieuwd.
+- Engels in `assets/i18n/l2l-i18n-data.js`, pagina op `l2l-i18n.js?v=100`.
+
 **2 december 2026: fitcheck-blok in artikel over koude e-mail**
 - `kennis/mag-koude-email-nederland.html`: nieuw blok "Liever niet zelf uitzoeken?" met knop "Plan de gratis fitcheck" (naar `/#plan`), direct boven "Hoe wij dit doen".
 - Engels in `assets/i18n/l2l-i18n-data.js`, pagina op `l2l-i18n.js?v=86`. Zelfde op link2leads.co.
