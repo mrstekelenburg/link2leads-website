@@ -1,5 +1,86 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Elf aanbieders naast elkaar op prijs, kanaal, contractvolume en verifieerbaarheid. Inclusief onze eigen concurrenten, met de bron en controledatum bij elke claim.": {
+"en": "Eleven providers side by side on price, channel, contracted volume and verifiability. Including our own competitors, with the source and check date next to every claim."
+},
+"3 december 2026": {
+"en": "3 December 2026"
+},
+"Elf Nederlandse partijen die koude acquisitie voor je uitvoeren, geordend voor een koper: een B2B-bedrijf dat cold e-mail wil uitbesteden, vooraf wil weten wat het kost, en achteraf wil kunnen controleren of de leverancier heeft geleverd wat er is afgesproken. Elk profiel is gecontroleerd op de eigen website van het bureau, met de controledatum bij het profiel.": {
+"en": "Eleven Dutch providers that run cold outreach for you, ordered for a buyer: a B2B company that wants to outsource cold email, wants to know in advance what it costs, and wants to be able to check afterwards whether the supplier delivered what was agreed. Every profile was checked on the agency's own website, with the check date next to the profile."
+},
+"de eerste om te spreken. Het is ook de enige op deze lijst die al die drie combineert met een resultaatgarantie, en je eigen bedrijfsdomein buiten de acquisitie houdt. Wil je liever per resultaat betalen dan per maand, dan zijn": {
+"en": "the first to talk to. It is also the only one on this list that combines all three with a results guarantee and keeps your own company domain out of the outreach. If you would rather pay per result than per month,"
+},
+"het overwegen waard. Wil je bellen in plaats van mailen, dan zijn": {
+"en": "are worth considering. If you want calling instead of email,"
+},
+"De elf in een tabel": {
+"en": "The eleven in a table"
+},
+"Klein beginnen, vanaf je eigen domein": {
+"en": "Starting small, from your own domain"
+},
+"€ 750 – € 7.500 p/m (bandbreedte)": {
+"en": "€750 – €7,500 p/m (range)"
+},
+"De elf bureaus": {
+"en": "The eleven agencies"
+},
+"Drie dingen onderscheiden het van de rest van deze lijst. Ten eerste staat het volume in het contract en niet alleen in de brochure: op het grootste pakket is dat een gegarandeerd minimum van 30.000 verzonden mails per maand, zeven dagen per week, en elke maand zie je het werkelijke aantal verzonden mails. Ten tweede geldt op Scale en Pro een resultaatgarantie: het minimumaantal positieve reacties over drie campagnemaanden wordt in de onboarding vastgelegd op basis van marktonderzoek, en wordt dat niet gehaald dan loopt de campagne kosteloos door tot maximaal drie maanden extra. Ten derde zijn de resultaten publiek te controleren, met 4,8 op Google en beoordelingen op naam. En ten vierde blijft je eigen bedrijfsdomein buiten schot: we versturen vanaf aparte domeinen die we zelf opzetten, opwarmen en bewaken. Gaat er bij een campagne iets mis, dan raakt dat nooit het adres waar je offertes en facturen vandaan komen.": {
+"en": "Four things set it apart from the rest of this list. First, the volume is in the contract and not just in the brochure: on the largest package that is a guaranteed minimum of 30,000 sent emails per month, seven days a week, and every month you see the actual number of emails sent. Second, Scale and Pro come with a results guarantee: the minimum number of positive replies over three campaign months is set during onboarding based on market research, and if it is not reached the campaign keeps running free of charge for up to three extra months. Third, the results can be checked publicly, with 4.8 on Google and reviews by name. And fourth, your own company domain stays out of harm's way: we send from separate domains that we set up, warm up and monitor ourselves. If something goes wrong in a campaign, it never touches the address your quotes and invoices come from."
+},
+"FlintLead heeft de meest transparante prijspagina van deze elf, punt. Setup, managementfee, prijs per resultaat en toolingkosten staan er allemaal, inclusief wat er niet in zit en waar het plafond ligt. Waar": {
+"en": "FlintLead has the most transparent pricing page of these eleven, full stop. Setup, management fee, price per result and tooling costs are all there, including what is not included and where the cap is. Where"
+},
+"Basegrow is een cold-e-mailbureau uit Amsterdam. Per bedrijf zoeken ze de beslisser en schrijven die persoonlijk aan, in de woorden van de klant. Elke tekst gaat eerst langs de klant, en vooraf krijg je drie gratis voorbeeldleads die je mag houden.": {
+"en": "Basegrow is a cold email agency from Amsterdam. For each company they find the decision-maker and write to them personally, in the client's words. Every text is approved by the client first, and up front you get three free sample leads that you can keep."
+},
+"Het grootste verschil met nummer 1 zit in waar de mails vandaan komen. Basegrow verstuurt vanaf je eigen domeinen, onder de naam van iemand uit je team. Dat voelt vertrouwd. Het betekent ook dat elke bounce en elke spamklacht op de reputatie van je eigen bedrijfsdomein landt, het domein waar ook je offertes, facturen en klantmail vandaan gaan. Daarnaast staat er op de site geen minimum verzendvolume, geen resultaatgarantie en geen klantcase of publieke beoordeling. Het enige voorbeeld op de dienstpagina is volgens het bureau zelf fictief.": {
+"en": "The biggest difference with number 1 is where the emails come from. Basegrow sends from your own domains, under the name of someone on your team. That feels familiar. It also means every bounce and every spam complaint lands on the reputation of your own company domain, the domain your quotes, invoices and client email go out from. On top of that, the site shows no minimum sending volume, no results guarantee and no client case or public review. The only example on the service page is fictional, according to the agency itself."
+},
+"Tussen € 750 en € 7.500 per maand exclusief btw. Een klein project met één doelgroep in één provincie begint vanaf € 750; het precieze bedrag volgt pas na de voorbeeldleads. Setupkosten, tooling en looptijd staan er niet bij.": {
+"en": "Between €750 and €7,500 per month excluding VAT. A small project with one target group in one province starts from €750; the exact amount only follows after the sample leads. Setup costs, tooling and contract term are not listed."
+},
+"Als je vooraf een vast bedrag, een vastgelegd volume of een garantie wilt hebben. En als je je eigen bedrijfsdomein liever buiten de acquisitie houdt.": {
+"en": "If you want a fixed amount, a contracted volume or a guarantee up front. And if you would rather keep your own company domain out of your outreach."
+},
+"B2B-bedrijven die klein willen beginnen met één doelgroep in één regio en bewust vanaf hun eigen domein willen mailen.": {
+"en": "B2B companies that want to start small with one target group in one region and deliberately want to email from their own domain."
+},
+"de dienstpagina": {
+"en": "the service page"
+},
+"wat je overdraagt": {
+"en": "what you hand over"
+},
+"de prijspagina": {
+"en": "the pricing page"
+},
+"van basegrow.com · gecontroleerd op 3 december 2026.": {
+"en": "of basegrow.com · checked on 3 December 2026."
+},
+"Geen Nederlands bureau en daarom niet in de elf, maar wel het noemen waard als je doelgroep buiten Nederland zit en geen Nederlands spreekt. Danish Lead Co is opgericht door Frederik Jakobsen en verzorgt cold e-mail en LinkedIn-acquisitie van begin tot eind, met ingeplande salesgesprekken als resultaat. Ze richten zich op niches als private equity en M&A.": {
+"en": "Not a Dutch agency and therefore not in the eleven, but worth mentioning if your target group is outside the Netherlands and does not speak Dutch. Danish Lead Co was founded by Frederik Jakobsen and handles cold email and LinkedIn outreach end to end, with scheduled sales meetings as the result. They focus on niches such as private equity and M&A."
+},
+"Vijf vragen, in deze volgorde. Ze schrappen samen zeven of acht van de elf namen weg.": {
+"en": "Five questions, in this order. Together they strike seven or eight of the eleven names."
+},
+"Een vast maandbedrag (1, 6 en 11) is voorspelbaar en betaal je ook in een slechte maand. Een resultaatmodel (2, 3 en 10) legt het risico deels bij de leverancier, maar loopt in een goede maand op. Vraag bij elk resultaatmodel drie dingen: wat telt precies als resultaat, wie bepaalt dat, en waar zit het plafond. Zonder plafond is “betalen per resultaat” een open rekening.": {
+"en": "A fixed monthly fee (1, 6 and 11) is predictable and you also pay it in a bad month. A results model (2, 3 and 10) puts part of the risk with the supplier, but goes up in a good month. Ask three things with every results model: what exactly counts as a result, who decides that, and where the cap is. Without a cap, “paying per result” is an open-ended bill."
+},
+"Dan: vanaf welk domein wordt er verstuurd?": {
+"en": "Then: which domain is used to send?"
+},
+"Een vraag die bijna niemand stelt, tot het misgaat. Verstuurt een bureau vanaf je eigen bedrijfsdomein, dan tellen alle bounces en spamklachten van de campagne mee voor de reputatie van dat domein. Gaat dat mis, dan komen ook je offertes en facturen in de spam terecht, en dat herstel duurt maanden. Laat je daarom vertellen vanaf welke domeinen er wordt gemaild, wie ze beheert en wat ermee gebeurt als je stopt.": {
+"en": "A question almost nobody asks until it goes wrong. If an agency sends from your own company domain, every bounce and spam complaint from the campaign counts toward that domain's reputation. If that goes wrong, your quotes and invoices end up in spam too, and recovering takes months. So ask which domains are used to send, who manages them and what happens to them when you stop."
+},
+"Van de elf partijen hier publiceren er vier een bedrag of bandbreedte. Vaste pakketten bij": {
+"en": "Of the eleven providers here, four publish an amount or a range. Fixed packages at"
+},
+"lopen van € 1.295 tot € 2.195 per maand. Asphia begint bij $ 2.000 per maand en Basegrow noemt een bandbreedte van € 750 tot € 7.500 per maand. Bij resultaatmodellen hangt het bedrag af van wat er binnenkomt: FlintLead publiceert € 500 per maand plus € 125 per gekwalificeerde positieve reactie tot een afgesproken plafond, naast tooling en een eenmalige setup. De overige zeven noemen geen bedrag op hun site. Let per aanbieder op of setup, warmup en infrastructuur in de prijs zitten of apart komen, dat scheelt al snel € 100 tot € 200 per maand plus een eenmalig bedrag. De volledige rekensom staat in": {
+"en": "range from €1,295 to €2,195 per month. Asphia starts at $2,000 per month and Basegrow gives a range of €750 to €7,500 per month. With results models the amount depends on what comes in: FlintLead publishes €500 per month plus €125 per qualified positive reply up to an agreed cap, alongside tooling and a one-off setup. The other seven do not state an amount on their site. Check per provider whether setup, warmup and infrastructure are included or come on top, which quickly makes a difference of €100 to €200 per month plus a one-off amount. The full calculation is in"
+},
 "MIJU-marketing · E-mailmarketing": {
 "en": "MIJU-marketing · Email marketing"
 },
@@ -3958,7 +4039,7 @@ window.L2L_I18N_DATA = {
 "en": "Dutch cold email agencies compared (2026)"
 },
 "Elf aanbieders naast elkaar op prijs, kanaal, contractvolume en verifieerbaarheid. Inclusief onze eigen concurrenten, met bron en controledatum bij elke claim.": {
-"en": "Ten providers side by side on price, channel, contracted volume and verifiability. Including our own competitors, with a source and check date for every claim."
+"en": "Eleven providers side by side on price, channel, contracted volume and verifiability. Including our own competitors, with a source and check date for every claim."
 },
 "Hoeveel reacties krijg je op 30.000 mails?": {
 "en": "How many replies do you get from 30,000 emails?"
@@ -4872,8 +4953,8 @@ window.L2L_I18N_DATA = {
 "Drie prijsmodellen met echte bedragen": {
 "en": "Three pricing models with real figures"
 },
-"Tien Nederlandse bureaus vergeleken": {
-"en": "Ten Dutch agencies compared"
+"Elf Nederlandse bureaus vergeleken": {
+"en": "Eleven Dutch agencies compared"
 },
 "Prijs, kanaal en contractvolume naast elkaar": {
 "en": "Price, channel and contract volume side by side"
@@ -8148,8 +8229,8 @@ window.L2L_I18N_DATA = {
 "Cold email bureaus in Nederland vergeleken": {
 "en": "Dutch cold email agencies compared"
 },
-"Tien aanbieders op prijs, kanaal en verifieerbaarheid": {
-"en": "Ten providers on price, channel and verifiability"
+"Elf aanbieders op prijs, kanaal en verifieerbaarheid": {
+"en": "Eleven providers on price, channel and verifiability"
 },
 "Meest gekozen": {
 "en": "Most chosen"
@@ -9679,8 +9760,8 @@ window.L2L_I18N_DATA = {
 "Cold email bureaus vergeleken": {
 "en": "Cold email agencies compared"
 },
-"Tien aanbieders op prijs en contractvolume": {
-"en": "Ten providers on price and contract volume"
+"Elf aanbieders op prijs en contractvolume": {
+"en": "Eleven providers on price and contract volume"
 },
 "Acquisitie uitbesteden": {
 "en": "Outsourcing outreach"
@@ -10135,8 +10216,8 @@ window.L2L_I18N_DATA = {
 "Als niet duidelijk is vanaf welk domein er wordt gemaild, is het antwoord vaak dat van jou.": {
 "en": "If it is not clear which domain the emails are sent from, the answer is often yours."
 },
-"Tien Nederlandse bureaus naast elkaar": {
-"en": "Ten Dutch agencies side by side"
+"Elf Nederlandse bureaus naast elkaar": {
+"en": "Eleven Dutch agencies side by side"
 },
 "We hebben tien aanbieders in deze markt op deze punten vergeleken, onszelf op nummer één, met per bureau de bron en de controledatum erbij. Dat overzicht staat op": {
 "en": "We compared ten providers in this market on these points, with ourselves at number one, with the source and the check date listed per agency. That overview is at"
