@@ -1,5 +1,8 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"ondernemers": {
+"en": "entrepreneurs"
+},
 "salesafspraken.": {
 "en": "sales meetings."
 },
