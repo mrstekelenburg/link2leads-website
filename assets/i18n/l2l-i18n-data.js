@@ -1,5 +1,11 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"1 nieuw": {
+"en": "1 new"
+},
+"Doorgestuurd naar jouw mailbox": {
+"en": "Forwarded to your inbox"
+},
 "Google review": {
 "en": "Google review"
 },
