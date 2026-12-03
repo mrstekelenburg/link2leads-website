@@ -1,5 +1,35 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"bedrijven geholpen": {
+"en": "companies helped"
+},
+"Gegarandeerd resultaat, anders werken we gratis door": {
+"en": "Guaranteed results, or we keep working for free"
+},
+"Halen we het afgesproken aantal positieve reacties niet binnen drie maanden? Dan werken we gratis door. Jij loopt geen risico.": {
+"en": "Don't hit the agreed number of positive replies within three months? Then we keep working for free. You take no risk."
+},
+"Bij Scale en Pro, vastgelegd in je contract.": {
+"en": "With Scale and Pro, set out in your contract."
+},
+"Dit gaan we": {
+"en": "This is what we"
+},
+"voor je doen": {
+"en": "do for you"
+},
+"pipeline in 90 dagen": {
+"en": "pipeline in 90 days"
+},
+"positieve reacties in 14 dagen": {
+"en": "positive replies in 14 days"
+},
+"afspraken in acht weken": {
+"en": "meetings in eight weeks"
+},
+"Bekijk de case +": {
+"en": "View the case +"
+},
 "Met Scale en Pro leggen we een minimum vast in je contract. Halen we dat niet binnen drie maanden, dan werken we kosteloos door.": {
 "en": "With Scale and Pro we put a minimum in your contract. If we don't hit it within three months, we keep working at no extra cost."
 },

@@ -2757,7 +2757,20 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 </script>
 <!-- CLIENT LOGO MARQUEE -->
 <section class="logo-marquee-section">
-<div class="logo-marquee-label">Bedrijven die we al hebben geholpen</div>
+<style>
+.logo-marquee-section{padding-top:26px!important;padding-bottom:30px!important}
+.lp-proof{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:0 auto 10px;position:relative;z-index:2}
+.lp-faces{display:flex}
+.lp-faces img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #08090C;margin-left:-10px}
+.lp-faces img:first-child{margin-left:0}
+.lp-score{font-size:15px;color:rgba(240,239,237,.72)}
+.lp-score b{color:#fff;font-size:17px;font-weight:800;margin-right:4px}
+.lp-score .lp-st{color:#FBBC05;letter-spacing:1px;margin-right:6px}
+.logo-marquee-label.lp-label{display:block!important;text-align:center;font-size:16px;color:rgba(240,239,237,.72);margin:0 0 18px;position:relative;z-index:2}
+.lp-label b{color:#fff;font-weight:800}
+</style>
+<a class="lp-proof" href="#reviews" style="text-decoration:none"><span class="lp-faces" aria-hidden="true"><img src="/assets/img/logos/remorec-4ad61e9f.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/miju-marketing-b202cb1e.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/crudenvision-0b21aab9.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/rollecate-054d0755.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/micfil-05513fdc.webp" alt="" width="38" height="38" loading="lazy"/></span><span class="lp-score"><b>4,8</b><span class="lp-st" aria-hidden="true">★★★★★</span>Google Reviews</span></a>
+<div class="logo-marquee-label lp-label"><b>100+</b> bedrijven geholpen</div>
 <div class="logo-marquee-outer">
 <div class="logo-marquee-track">
 <div class="logo-item">
@@ -2978,6 +2991,7 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 .bb-stats span{font-size:14px;color:rgba(255,255,255,.75)}
 .bb-cta{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#1F55C4;font-weight:700;font-size:17px;padding:16px 28px;border-radius:12px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.2);transition:transform .2s ease}
 .bb-cta:hover{transform:translateY(-2px);color:#1F55C4}
+.bb .bb-small{margin-top:10px;font-size:14px;color:rgba(255,255,255,.7)}
 .bb .g-badge{margin-top:18px;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:#fff}
 @media(max-width:760px){.bb{padding:44px 22px}.bb-stats{gap:18px 30px}.bb-stats b{font-size:26px}}
 .g-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:100px;border:1px solid var(--border);background:rgba(255,255,255,.04);font-size:14px;color:rgba(255,255,255,.8);text-decoration:none}
@@ -2986,9 +3000,10 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 .g-badge .gb-g{flex:none}
 </style>
 <div class="bb">
-<h2 id="bb-h">Garantie op positieve reacties</h2>
-<p>Met Scale en Pro leggen we een minimum vast in je contract. Halen we dat niet binnen drie maanden, dan werken we kosteloos door.</p>
-<div class="bb-stats"><div><b>4,8</b><span>op Google</span></div><div><b>1.500.000+</b><span>mails verstuurd</span></div><div><b>Week 3</b><span>live met je campagne</span></div></div>
+<h2 id="bb-h">Gegarandeerd resultaat, anders werken we gratis door</h2>
+<p>Halen we het afgesproken aantal positieve reacties niet binnen drie maanden? Dan werken we gratis door. Jij loopt geen risico.</p>
+<p class="bb-small">Bij Scale en Pro, vastgelegd in je contract.</p>
+<div class="bb-stats"><div><b>100+</b><span>bedrijven geholpen</span></div><div><b>1.500.000+</b><span>mails verstuurd</span></div><div><b>4,8</b><span>op Google</span></div></div>
 <a class="bb-cta" href="/book" onclick="if(window.l2lTrack)l2lTrack('band_fitcheck_click');">Plan je gratis fitcheck<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <div><a class="g-badge" href="#reviews" aria-label="4,8 van 5 sterren op Google Reviews"><svg class="gb-g" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg><b>4,8</b><span class="gb-stars" aria-hidden="true">★★★★★</span><span>op Google</span></a></div>
 </div>
@@ -3038,7 +3053,7 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
     .blk-head h3{margin:0 !important;font-size:18px !important;}
     @media(max-width:900px){.s4-grid{grid-template-columns:1fr;}}
     /* Visual per stap */
-    .s4v{margin:0 0 20px;padding:14px;border-radius:14px;background:rgba(0,0,0,.28);border:1px solid var(--border);display:flex;flex-direction:column;gap:8px;min-height:132px;box-sizing:border-box}
+    .s4v{margin:20px 0 0;padding:14px;border-radius:14px;background:rgba(0,0,0,.28);border:1px solid var(--border);display:flex;flex-direction:column;gap:8px;min-height:132px;box-sizing:border-box}
     .s4v-cap{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:600;letter-spacing:.2px;color:var(--muted);padding:0 2px}
     .s4v-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);font-size:13.5px;font-weight:600;color:rgba(255,255,255,.9)}
     .s4v-row small{display:block;font-size:12px;font-weight:500;color:var(--muted)}
@@ -3079,28 +3094,28 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
     @keyframes s4glow{0%,100%{box-shadow:0 0 10px rgba(47,111,237,.3)}50%{box-shadow:0 0 26px rgba(47,111,237,.75)}}
   </style>
 <div class="steps4-inner">
-<h2 class="steps4-h">Van lijst naar <span class="blue">gesprek</span>, in vier stappen</h2>
+<h2 class="steps4-h">Dit gaan we <span class="blue">voor je doen</span></h2>
 <style>.s4-grid .blk-card .blk-p{margin:0;font-size:15px;line-height:1.65;color:rgba(255,255,255,.72);}</style>
 <div class="blk-grid s4-grid reveal">
 <div class="blk-card">
-<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>Leadlijst ter goedkeuring</span></div><div class="s4v-row"><div>Installatiebedrijf, Utrecht<small>Directeur</small></div><div class="s4v-yn"><span class="on">Ja</span><span>Nee</span></div></div><div class="s4v-row"><div>Groothandel, Zwolle<small>Commercieel directeur</small></div><div class="s4v-yn"><span>Ja</span><span class="off">Nee</span></div></div></div>
 <div class="blk-head"><span class="blk-num">1</span><h3>We vinden jouw ideale klanten</h3></div>
 <p class="blk-p">Binnen vijf werkdagen staat je lijst klaar. Jij zegt per bedrijf Ja of Nee.</p>
+<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>Leadlijst ter goedkeuring</span></div><div class="s4v-row"><div>Installatiebedrijf, Utrecht<small>Directeur</small></div><div class="s4v-yn"><span class="on">Ja</span><span>Nee</span></div></div><div class="s4v-row"><div>Groothandel, Zwolle<small>Commercieel directeur</small></div><div class="s4v-yn"><span>Ja</span><span class="off">Nee</span></div></div></div>
 </div>
 <div class="blk-card">
-<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>Mail 1 ter goedkeuring</span></div><div class="s4v-line" style="width:92%"></div><div class="s4v-line" style="width:74%"></div><span class="s4v-btn">Goedkeuren</span><div class="s4v-cap" style="margin-top:4px"><span>Domeinen opwarmen</span><span>dag 9 van 14</span></div><div class="s4v-bar"><i></i></div></div>
 <div class="blk-head"><span class="blk-num">2</span><h3>We benaderen ze namens jou</h3></div>
 <p class="blk-p">Jij keurt de mails goed. Wij warmen aparte domeinen op, zodat je eigen mailadres erbuiten blijft.</p>
+<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>Mail 1 ter goedkeuring</span></div><div class="s4v-line" style="width:92%"></div><div class="s4v-line" style="width:74%"></div><span class="s4v-btn">Goedkeuren</span><div class="s4v-cap" style="margin-top:4px"><span>Domeinen opwarmen</span><span>dag 9 van 14</span></div><div class="s4v-bar"><i></i></div></div>
 </div>
 <div class="blk-card">
-<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>mail.jouwbedrijf.nl/inbox</span></div><div class="s4v-msg"><span class="s4v-av">AE</span><b>E-learningbedrijf<em>Warme lead</em></b><span>Prima om even te bellen, komende week is prima, roep maar wanneer.</span></div></div>
 <div class="blk-head"><span class="blk-num">3</span><h3>We verwerken alle reacties</h3></div>
 <p class="blk-p">We lezen elke reactie zelf. Wat een gesprek waard is, staat met contactgegevens in je mailbox.</p>
+<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>mail.jouwbedrijf.nl/inbox</span></div><div class="s4v-msg"><span class="s4v-av">AE</span><b>E-learningbedrijf<em>Warme lead</em></b><span>Prima om even te bellen, komende week is prima, roep maar wanneer.</span></div></div>
 </div>
 <div class="blk-card you">
-<div class="s4v" aria-hidden="true"><div class="s4v-cal"><span>Ma</span><span>Di</span><span>Wo</span><span>Do</span><span>Vr</span><i></i><i></i><i></i><i class="on"></i><i></i></div><div class="s4v-ok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Afspraak ingepland <small>Donderdag 11:00 · Teams</small></span></div></div>
 <div class="blk-head"><span class="blk-num">4</span><h3>Jij voert de gesprekken</h3></div>
 <p class="blk-p">Jij belt of mailt terug. Met Full Service zetten wij de afspraak in je agenda.</p>
+<div class="s4v" aria-hidden="true"><div class="s4v-cal"><span>Ma</span><span>Di</span><span>Wo</span><span>Do</span><span>Vr</span><i></i><i></i><i></i><i class="on"></i><i></i></div><div class="s4v-ok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Afspraak ingepland <small>Donderdag 11:00 · Teams</small></span></div></div>
 </div>
 </div>
 <p class="steps4-note reveal"><strong>Standaard</strong> positieve reacties in je mailbox. <strong>Met Full Service</strong> ook de afspraak in je agenda.</p>
@@ -3189,6 +3204,35 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 <h2 class="big-h">Praatjes vullen <span class="blue">geen gaatjes</span></h2>
 <p class="big-sub">Campagnes die we zelf hebben gedraaid, met de cijfers erbij.</p>
 </div>
+<style>
+.cs-carousel .cs-sticker,.cs-carousel .cs-track,.cs-carousel .cs-nav,.cs-carousel .cs-swipe{display:none!important}
+.cst-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1100px;margin:0 auto 28px}
+.cst{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:28px 26px;border-radius:20px;text-align:left;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.012));border:1px solid rgba(126,179,255,.14);box-shadow:0 20px 50px rgba(0,0,0,.35);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.cst:hover,.cst:focus-visible{transform:translateY(-5px);border-color:rgba(91,143,245,.5);box-shadow:0 30px 70px rgba(47,111,237,.22)}
+.cst-who{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);margin-bottom:10px}
+.cst-who img,.cst-who .cs-logo-np{width:36px;height:36px;border-radius:9px;object-fit:cover;background:#fff}
+.cst-big{font-size:clamp(38px,4.4vw,52px);font-weight:800;letter-spacing:-2px;line-height:1;background:linear-gradient(135deg,#7EB3FF,#2F6FED);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cst-what{font-size:18px;font-weight:700;color:#fff}
+.cst-go{margin-top:14px;font-size:14px;font-weight:700;color:var(--accent2)}
+.cst-dlg{width:min(760px,calc(100vw - 32px));max-height:calc(100vh - 48px);padding:0;border:1px solid rgba(126,179,255,.2);border-radius:22px;background:#0D1120;color:#F0EFED;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.cst-dlg::backdrop{background:rgba(4,6,12,.72);backdrop-filter:blur(6px)}
+.cst-dlg .cs-card{box-shadow:none!important;border:0!important;border-radius:0!important}
+.cst-x{position:absolute;top:14px;right:14px;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;font-size:20px;cursor:pointer}
+@media(max-width:820px){.cst-grid{grid-template-columns:1fr}}
+</style>
+<div class="cst-grid reveal">
+<button class="cst" type="button" data-i="0"><span class="cst-who"><img src="/assets/img/logos/nafite-6cc191e7.jpg" alt="" width="36" height="36" loading="lazy"/>Nafite · Softwarebedrijf</span><span class="cst-big">€84.000</span><span class="cst-what">pipeline in 90 dagen</span><span class="cst-go">Bekijk de case +</span></button>
+<button class="cst" type="button" data-i="1"><span class="cst-who"><img src="/assets/img/logos/miju-marketing-b202cb1e.jpg" alt="" width="36" height="36" loading="lazy"/>MIJU-marketing · E-mailmarketingbureau</span><span class="cst-big">15</span><span class="cst-what">positieve reacties in 14 dagen</span><span class="cst-go">Bekijk de case +</span></button>
+<button class="cst" type="button" data-i="2"><span class="cst-who"><span class="cs-logo-np" aria-hidden="true">L2L</span>Link2Leads · Onze eigen campagne</span><span class="cst-big">27</span><span class="cst-what">afspraken in acht weken</span><span class="cst-go">Bekijk de case +</span></button>
+</div>
+<dialog class="cst-dlg" id="cstDlg" aria-label="Case"><button class="cst-x" type="button" aria-label="Sluiten">×</button><div id="cstBody"></div></dialog>
+<script>
+(function(){var d=document.getElementById('cstDlg'),b=document.getElementById('cstBody'),t=document.getElementById('csTrack');if(!d||!t||!d.showModal)return;
+var cards=t.querySelectorAll('.cs-card');
+Array.prototype.forEach.call(document.querySelectorAll('.cst'),function(btn){btn.addEventListener('click',function(){var c=cards[+btn.getAttribute('data-i')];if(!c)return;b.innerHTML='';b.appendChild(c.cloneNode(true));d.showModal();if(window.l2lTrack)l2lTrack('case_open');});});
+d.querySelector('.cst-x').addEventListener('click',function(){d.close();});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
+</script>
 <div class="cs-carousel reveal">
 <div class="cs-sticker"><b>1.500.000+ mails</b><span>verstuurd namens onze klanten</span></div>
 <div aria-label="Klantcases" aria-roledescription="carousel" class="cs-track" id="csTrack" role="group" tabindex="0">
@@ -3744,7 +3788,18 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 <div class="reviews-header reveal">
 <h2 class="big-h">Wat klanten zeggen <span class="blue">over hun campagne</span></h2>
 </div>
-<div class="reviews-track">
+<style>
+#reviews .reviews-track{display:flex!important;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:8px;max-width:1200px;margin:0 auto}
+#reviews .reviews-track::-webkit-scrollbar{display:none}
+#reviews .reviews-col{display:contents!important}
+#reviews .review-card,#reviews .review-more{flex:0 0 min(360px,84vw);height:auto!important;scroll-snap-align:start}
+.rv-nav{display:flex;justify-content:center;align-items:center;gap:12px;margin:22px 0 10px}
+.rv-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:rgba(255,255,255,.04);color:#fff;font-size:17px;cursor:pointer}
+.rv-nav button:hover{border-color:rgba(91,143,245,.5)}
+.rv-head{display:flex;justify-content:center;margin:-8px 0 26px}
+</style>
+<div class="rv-head reveal"><a class="g-badge" href="#reviews" aria-label="4,8 van 5 sterren op Google Reviews"><svg class="gb-g" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg><b>4,8</b><span class="gb-stars" aria-hidden="true">★★★★★</span><span>op Google</span></a></div>
+<div class="reviews-track" id="rvTrack">
 <div class="reviews-col">
 <div class="review-card">
 <div class="review-top"><span class="review-name">Dick</span><span class="review-score">5.0</span></div>
@@ -3787,6 +3842,9 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 </div>
 </div>
 </div>
+<div class="rv-nav"><button type="button" id="rvPrev" aria-label="Vorige review">←</button><button type="button" id="rvNext" aria-label="Volgende review">→</button></div>
+<script>(function(){var t=document.getElementById('rvTrack');if(!t)return;function step(d){var c=t.querySelector('.review-card');var w=c?c.getBoundingClientRect().width+16:360;t.scrollBy({left:d*w,behavior:'smooth'});}
+document.getElementById('rvPrev').addEventListener('click',function(){step(-1);});document.getElementById('rvNext').addEventListener('click',function(){step(1);});})();</script>
 <div class="inbox-wall" id="inbox">
 <div class="inbox-head reveal">
 <h3 class="inbox-h">Ongefilterd uit onze inbox</h3>
@@ -4284,8 +4342,21 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
   </script>
 </section>
 <!-- FOOTER -->
-<footer class="l2f">
+<footer class="l2f l2f-blue l2b-onblue">
+<style>
+footer.l2f.l2f-blue{background:linear-gradient(160deg,#2F6FED 0%,#1F55C4 55%,#16357F 100%)!important;border-top:0!important;overflow:hidden;padding-top:56px}
+.l2f-blue .l2f-big{display:block;margin:0 0 48px;font-weight:800;letter-spacing:-.05em;line-height:.9;font-size:clamp(60px,13vw,190px);color:#fff;-webkit-text-fill-color:#fff;white-space:nowrap}
+.l2f-blue .l2f-big i{font-style:italic;color:#BFD4FF;-webkit-text-fill-color:#BFD4FF}
+.l2f-blue .l2f-tag,.l2f-blue .l2f-links a,.l2f-blue .l2f-bottom,.l2f-blue .l2f-legal,.l2f-blue .l2f-contact a,.l2f-blue .l2f-gh small,.l2f-blue .l2f-gh p,.l2f-blue .l2f-sis span.d{color:rgba(255,255,255,.82)!important}
+.l2f-blue .l2f-title{color:#fff!important}
+.l2f-blue .l2f-links a:hover,.l2f-blue .l2f-contact a:hover{color:#fff!important;text-decoration:underline}
+.l2f-blue .l2f-ico{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.25)!important;color:#fff!important}
+.l2f-blue .l2f-bottom{border-top-color:rgba(255,255,255,.22)!important}
+.l2f-blue .l2f-legal .l2f-dot{color:rgba(255,255,255,.45)}
+.l2f-blue .l2f-logo{display:none}
+</style>
 <div class="l2f-wrap">
+<div class="l2f-big" aria-hidden="true">Link<i>2</i>Leads</div>
 <div class="l2f-top">
 <div class="l2f-brand">
 <a aria-label="Link2Leads, naar de homepage" class="l2f-logo" href="/"><span class="l2b">Link<i>2</i>Leads</span></a>
@@ -4342,12 +4413,6 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 <span><span class="l2f-i">Frederik Hendrikstraat 59H, 1052 HL Amsterdam</span><span class="l2f-dot">&middot;</span><span class="l2f-i">KvK 42025671</span><span class="l2f-dot">&middot;</span><span class="l2f-i">BTW NL869359460B01</span></span>
 </address>
 </div>
-<div class="l2f-big" aria-hidden="true">Link<i>2</i>Leads</div>
-<style>
-.l2f-big{margin:56px 0 -0.18em;text-align:center;font-weight:800;letter-spacing:-0.05em;line-height:1;font-size:clamp(64px,15.5vw,230px);background:linear-gradient(180deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.02) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none;white-space:nowrap}
-.l2f-big i{font-style:normal;background:linear-gradient(180deg,#5B8FF5 0%,rgba(47,111,237,.15) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.l2f{overflow:hidden}
-</style>
 </div>
 </footer>
 <script>
@@ -4408,7 +4473,7 @@ if (starsEl) for (let i = 0; i < 60; i++) {
   starsEl.appendChild(s);
 }
 </script>
-<script src="/assets/i18n/l2l-i18n.js?v=88"></script>
+<script src="/assets/i18n/l2l-i18n.js?v=89"></script>
 <script src="/assets/tracking.js?v=5"></script>
 <script>
 /* Zet bij elke tabel die breder is dan het scherm een hint en een verloop aan de rechterkant.
