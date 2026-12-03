@@ -3007,24 +3007,53 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
     .blk-head .blk-num{margin:0;flex-shrink:0;}
     .blk-head h3{margin:0 !important;font-size:18px !important;}
     @media(max-width:900px){.s4-grid{grid-template-columns:1fr;}}
+    /* Visual per stap */
+    .s4v{margin:0 0 20px;padding:14px;border-radius:14px;background:rgba(0,0,0,.28);border:1px solid var(--border);display:flex;flex-direction:column;gap:8px;min-height:132px;box-sizing:border-box}
+    .s4v-cap{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:600;letter-spacing:.2px;color:var(--muted);padding:0 2px}
+    .s4v-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);font-size:13.5px;font-weight:600;color:rgba(255,255,255,.9)}
+    .s4v-row small{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+    .s4v-yn{display:flex;gap:5px;flex:none}
+    .s4v-yn span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:7px;border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.6)}
+    .s4v-yn .on{background:#2F6FED;border-color:#2F6FED;color:#fff}
+    .s4v-yn .off{background:rgba(255,255,255,.88);border-color:transparent;color:#0B0D12}
+    .s4v-line{height:7px;border-radius:4px;background:rgba(255,255,255,.08)}
+    .s4v-bar{height:7px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+    .s4v-bar i{display:block;height:100%;width:64%;border-radius:4px;background:linear-gradient(90deg,#2F6FED,#7EB3FF)}
+    .s4v-btn{align-self:flex-start;font-size:12px;font-weight:700;padding:5px 12px;border-radius:7px;background:#2F6FED;color:#fff}
+    .s4v-msg{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+    .s4v-av{grid-row:span 2;width:30px;height:30px;border-radius:50%;background:rgba(47,111,237,.18);color:#7EB3FF;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+    .s4v-msg b{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;color:rgba(255,255,255,.92)}
+    .s4v-msg b em{font-style:normal;font-size:11px;font-weight:700;padding:2px 8px;border-radius:100px;background:rgba(74,222,128,.12);color:#7EE2A8;border:1px solid rgba(74,222,128,.26)}
+    .s4v-msg span{font-size:13px;line-height:1.4;color:rgba(255,255,255,.66)}
+    .s4v-cal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+    .s4v-cal span{font-size:11px;font-weight:700;color:var(--muted);text-align:center}
+    .s4v-cal i{height:30px;border-radius:6px;background:rgba(255,255,255,.05)}
+    .s4v-cal i.on{background:#2F6FED;box-shadow:0 0 18px rgba(47,111,237,.45)}
+    .s4v-ok{display:flex;align-items:center;gap:9px;font-size:13.5px;font-weight:600;color:rgba(255,255,255,.92)}
+    .s4v-ok small{font-weight:500;color:var(--muted)}
+    .s4v-ok svg{flex:none;color:#4ADE80}
   </style>
 <div class="steps4-inner">
 <h2 class="steps4-h">Van lijst naar <span class="blue">gesprek</span>, in vier stappen</h2>
 <style>.s4-grid .blk-card .blk-p{margin:0;font-size:15px;line-height:1.65;color:rgba(255,255,255,.72);}</style>
 <div class="blk-grid s4-grid reveal">
 <div class="blk-card">
+<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>Leadlijst ter goedkeuring</span></div><div class="s4v-row"><div>Installatiebedrijf, Utrecht<small>Directeur</small></div><div class="s4v-yn"><span class="on">Ja</span><span>Nee</span></div></div><div class="s4v-row"><div>Groothandel, Zwolle<small>Commercieel directeur</small></div><div class="s4v-yn"><span>Ja</span><span class="off">Nee</span></div></div></div>
 <div class="blk-head"><span class="blk-num">1</span><h3>We vinden jouw ideale klanten</h3></div>
 <p class="blk-p">Binnen vijf werkdagen staat er een lijst met bedrijven en contactpersonen voor je klaar. Jij zet bij elk bedrijf Ja of Nee, pas daarna starten we.</p>
 </div>
 <div class="blk-card">
+<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>Mail 1 ter goedkeuring</span></div><div class="s4v-line" style="width:92%"></div><div class="s4v-line" style="width:74%"></div><span class="s4v-btn">Goedkeuren</span><div class="s4v-cap" style="margin-top:4px"><span>Domeinen opwarmen</span><span>dag 9 van 14</span></div><div class="s4v-bar"><i></i></div></div>
 <div class="blk-head"><span class="blk-num">2</span><h3>We benaderen ze namens jou</h3></div>
 <p class="blk-p">Binnen een week liggen de mails bij je ter goedkeuring. Ondertussen warmen we twee weken lang aparte domeinen op, zodat je eigen mailadres erbuiten blijft. In week 3 gaan de eerste mails eruit.</p>
 </div>
 <div class="blk-card">
+<div class="s4v" aria-hidden="true"><div class="s4v-cap"><span>mail.jouwbedrijf.nl/inbox</span></div><div class="s4v-msg"><span class="s4v-av">AE</span><b>E-learningbedrijf<em>Warme lead</em></b><span>Prima om even te bellen, komende week is prima, roep maar wanneer.</span></div></div>
 <div class="blk-head"><span class="blk-num">3</span><h3>We verwerken alle reacties</h3></div>
 <p class="blk-p">We lezen elke reactie zelf. Wil iemand praten of vraagt iemand naar je prijzen, dan staat die reactie direct in jouw mailbox, met de contactgegevens erbij.</p>
 </div>
 <div class="blk-card you">
+<div class="s4v" aria-hidden="true"><div class="s4v-cal"><span>Ma</span><span>Di</span><span>Wo</span><span>Do</span><span>Vr</span><i></i><i></i><i></i><i class="on"></i><i></i></div><div class="s4v-ok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Afspraak ingepland <small>Donderdag 11:00 · Teams</small></span></div></div>
 <div class="blk-head"><span class="blk-num">4</span><h3>Jij voert de gesprekken</h3></div>
 <p class="blk-p">Jij belt of mailt terug en voert het gesprek. De eerste positieve reactie komt vaak al op de eerste dag na de start. Met Full Service zetten wij de afspraak ook in je agenda.</p>
 </div>
@@ -4327,7 +4356,7 @@ if (starsEl) for (let i = 0; i < 60; i++) {
   starsEl.appendChild(s);
 }
 </script>
-<script src="/assets/i18n/l2l-i18n.js?v=85"></script>
+<script src="/assets/i18n/l2l-i18n.js?v=87"></script>
 <script src="/assets/tracking.js?v=5"></script>
 <script>
 /* Zet bij elke tabel die breder is dan het scherm een hint en een verloop aan de rechterkant.
