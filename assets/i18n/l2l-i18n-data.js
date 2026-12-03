@@ -1,5 +1,14 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"“De leads zijn van goede kwaliteit en je hebt hier zelf zeggenschap over.”": {
+"en": "“The leads are good quality and you keep control over them yourself.”"
+},
+"Pieter-Jan": {
+"en": "Pieter-Jan"
+},
+"· MicFil Filters": {
+"en": "· MicFil Filters"
+},
 "16 Google-reviews": {
 "en": "16 Google reviews"
 },
