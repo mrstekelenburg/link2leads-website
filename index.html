@@ -4976,5 +4976,6 @@ document.querySelectorAll('.lp-count').forEach(function(c){if(io)io.observe(c);}
 <script id="rot-fit">(function(){function fit(){document.querySelectorAll('.rot:not(.rot-l)').forEach(function(r){var sp=r.firstElementChild;if(!sp)return;r.style.fontSize='';var en=(document.documentElement.lang||'').indexOf('en')===0;var w=(en&&r.dataset.wEn?r.dataset.wEn:r.dataset.w).split('|'),mx=0;w.forEach(function(t){var m=document.createElement('span');m.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-style:italic';m.textContent=t;r.appendChild(m);mx=Math.max(mx,m.getBoundingClientRect().width);m.remove();});var av=r.clientWidth;if(mx>av&&av>0){r.style.fontSize=(Math.floor(av/mx*100)/100)+'em';}});}
 function run(){fit();window.dispatchEvent(new Event('resize'));}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();if(document.fonts)document.fonts.ready.then(run);var t;window.addEventListener('resize',function(e){if(e.isTrusted){clearTimeout(t);t=setTimeout(run,150);}});})();</script>
+<style id="rot-nopen">.rot>span::after{display:none!important;content:none!important}</style>
 </body>
 </html>
