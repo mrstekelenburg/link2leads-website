@@ -3073,7 +3073,9 @@ html body section.logo-marquee-section{padding-top:0!important;padding-bottom:20
     .blk-head{display:flex;align-items:center;gap:14px;margin:0 0 16px;}
     .blk-head .blk-num{margin:0;flex-shrink:0;}
     .blk-head h3{margin:0 !important;font-size:18px !important;}
-    @media(max-width:900px){.s4-grid{grid-template-columns:1fr;}}
+    @media(max-width:900px){.s4-grid{grid-template-columns:minmax(0,1fr);}}
+    .s4-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.s4-grid .blk-card{min-width:0}
+    @media(max-width:900px){.s4-grid{grid-template-columns:minmax(0,1fr)!important}}
     /* Visual per stap */
     .s4v{margin:22px 0 0;padding:16px;border-radius:12px;background:#FFFFFF;border:1px solid #E3E8F1;box-shadow:0 14px 34px -18px rgba(0,0,0,.6);display:flex;flex-direction:column;justify-content:flex-start;gap:8px;min-height:168px;box-sizing:border-box;color:#0D1527}
     .s4v-row>div:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -3430,7 +3432,9 @@ window.l2cf=function(root,cards,opts){
 .cst-stars{margin:0!important;color:#FBBC05;font-size:15px;letter-spacing:2px}
 .cst-foot .cst-go{margin:0!important;white-space:nowrap}
 .cst-what{min-height:2.6em}
-.cst-grid .l2cf{--w:min(340px,86vw)!important;--h:300px!important}
+.cst-grid .l2cf{--w:min(340px,86vw)!important;--h:238px!important}
+.cst-grid .l2cf-card .cst-what{min-height:0}
+.cst-grid .l2cf-card .cst-foot{padding-top:14px}
 .cst-grid .l2cf-card.cst{height:100%;min-height:0;padding:22px 20px}
 .cst-grid .l2cf-card .cst-who{font-size:13px}
 @media(max-width:820px){.cst-grid{grid-template-columns:1fr}}
@@ -3438,10 +3442,10 @@ window.l2cf=function(root,cards,opts){
 <div class="cst-grid reveal">
 <button class="cst" type="button" data-i="0"><span class="cst-who"><img src="/assets/img/logos/nafite-6cc191e7.jpg" alt="" width="36" height="36" loading="lazy"/>Nafite · Softwarebedrijf</span><span class="cst-big">€84.000</span><span class="cst-what">pipeline in 90 dagen</span><span class="cst-foot"><span class="cst-rate"><svg class="cst-g" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.84 14.1A6.6 6.6 0 0 1 5.5 12c0-.73.13-1.43.34-2.1V7.06H2.18A11 11 0 0 0 1 12c0 1.78.43 3.45 1.18 4.94l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15A10.96 10.96 0 0 0 12 1 11 11 0 0 0 2.18 7.06l3.66 2.84C6.71 7.3 9.14 5.38 12 5.38z"/></svg><span class="cst-stars" aria-label="5 sterren">★★★★★</span></span><span class="cst-go">Bekijk de case +</span></span></button>
 <button class="cst" type="button" data-i="1"><span class="cst-who"><img src="/assets/img/logos/miju-marketing-b202cb1e.jpg" alt="" width="36" height="36" loading="lazy"/>MIJU-marketing · E-mailmarketing</span><span class="cst-big">15</span><span class="cst-what">positieve reacties in 14 dagen</span><span class="cst-foot"><span class="cst-rate"><svg class="cst-g" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.84 14.1A6.6 6.6 0 0 1 5.5 12c0-.73.13-1.43.34-2.1V7.06H2.18A11 11 0 0 0 1 12c0 1.78.43 3.45 1.18 4.94l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15A10.96 10.96 0 0 0 12 1 11 11 0 0 0 2.18 7.06l3.66 2.84C6.71 7.3 9.14 5.38 12 5.38z"/></svg><span class="cst-stars" aria-label="5 sterren">★★★★★</span></span><span class="cst-go">Bekijk de case +</span></span></button>
-<button class="cst" type="button" data-i="2"><span class="cst-who"><span class="cs-logo-np" aria-hidden="true">L2L</span>Link2Leads · Onze eigen campagne</span><span class="cst-big">27</span><span class="cst-what">afspraken in acht weken</span><span class="cst-foot"><span class="cst-rate"></span><span class="cst-go">Bekijk de case +</span></span></button>
 <button class="cst" type="button" data-i="3"><span class="cst-who"><img src="/assets/img/logos/crudenvision-0b21aab9.jpg" alt="" width="36" height="36" loading="lazy"/>CrudenVision · Bouw</span><span class="cst-big">118</span><span class="cst-what">positieve reacties van bouwbedrijven</span><span class="cst-foot"><span class="cst-rate"><svg class="cst-g" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.84 14.1A6.6 6.6 0 0 1 5.5 12c0-.73.13-1.43.34-2.1V7.06H2.18A11 11 0 0 0 1 12c0 1.78.43 3.45 1.18 4.94l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15A10.96 10.96 0 0 0 12 1 11 11 0 0 0 2.18 7.06l3.66 2.84C6.71 7.3 9.14 5.38 12 5.38z"/></svg><span class="cst-stars" aria-label="5 sterren">★★★★★</span></span><span class="cst-go">Bekijk de case +</span></span></button>
 <button class="cst" type="button" data-i="4"><span class="cst-who"><img src="/assets/img/logos/vip-isolutions-df583501.png" alt="" width="36" height="36" loading="lazy"/>VIP Isolutions · Isolatie</span><span class="cst-big">42</span><span class="cst-what">positieve reacties in 14 dagen</span><span class="cst-foot"><span class="cst-rate"><span class="cst-stars" aria-label="5 sterren">★★★★★</span></span><span class="cst-go">Bekijk de case +</span></span></button>
 <button class="cst" type="button" data-i="5"><span class="cst-who"><img src="/assets/img/logos/quickgoot-ba424b9d.webp" alt="" width="36" height="36" loading="lazy"/>QuickGoot · Prefab dakgoten</span><span class="cst-big">12</span><span class="cst-what">positieve reacties in drie weken</span><span class="cst-foot"><span class="cst-rate"><svg class="cst-g" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.84 14.1A6.6 6.6 0 0 1 5.5 12c0-.73.13-1.43.34-2.1V7.06H2.18A11 11 0 0 0 1 12c0 1.78.43 3.45 1.18 4.94l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15A10.96 10.96 0 0 0 12 1 11 11 0 0 0 2.18 7.06l3.66 2.84C6.71 7.3 9.14 5.38 12 5.38z"/></svg><span class="cst-stars" aria-label="5 sterren">★★★★★</span></span><span class="cst-go">Bekijk de case +</span></span></button>
+<button class="cst" type="button" data-i="2"><span class="cst-who"><img src="/favicon-192.png" alt="" width="36" height="36" class="cs-logo" loading="lazy"/>Link2Leads · Onze eigen campagne</span><span class="cst-big">27</span><span class="cst-what">afspraken in acht weken</span><span class="cst-foot"><span class="cst-rate"></span><span class="cst-go">Bekijk de case +</span></span></button>
 </div>
 <dialog class="cst-dlg" id="cstDlg" aria-label="Case"><button class="cst-x" type="button" aria-label="Sluiten">×</button><div id="cstBody"></div></dialog>
 <script>
@@ -3492,7 +3496,7 @@ d.addEventListener('click',function(e){if(e.target===d)d.close();});});
 </div>
 <div aria-label="Case 3 van 6" aria-roledescription="slide" class="cs-card" role="group">
 <div class="cs-body">
-<div class="cs-kicker"><span class="cs-logo-np" aria-hidden="true">L2L</span><span>Link2Leads &middot; Onze eigen campagne</span></div>
+<div class="cs-kicker"><img src="/favicon-192.png" alt="" width="36" height="36" class="cs-logo" loading="lazy"/><span>Link2Leads &middot; Onze eigen campagne</span></div>
 <h3><span class="blue">27 afspraken</span> in acht weken</h3>
 <p class="cs-meta">Met hyperpersonalisatie: een eigen pagina per prospect</p>
 <p class="cs-sit"><b>Situatie</b>We wilden weten of een pagina over het bedrijf van de prospect zelf meer gesprekken oplevert.</p>
