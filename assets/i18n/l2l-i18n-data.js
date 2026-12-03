@@ -1,5 +1,26 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Met Scale en Pro leggen we een minimum vast in je contract. Halen we dat niet binnen drie maanden, dan werken we kosteloos door.": {
+"en": "With Scale and Pro we put a minimum in your contract. If we don't hit it within three months, we keep working at no extra cost."
+},
+"op Google": {
+"en": "on Google"
+},
+"live met je campagne": {
+"en": "your campaign goes live"
+},
+"Binnen vijf werkdagen staat je lijst klaar. Jij zegt per bedrijf Ja of Nee.": {
+"en": "Within five working days your list is ready. You say Yes or No to each company."
+},
+"Jij keurt de mails goed. Wij warmen aparte domeinen op, zodat je eigen mailadres erbuiten blijft.": {
+"en": "You approve the emails. We warm up separate domains, so your own email address stays out of it."
+},
+"We lezen elke reactie zelf. Wat een gesprek waard is, staat met contactgegevens in je mailbox.": {
+"en": "We read every reply ourselves. Anything worth a conversation lands in your inbox with the contact details."
+},
+"Jij belt of mailt terug. Met Full Service zetten wij de afspraak in je agenda.": {
+"en": "You call or email back. With Full Service we put the meeting in your calendar."
+},
 "Leadlijst ter goedkeuring": {
 "en": "Lead list for approval"
 },
