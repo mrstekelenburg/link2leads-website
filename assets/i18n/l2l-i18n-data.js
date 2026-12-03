@@ -1,5 +1,23 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Meer": {
+"en": "More"
+},
+"Zonder zelf acquisitie te doen.": {
+"en": "Without doing the prospecting yourself."
+},
+"leads.": {
+"en": "leads."
+},
+"gingen je voor": {
+"en": "already trust us"
+},
+"in je agenda": {
+"en": "in your calendar"
+},
+"Salesafspraken": {
+"en": "Sales meetings"
+},
 "Jij doet zelf geen acquisitie meer en voert alleen nog het gesprek.": {
 "en": "You no longer do any prospecting yourself, you just have the conversation."
 },
