@@ -1,3 +1,9 @@
+**3 december 2026: drie nieuwe cases**
+- Nieuw: `cases/isolatieleverancier.html` (64 positieve reacties in zeven weken, 26 in de eerste week), `cases/bouwsoftware.html` (116 positieve reacties, 28 in de eerste tien dagen) en `cases/dakgoten.html` (eerste positieve reactie op dag één, 12 in drie weken, 1 op 165 mails). Alle drie geanonimiseerd op branche. Cijfers uit de verzendsoftware op 3 december 2026; positief = vraagt om info, gesprek of voorstel.
+- Elke case heeft een echte, geanonimiseerde reactie van een ontvanger als quote.
+- Homepage-carrousel van 3 naar 6 cases (volgorde: software, isolatie, MIJU, bouw, dakgoten, eigen campagne). `/cases` heeft drie nieuwe tegels en een bijgewerkte ItemList.
+- `sitemap.xml` en `llms.txt` bijgewerkt. Engels in `assets/i18n/l2l-i18n-data.js`, homepage, `/cases` en de nieuwe pagina's op `l2l-i18n.js?v=87`. Nog niet op link2leads.co.
+
 **2 december 2026: fitcheck-blok in artikel over koude e-mail**
 - `kennis/mag-koude-email-nederland.html`: nieuw blok "Liever niet zelf uitzoeken?" met knop "Plan de gratis fitcheck" (naar `/#plan`), direct boven "Hoe wij dit doen".
 - Engels in `assets/i18n/l2l-i18n-data.js`, pagina op `l2l-i18n.js?v=86`. Zelfde op link2leads.co.
