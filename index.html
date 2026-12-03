@@ -4878,7 +4878,7 @@ if (starsEl) for (let i = 0; i < 60; i++) {
 </style>
 <script id="l2l-rot-js">(function(){function init(){var en=(document.documentElement.lang||'').indexOf('en')===0;
 document.querySelectorAll('.rot').forEach(function(r,ri){var w=(en&&r.dataset.wEn?r.dataset.wEn:r.dataset.w).split('|'),i=0,sp=r.firstElementChild;sp.textContent=w[0];function width(t){var m=document.createElement('span');m.style.cssText='position:absolute;visibility:hidden;white-space:nowrap';m.textContent=t;r.appendChild(m);var x=m.getBoundingClientRect().width;m.remove();return x;}
-if(r.classList.contains('rot-l')){var fit=function(){var mx=0;w.forEach(function(t){mx=Math.max(mx,width(t));});r.style.minWidth=Math.ceil(mx)+'px';};fit();if(document.fonts)document.fonts.ready.then(fit);window.addEventListener('resize',fit);}if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+if(r.classList.contains('rot-l')){var fit=function(){var mx=0;w.forEach(function(t){mx=Math.max(mx,width(t));});r.style.minWidth=Math.ceil(mx)+'px';};fit();if(document.fonts)document.fonts.ready.then(fit);window.addEventListener('resize',fit);}if(!r.classList.contains('rot-l')){var fitH=function(){r.style.minHeight='';var cur=sp.textContent,mh=0;w.forEach(function(t){sp.textContent=t;mh=Math.max(mh,r.getBoundingClientRect().height);});sp.textContent=cur;r.style.minHeight=Math.ceil(mh)+'px';};fitH();if(document.fonts)document.fonts.ready.then(fitH);window.addEventListener('resize',fitH);}if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 
 
 setTimeout(function tick(){i=(i+1)%w.length;var t=w[i];sp.classList.remove('r-in');sp.classList.add('r-out');
@@ -4886,5 +4886,28 @@ setTimeout(function(){sp.textContent=t;sp.classList.remove('r-out');void sp.offs
 setTimeout(tick,2600);},2600+ri*700);});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();</script>
+<style id="l2l-desk-fix">
+.l2f-blue .l2f-big{font-size:clamp(56px,8vw,120px)!important;margin-bottom:40px!important}
+#vergelijk .cmp-wrap{background:none!important;border:0!important;overflow:visible!important}
+#vergelijk .l2cf{--h:calc(var(--w)*.95)}
+@media(max-width:640px){#vergelijk .l2cf{--h:calc(var(--w)*1.1)}}
+#marktscan:not(.is-open) .scan-card{grid-template-columns:1fr!important;justify-items:center;text-align:center;padding:44px 32px}
+#marktscan:not(.is-open) .scan-card>div:first-child{max-width:680px}
+#marktscan:not(.is-open) .scan-go{margin:26px auto 0!important}
+@media(min-width:900px){
+.lp-faces img{width:50px;height:50px;margin-left:-11px}
+.lp-proof{gap:18px}
+.lp-l1 b{font-size:26px}.lp-st{font-size:21px}.lp-l1{gap:10px}
+.lp-l1 svg{width:24px;height:24px}
+.lp-facts{gap:8px 28px;margin-top:18px}
+.lp-fact{font-size:17px;gap:9px}
+.lp-fact svg{width:20px;height:20px}
+.logo-marquee-label.lp-label{font-size:17px}
+.logo-marquee-section .logo-img{width:30px!important;height:30px!important}
+.logo-marquee-section .logo-name{font-size:16px!important}
+#marktscan:not(.is-open) .scan-card h2{font-size:36px!important}
+#marktscan:not(.is-open) .scan-card p{font-size:17px!important}
+}
+</style>
 </body>
 </html>
