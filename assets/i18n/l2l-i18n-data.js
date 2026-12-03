@@ -1,5 +1,11 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Stel je campagne zelf samen": {
+"en": "Build your own campaign"
+},
+"Toon alle vragen": {
+"en": "Show all questions"
+},
 "Gegarandeerd resultaat,": {
 "en": "Guaranteed results,"
 },
