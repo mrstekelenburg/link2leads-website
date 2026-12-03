@@ -1,5 +1,8 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Growth € 1.295 p/m (150 mails per dag), Scale € 1.795 (400), Pro € 2.195 (1.000). Daarbovenop zijn drie add-ons: Hyperpersonalisatie op Growth en Scale (€ 350 en € 450 p/m, inbegrepen in Pro), LinkedIn erbij op elk pakket (€ 350 p/m) en Full Service op Scale en Pro (€ 600 en € 800 p/m). Minimaal drie maanden, per maand gefactureerd, daarna maandelijks opzegbaar. Op Scale en Pro geldt een resultaatgarantie op het aantal positieve reacties.": {
+"en": "Growth EUR 1,295 p/m (150 emails per day), Scale EUR 1,795 (400), Pro EUR 2,195 (1,000). On top of that there are three add-ons: Hyperpersonalisation on Growth and Scale (EUR 350 and EUR 450 p/m, included in Pro), LinkedIn alongside on every package (EUR 350 p/m) and Full Service on Scale and Pro (EUR 600 and EUR 800 p/m). Three months minimum, invoiced monthly, then cancellable monthly. On Scale and Pro there is a performance guarantee on the number of positive replies."
+},
 "Elf aanbieders naast elkaar op prijs, kanaal, contractvolume en verifieerbaarheid. Inclusief onze eigen concurrenten, met de bron en controledatum bij elke claim.": {
 "en": "Eleven providers side by side on price, channel, contracted volume and verifiability. Including our own competitors, with the source and check date next to every claim."
 },
