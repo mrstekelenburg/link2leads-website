@@ -1,5 +1,8 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"16 Google-reviews": {
+"en": "16 Google reviews"
+},
 "IT-dienstverlener, nieuwe afspraak op locatie ingepland": {
 "en": "IT services firm, new on-site meeting booked"
 },
