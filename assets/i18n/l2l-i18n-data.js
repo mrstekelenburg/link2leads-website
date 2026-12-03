@@ -1,5 +1,29 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Gegarandeerd resultaat,": {
+"en": "Guaranteed results,"
+},
+"anders werken we": {
+"en": "or we keep working"
+},
+"gratis door": {
+"en": "for free"
+},
+"Dan werken we gratis door.": {
+"en": "Then we keep working for free."
+},
+"Jij loopt geen risico.": {
+"en": "You take no risk."
+},
+"Halen we het afgesproken aantal positieve reacties niet binnen drie maanden?": {
+"en": "Don't hit the agreed number of positive replies within three months?"
+},
+"Vorige": {
+"en": "Previous"
+},
+"Volgende": {
+"en": "Next"
+},
 "bedrijven geholpen": {
 "en": "companies helped"
 },

@@ -2758,18 +2758,24 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 <!-- CLIENT LOGO MARQUEE -->
 <section class="logo-marquee-section">
 <style>
-.logo-marquee-section{padding-top:26px!important;padding-bottom:30px!important}
-.lp-proof{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:0 auto 10px;position:relative;z-index:2}
-.lp-faces{display:flex}
-.lp-faces img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #08090C;margin-left:-10px}
+.logo-marquee-section{padding-top:34px!important;padding-bottom:34px!important}
+.lp-proof{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto;position:relative;z-index:2;width:max-content;max-width:calc(100% - 40px);text-decoration:none}
+.lp-faces{display:flex;flex:none}
+.lp-faces img{width:46px;height:46px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid #08090C;margin-left:-14px}
 .lp-faces img:first-child{margin-left:0}
-.lp-score{font-size:15px;color:rgba(240,239,237,.72)}
-.lp-score b{color:#fff;font-size:17px;font-weight:800;margin-right:4px}
-.lp-score .lp-st{color:#FBBC05;letter-spacing:1px;margin-right:6px}
-.logo-marquee-label.lp-label{display:block!important;text-align:center;font-size:16px;color:rgba(240,239,237,.72);margin:0 0 18px;position:relative;z-index:2}
-.lp-label b{color:#fff;font-weight:800}
+.lp-score{display:flex;flex-direction:column;gap:2px;text-align:left;line-height:1.25}
+.lp-l1{display:flex;align-items:center;gap:8px}
+.lp-l1 b{color:#fff;font-size:19px;font-weight:800}
+.lp-st{color:#FBBC05;letter-spacing:1.5px;font-size:16px}
+.lp-l2{font-size:15px;color:rgba(240,239,237,.7)}
+.logo-marquee-label.lp-label{display:block!important;text-align:center;font-size:15px;font-weight:600;color:rgba(240,239,237,.55);margin:40px 0 14px;position:relative;z-index:2}
+.lp-label b{color:rgba(240,239,237,.85);font-weight:800}
+.logo-marquee-section .logo-item{padding:0 30px!important;height:56px!important;border-right:0!important;opacity:.75}
+.logo-marquee-section .logo-img{filter:grayscale(1) contrast(1.1);opacity:.85}
+.logo-marquee-section .logo-name{font-size:17px!important;color:rgba(240,239,237,.6)!important}
+@media(max-width:600px){.lp-faces img{width:40px;height:40px;margin-left:-12px}.lp-l1 b{font-size:17px}.lp-st{font-size:14px}.lp-l2{font-size:14px}}
 </style>
-<a class="lp-proof" href="#reviews" style="text-decoration:none"><span class="lp-faces" aria-hidden="true"><img src="/assets/img/logos/remorec-4ad61e9f.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/miju-marketing-b202cb1e.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/crudenvision-0b21aab9.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/rollecate-054d0755.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/micfil-05513fdc.webp" alt="" width="38" height="38" loading="lazy"/></span><span class="lp-score"><b>4,8</b><span class="lp-st" aria-hidden="true">★★★★★</span>Google Reviews</span></a>
+<a class="lp-proof" href="#reviews" style="text-decoration:none"><span class="lp-faces" aria-hidden="true"><img src="/assets/img/logos/remorec-4ad61e9f.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/miju-marketing-b202cb1e.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/crudenvision-0b21aab9.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/rollecate-054d0755.jpg" alt="" width="38" height="38" loading="lazy"/><img src="/assets/img/logos/micfil-05513fdc.webp" alt="" width="38" height="38" loading="lazy"/></span><span class="lp-score"><span class="lp-l1"><b>4,8</b><span class="lp-st" aria-hidden="true">★★★★★</span></span><span class="lp-l2">Google Reviews</span></span></a>
 <div class="logo-marquee-label lp-label"><b>100+</b> bedrijven geholpen</div>
 <div class="logo-marquee-outer">
 <div class="logo-marquee-track">
@@ -2991,6 +2997,9 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 .bb-stats span{font-size:14px;color:rgba(255,255,255,.75)}
 .bb-cta{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#1F55C4;font-weight:700;font-size:17px;padding:16px 28px;border-radius:12px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.2);transition:transform .2s ease}
 .bb-cta:hover{transform:translateY(-2px);color:#1F55C4}
+.bb .bb-l{color:#CFE2FF}
+.bb .bb-em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;color:#FFD36E;letter-spacing:0;padding:0 .04em}
+.bb .bb-strong{color:#FFD36E;font-weight:800}
 .bb .bb-small{margin-top:10px;font-size:14px;color:rgba(255,255,255,.7)}
 .bb .g-badge{margin-top:18px;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:#fff}
 @media(max-width:760px){.bb{padding:44px 22px}.bb-stats{gap:18px 30px}.bb-stats b{font-size:26px}}
@@ -3000,8 +3009,8 @@ if(document.readyState==='complete')begin();else window.addEventListener('load',
 .g-badge .gb-g{flex:none}
 </style>
 <div class="bb">
-<h2 id="bb-h">Gegarandeerd resultaat, anders werken we gratis door</h2>
-<p>Halen we het afgesproken aantal positieve reacties niet binnen drie maanden? Dan werken we gratis door. Jij loopt geen risico.</p>
+<h2 id="bb-h"><span class="bb-l">Gegarandeerd resultaat,</span> anders werken we <em class="bb-em">gratis door</em></h2>
+<p>Halen we het afgesproken aantal positieve reacties niet binnen drie maanden? Dan werken we gratis door. <strong class="bb-strong">Jij loopt geen risico.</strong></p>
 <p class="bb-small">Bij Scale en Pro, vastgelegd in je contract.</p>
 <div class="bb-stats"><div><b>100+</b><span>bedrijven geholpen</span></div><div><b>1.500.000+</b><span>mails verstuurd</span></div><div><b>4,8</b><span>op Google</span></div></div>
 <a class="bb-cta" href="/book" onclick="if(window.l2lTrack)l2lTrack('band_fitcheck_click');">Plan je gratis fitcheck<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -3789,17 +3798,10 @@ d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
 <h2 class="big-h">Wat klanten zeggen <span class="blue">over hun campagne</span></h2>
 </div>
 <style>
-#reviews .reviews-track{display:flex!important;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:8px;max-width:1200px;margin:0 auto}
-#reviews .reviews-track::-webkit-scrollbar{display:none}
-#reviews .reviews-col{display:contents!important}
-#reviews .review-card,#reviews .review-more{flex:0 0 min(360px,84vw);height:auto!important;scroll-snap-align:start}
-.rv-nav{display:flex;justify-content:center;align-items:center;gap:12px;margin:22px 0 10px}
-.rv-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:rgba(255,255,255,.04);color:#fff;font-size:17px;cursor:pointer}
-.rv-nav button:hover{border-color:rgba(91,143,245,.5)}
 .rv-head{display:flex;justify-content:center;margin:-8px 0 26px}
 </style>
 <div class="rv-head reveal"><a class="g-badge" href="#reviews" aria-label="4,8 van 5 sterren op Google Reviews"><svg class="gb-g" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg><b>4,8</b><span class="gb-stars" aria-hidden="true">★★★★★</span><span>op Google</span></a></div>
-<div class="reviews-track" id="rvTrack">
+<div class="reviews-track l2s" id="rvTrack" data-l2s>
 <div class="reviews-col">
 <div class="review-card">
 <div class="review-top"><span class="review-name">Dick</span><span class="review-score">5.0</span></div>
@@ -3842,15 +3844,13 @@ d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
 </div>
 </div>
 </div>
-<div class="rv-nav"><button type="button" id="rvPrev" aria-label="Vorige review">←</button><button type="button" id="rvNext" aria-label="Volgende review">→</button></div>
-<script>(function(){var t=document.getElementById('rvTrack');if(!t)return;function step(d){var c=t.querySelector('.review-card');var w=c?c.getBoundingClientRect().width+16:360;t.scrollBy({left:d*w,behavior:'smooth'});}
-document.getElementById('rvPrev').addEventListener('click',function(){step(-1);});document.getElementById('rvNext').addEventListener('click',function(){step(1);});})();</script>
+
 <div class="inbox-wall" id="inbox">
 <div class="inbox-head reveal">
 <h3 class="inbox-h">Ongefilterd uit onze inbox</h3>
 <p class="inbox-sub">Appjes en mails die klanten ons uit zichzelf stuurden. Alleen de namen hebben we weggehaald.</p>
 </div>
-<div class="inbox-grid">
+<div class="inbox-grid l2s" data-l2s>
 <figure class="inbox-item reveal"><a href="/assets/img/inbox/wa-investeerder-binnen.jpg" target="_blank" rel="noopener"><img data-src-en="/assets/img/inbox/en-wa-investeerder-binnen.jpg" loading="lazy" decoding="async" width="720" height="872" src="/assets/img/inbox/wa-investeerder-binnen.jpg" alt="WhatsApp van een klant: zojuist de investeerder binnen via jullie outreach, 9.600 euro geïnvesteerd"/></a><figcaption><span class="rv-tag">WhatsApp</span><span>Investeringsplatform, investeerder binnen via de campagne</span></figcaption></figure>
 <figure class="inbox-item inbox-mail reveal"><a href="/assets/img/inbox/mail-heel-blij.png" target="_blank" rel="noopener"><img data-src-en="/assets/img/inbox/en-mail-heel-blij.png" loading="lazy" decoding="async" width="720" height="491" src="/assets/img/inbox/mail-heel-blij.png" alt="Mail van een klant: we zijn heel blij met alle reacties en hebben ze zeker opvolging gegeven"/></a><figcaption><span class="rv-tag">Mail</span><span>Trainingsbureau, ruim een week na de start</span></figcaption></figure>
 <figure class="inbox-item reveal"><a href="/assets/img/inbox/wa-lead-doorgestuurd.jpg" target="_blank" rel="noopener"><img data-src-en="/assets/img/inbox/en-wa-lead-doorgestuurd.jpg" loading="lazy" decoding="async" width="720" height="696" src="/assets/img/inbox/wa-lead-doorgestuurd.jpg" alt="WhatsApp-groep met een klant: doorgestuurde positieve reactie van een lead en de reactie van de klant"/></a><figcaption><span class="rv-tag">WhatsApp</span><span>Webbureau, reactie op een doorgestuurde lead</span></figcaption></figure>
@@ -3862,6 +3862,48 @@ document.getElementById('rvPrev').addEventListener('click',function(){step(-1);}
 <p class="inbox-li"><a href="https://nl.linkedin.com/in/demi-stekelenburg-18407a168" target="_blank" rel="noopener">Meer echte reacties uit onze campagnes zie je op de LinkedIn van Demi</a></p>
 </div>
 </section>
+<style>
+/* scrollers: reviews, inbox, vergelijking */
+.l2s{display:flex!important;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 24px 14px;scroll-padding:0 24px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);cursor:grab}
+.l2s::-webkit-scrollbar{display:none}
+.l2s.drag{cursor:grabbing;scroll-snap-type:none}
+.l2s>*{scroll-snap-align:start}
+.l2s-nav{display:flex;justify-content:center;gap:12px;margin:18px 0 0}
+.l2s-nav button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(126,179,255,.25);background:rgba(255,255,255,.04);color:#fff;font-size:18px;cursor:pointer;transition:border-color .2s,background .2s}
+.l2s-nav button:hover{border-color:#5B8FF5;background:rgba(47,111,237,.16)}
+/* reviews */
+#reviews .reviews-track{max-width:1240px;margin:0 auto}
+#reviews .reviews-col{display:contents!important}
+#reviews .review-card,#reviews .review-more{flex:0 0 min(330px,82vw)!important;height:auto!important;display:flex;flex-direction:column;gap:12px;padding:26px 24px!important;border-radius:20px!important}
+#reviews .review-card .review-text{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden;font-size:15.5px;line-height:1.6;color:rgba(255,255,255,.82)}
+#reviews .review-stars{color:#FBBC05;font-size:17px;letter-spacing:2px}
+#reviews .review-top{order:2}
+#reviews .review-stars{order:1}
+#reviews .review-text{order:3}
+#reviews .review-logo{order:4;margin-top:auto;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+#reviews .review-more{flex-direction:column!important;justify-content:center;align-items:flex-start}
+/* inbox */
+.inbox-wall .inbox-grid{columns:auto!important;max-width:1240px;margin:0 auto}
+.inbox-wall .inbox-item{flex:0 0 min(300px,78vw);margin:0!important}
+.inbox-wall .inbox-item img{height:380px;object-fit:cover;object-position:top}
+.inbox-wall{padding-left:0!important;padding-right:0!important}
+/* vergelijking als kaarten */
+#vergelijk .cmp-tw{overflow:visible!important;border:0!important;background:none!important;box-shadow:none!important}
+#vergelijk table,#vergelijk thead,#vergelijk tr,#vergelijk td{display:block!important;width:auto!important;border:0!important;background:none!important}
+#vergelijk thead{display:none!important}
+#vergelijk tbody.l2s{max-width:1240px;margin:0 auto}
+#vergelijk tbody tr{flex:0 0 min(300px,80vw);display:flex!important;flex-direction:column;gap:14px;padding:26px 24px!important;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.012))!important;border:1px solid rgba(126,179,255,.14)!important;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+#vergelijk td{padding:0!important;text-align:left!important}
+#vergelijk .cmp-lab b{font-size:19px;color:#fff}
+#vergelijk .cmp-ic{display:inline-flex!important}
+#vergelijk .cmp-who{display:block;font-size:12px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;margin-bottom:6px}
+#vergelijk .cmp-us{padding:14px!important;border-radius:12px;background:rgba(47,111,237,.12)!important;border:1px solid rgba(47,111,237,.3)!important}
+#vergelijk .cmp-us .cmp-who{color:#7EB3FF}
+#vergelijk .cmp-th .cmp-who{color:rgba(255,255,255,.45)}
+#vergelijk .cmp-th{padding:0 14px!important}
+#vergelijk .cmp-th .so{display:inline!important}
+@media(max-width:600px){.l2s-nav{display:none}}
+</style>
 <!-- VERGELIJKING -->
 <section class="cmp-section cmp" id="vergelijk">
 <style>.cmp-head .big-sub + .big-sub{margin-top:6px !important;}.cmp-head .big-sub{margin-bottom:0 !important;}.cmp .cmp-lw{display:flex;align-items:center;gap:12px;}.cmp .cmp-lw .cmp-ic{margin:0 !important;flex-shrink:0;}.cmp .cmp-lw b{display:block;margin:0;}@media(min-width:761px){.cmp td.cmp-lab{width:26%;vertical-align:middle;}.cmp td.cmp-us{width:44%;}}@media(min-width:761px){.cmp .cmp-ic{display:none !important;}.cmp td.cmp-th .so,.cmp td.cmp-th .no{display:none;}.cmp td.cmp-th{font-size:14px;}.cmp th,.cmp td{padding:18px 22px;}}.cmp-more{padding:24px;border-top:1px solid var(--border);}.cmp-more h3{margin:0 0 14px;font-size:17px;font-weight:800;color:var(--white);}.cmp-more-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}.cmp-more-grid div{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:14px;padding:16px 18px;}.cmp-more-grid b{display:block;font-size:15px;font-weight:700;color:var(--accent2);margin-bottom:6px;}.cmp-more-grid span{display:block;font-size:14px;line-height:1.55;color:rgba(255,255,255,.68);}.cmp-foot p strong{display:block;color:var(--white);font-size:15px;margin-bottom:4px;}@media(max-width:900px){.cmp-more-grid{grid-template-columns:1fr;}}@media(max-width:760px){.cmp td.cmp-lab .cmp-ic{margin:0;}.cmp-more{padding:20px 0 0;border-top:0;}}@media(max-width:760px){html[lang=en] }@media(max-width:760px){.cmp .cmp-c .t{display:block !important;flex:1;min-width:0;font-size:14px;line-height:1.45;}.cmp td.cmp-us .t{color:var(--white);font-weight:600;}.cmp td.cmp-th .t{color:rgba(255,255,255,.55);}}.cmp-foot{flex-direction:column;align-items:flex-start;gap:16px;}.cmp-foot .who-wrap{flex-direction:row;align-items:center;gap:14px 18px;flex-wrap:wrap;}.cmp-foot .who-wrap .who-l{margin:0;}@media(max-width:760px){.cmp-foot{align-items:stretch;}.cmp-foot .who-wrap{flex-direction:column;align-items:stretch;gap:0;}.cmp-foot .who-wrap .who-l{margin:12px 0 0;justify-content:center;}}</style>
@@ -3872,7 +3914,7 @@ document.getElementById('rvPrev').addEventListener('click',function(){step(-1);}
 <div class="cmp-tw">
 <table>
 <thead><tr><th></th><th class="cmp-us">Link<i>2</i>Leads</th><th>Andere bureaus</th></tr></thead>
-<tbody>
+<tbody class="l2s" data-l2s>
 <tr><td class="cmp-lab"><span class="cmp-lw"><span class="cmp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></span><b>Meer bereik</b></span></td><td class="cmp-us"><span class="cmp-c"><span class="ck" aria-hidden="true">&#10003;</span><span class="t">Zeven dagen per week, tot 30.000 mails per maand.</span></span></td><td class="cmp-th"><span class="cmp-c"><span class="so" aria-hidden="true">&plusmn;</span><span class="t">Meestal alleen op werkdagen.</span></span></td></tr>
 <tr><td class="cmp-lab"><span class="cmp-lw"><span class="cmp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><b>Persoonlijke benadering</b></span></td><td class="cmp-us"><span class="cmp-c"><span class="ck" aria-hidden="true">&#10003;</span><span class="t">Eigen mails per doelgroep. Openingszin en pagina per prospect mogelijk.</span></span></td><td class="cmp-th"><span class="cmp-c"><span class="so" aria-hidden="true">&plusmn;</span><span class="t">Alleen voornaam en bedrijfsnaam.</span></span></td></tr>
 <tr><td class="cmp-lab"><span class="cmp-lw"><span class="cmp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><b>Slimme targeting</b></span></td><td class="cmp-us"><span class="cmp-c"><span class="ck" aria-hidden="true">&#10003;</span><span class="t">Op doelgroep en signalen, zoals vacatures.</span></span></td><td class="cmp-th"><span class="cmp-c"><span class="no" aria-hidden="true">&times;</span><span class="t">Eén tekst voor de hele lijst.</span></span></td></tr>
@@ -3889,6 +3931,31 @@ document.getElementById('rvPrev').addEventListener('click',function(){step(-1);}
 </div>
 </div>
 </section>
+<script>
+(function(){
+function init(){
+Array.prototype.forEach.call(document.querySelectorAll('[data-l2s]'),function(t){
+if(t._l2s)return;t._l2s=1;
+var nav=document.createElement('div');nav.className='l2s-nav';
+nav.innerHTML='<button type="button" aria-label="Vorige">\u2190</button><button type="button" aria-label="Volgende">\u2192</button>';
+var anchor=t.tagName==='TBODY'?t.closest('.cmp-tw'):t;anchor.parentNode.insertBefore(nav,anchor.nextSibling);
+function step(d){var c=t.children[0];var w=c?c.getBoundingClientRect().width+16:320;t.scrollBy({left:d*w,behavior:'smooth'});}
+nav.children[0].addEventListener('click',function(){step(-1);});nav.children[1].addEventListener('click',function(){step(1);});
+var down=false,x0=0,s0=0,moved=false;
+t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;down=true;moved=false;x0=e.clientX;s0=t.scrollLeft;});
+window.addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-x0;if(Math.abs(dx)>4){moved=true;t.classList.add('drag');}t.scrollLeft=s0-dx;});
+window.addEventListener('pointerup',function(){if(!down)return;down=false;t.classList.remove('drag');});
+t.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+});
+var tb=document.querySelector('#vergelijk tbody');
+if(tb&&!tb._lab){tb._lab=1;Array.prototype.forEach.call(tb.querySelectorAll('tr'),function(r){
+var u=r.querySelector('.cmp-us'),o=r.querySelector('.cmp-th');
+if(u){var a=document.createElement('span');a.className='cmp-who';a.textContent='Link2Leads';u.insertBefore(a,u.firstChild);}
+if(o){var b=document.createElement('span');b.className='cmp-who';b.textContent='Andere bureaus';o.insertBefore(b,o.firstChild);}});}
+}
+init();
+})();
+</script>
 <!-- LEADS LOSAF -->
 <!-- FAQ -->
 <section class="faq-section" id="faq">
@@ -4473,7 +4540,7 @@ if (starsEl) for (let i = 0; i < 60; i++) {
   starsEl.appendChild(s);
 }
 </script>
-<script src="/assets/i18n/l2l-i18n.js?v=89"></script>
+<script src="/assets/i18n/l2l-i18n.js?v=90"></script>
 <script src="/assets/tracking.js?v=5"></script>
 <script>
 /* Zet bij elke tabel die breder is dan het scherm een hint en een verloop aan de rechterkant.
