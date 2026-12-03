@@ -13862,5 +13862,442 @@ window.L2L_I18N_DATA = {
 },
 "Plan de gratis fitcheck": {
 "en": "Book the free fit check"
+},
+
+/* ── Nieuwe cases (dec 2026): isolatieleverancier, bouwsoftware, dakgoten ── */
+"Case: 64 positieve reacties in zeven weken | Link2Leads": {
+"en": "Case: 64 positive replies in seven weeks | Link2Leads"
+},
+"Leverancier van een isolatieproduct dat uitleg vraagt: 26 positieve reacties in de eerste week en 64 in zeven weken, met per vervolgmail één bezwaar weggenomen.": {
+"en": "Supplier of an insulation product that needs explaining: 26 positive replies in the first week and 64 in seven weeks, with one objection handled in each follow-up."
+},
+"Case: 64 positieve reacties in zeven weken": {
+"en": "Case: 64 positive replies in seven weeks"
+},
+"Een minder bekend isolatieproduct, twee campagnes en 26 positieve reacties in de eerste week.": {
+"en": "A lesser-known insulation product, two campaigns and 26 positive replies in the first week."
+},
+"/ Isolatieleverancier": {
+"en": "/ Insulation supplier"
+},
+"64 positieve reacties": {
+"en": "64 positive replies"
+},
+"in zeven weken": {
+"en": "in seven weeks"
+},
+"Een leverancier van een isolatieproduct dat dunner is dan wat de meeste bouwers gewend zijn, en daardoor minder bekend. Zo'n product vraagt uitleg, en uitleg past slecht in een koude mail. Toch kwamen er in de eerste week al 26 positieve reacties binnen.": {
+"en": "A supplier of an insulation product that is thinner than what most builders are used to, and therefore less known. A product like that needs explaining, and explaining fits badly in a cold email. Even so, 26 positive replies came in during the first week."
+},
+"Leverancier isolatiematerialen": {
+"en": "Insulation materials supplier"
+},
+"7 weken": {
+"en": "7 weeks"
+},
+"Positieve reacties in de eerste week": {
+"en": "Positive replies in the first week"
+},
+"Campagnes, waarvan één alleen voor architecten": {
+"en": "Campaigns, one of them for architects only"
+},
+"campagne-overzicht · isolatieleverancier · 7 weken": {
+"en": "campaign overview · insulation supplier · 7 weeks"
+},
+"In de eerste week": {
+"en": "In the first week"
+},
+"Positieve reacties, opgeteld per week": {
+"en": "Positive replies, running total per week"
+},
+"64 in 7 weken": {
+"en": "64 in 7 weeks"
+},
+"wk 1": {
+"en": "wk 1"
+},
+"Het totaal aan positieve reacties aan het eind van elke week na livegang. De eerste reactie kwam op de dag dat de campagne live ging.": {
+"en": "The total number of positive replies at the end of each week after launch. The first reply came in on the day the campaign went live."
+},
+"Het product is dun en brandveilig. Alleen kennen weinig bouwers het. Wie isolatie per vierkante meter vergelijkt, vindt het bovendien duur, terwijl het per kubieke meter isolatiewaarde juist voordelig is. Een mail die het product meteen probeert te verkopen, zou daarom vooral vragen oproepen.": {
+"en": "The product is thin and fire safe. Few builders know it, though. Anyone comparing insulation per square metre also finds it expensive, while per cubic metre of insulation value it is actually good value. An email that tries to sell the product straight away would mostly raise questions."
+},
+"De doelgroep afgebakend.": {
+"en": "Defined the target group."
+},
+"Bouwbedrijven die renoveren en verduurzamen, en de gevelbouwers die met hen werken. Architecten kregen een eigen campagne, omdat zij om een andere reden kiezen.": {
+"en": "Construction companies that renovate and make buildings more sustainable, and the facade builders who work with them. Architects got a campaign of their own, because they choose for a different reason."
+},
+"Geopend met een vraag uit hun eigen praktijk.": {
+"en": "Opened with a question from their own daily work."
+},
+"Hoe los je het op als de isolatiewaarde omhoog moet en er weinig ruimte is voor een dikkere opbouw? Pas daarna kwam het product.": {
+"en": "How do you solve it when the insulation value has to go up and there is little room for a thicker build-up? Only after that did the product come in."
+},
+"Per vervolgmail één bezwaar weggenomen.": {
+"en": "Handled one objection in each follow-up."
+},
+"In de tweede mail een echt project: een flat met 120 appartementen waar de gevel niet gesloopt hoefde te worden. In de derde mail het prijsbezwaar, met de rekensom per kubieke meter.": {
+"en": "The second email told a real project: a block of 120 flats where the facade did not have to be demolished. The third email took on the price objection, with the sum per cubic metre."
+},
+"Verstuurd vanuit de persoon die de gesprekken voert.": {
+"en": "Sent from the person who has the conversations."
+},
+"Met zijn naam en in zijn toon. Wie reageerde, kreeg hem daarna ook zelf aan de lijn.": {
+"en": "With his name and in his tone. Anyone who replied then got him on the phone himself."
+},
+"De eerste positieve reactie kwam op de dag van livegang. Na een week stond de teller op 26, na zeven weken op 64. Ongeveer één op de 340 mails leverde iemand op die meer wilde weten of wilde bellen.": {
+"en": "The first positive reply came in on launch day. After one week the count stood at 26, after seven weeks at 64. Roughly one in every 340 emails produced someone who wanted to know more or wanted a call."
+},
+", waarvan": {
+"en": ", of which"
+},
+"in de eerste week": {
+"en": "in the first week"
+},
+", een brede en een voor architecten": {
+"en": ", a broad one and one for architects"
+},
+"Scale,": {
+"en": "Scale,"
+},
+"116 positieve reacties uit de bouw": {
+"en": "116 positive replies from construction"
+},
+"Twee invalshoeken getest, de reacties wezen de weg": {
+"en": "Two angles tested, the replies showed the way"
+},
+"Eerste positieve reactie op dag één": {
+"en": "First positive reply on day one"
+},
+"Een smalle niche op 100 mails per dag": {
+"en": "A narrow niche at 100 emails a day"
+},
+"Case: 116 positieve reacties uit de bouw | Link2Leads": {
+"en": "Case: 116 positive replies from construction | Link2Leads"
+},
+"Softwareleverancier voor bouw- en installatiebedrijven: twee invalshoeken getest, 28 positieve reacties in de eerste tien dagen en 116 in totaal.": {
+"en": "Software supplier for construction and installation companies: two angles tested, 28 positive replies in the first ten days and 116 in total."
+},
+"Case: 116 positieve reacties uit de bouw": {
+"en": "Case: 116 positive replies from construction"
+},
+"Twee invalshoeken getest bij kleine bouw- en installatiebedrijven. De reacties lieten zien welke werkte.": {
+"en": "Two angles tested with small construction and installation companies. The replies showed which one worked."
+},
+"/ Software voor de bouw": {
+"en": "/ Software for construction"
+},
+"116 positieve reacties": {
+"en": "116 positive replies"
+},
+"uit de bouw": {
+"en": "from construction"
+},
+"Een softwareleverancier voor bouw- en installatiebedrijven wilde kleine bedrijven in de bouw bereiken, zoals dakdekkers en installateurs. Dat zijn ondernemers die overdag op de bouw staan en hun mail 's avonds lezen. In de eerste tien dagen reageerden er al 28 positief.": {
+"en": "A software supplier for construction and installation companies wanted to reach small construction businesses, such as roofers and installers. These are owners who are on site during the day and read their email in the evening. In the first ten days, 28 of them already replied positively."
+},
+"Software voor bouw en installatie": {
+"en": "Software for construction and installation"
+},
+"3 campagnes": {
+"en": "3 campaigns"
+},
+"4 maanden": {
+"en": "4 months"
+},
+"Positieve reacties in de eerste tien dagen": {
+"en": "Positive replies in the first ten days"
+},
+"Van die eerste reacties kwam in het weekend binnen": {
+"en": "Of those first replies came in at the weekend"
+},
+"twee invalshoeken in mail één": {
+"en": "two angles in email one"
+},
+"Minder avonden kwijt aan administratie": {
+"en": "Fewer evenings lost to paperwork"
+},
+"Aanvragen, offertes en facturen op één plek": {
+"en": "Enquiries, quotes and invoices in one place"
+},
+"Raakte het meest": {
+"en": "Landed best"
+},
+"Meer aanvragen": {
+"en": "More enquiries"
+},
+"Minder afhankelijk van via-via en platformen": {
+"en": "Less dependent on word of mouth and platforms"
+},
+"Naar de tweede mail": {
+"en": "Moved to the second email"
+},
+"Beide invalshoeken liepen tegelijk. De reacties lieten zien dat veel bouwbedrijven werk genoeg hebben, en dat tijd terug van de administratie meer aansprak. De balken geven de onderlinge verhouding weer.": {
+"en": "Both angles ran at the same time. The replies showed that many construction companies have plenty of work, and that getting time back from paperwork appealed more. The bars show the relative difference."
+},
+"De software brengt aanvragen, opvolging, offertes en facturen samen. De doelgroep is groot, maar druk: vaak kleine bedrijven waar de eigenaar zelf meewerkt en de administratie op de avond doet. Wie die mensen wil bereiken, heeft een mail nodig die in een paar seconden duidelijk is.": {
+"en": "The software brings enquiries, follow-up, quotes and invoices together. The target group is large but busy: often small companies where the owner works on site and does the paperwork in the evening. To reach those people you need an email that is clear within a few seconds."
+},
+"Twee invalshoeken tegelijk getest.": {
+"en": "Tested two angles at the same time."
+},
+"De ene ging over minder avonden kwijt zijn aan administratie, de andere over minder afhankelijk zijn van via-via en platformen voor aanvragen.": {
+"en": "One was about losing fewer evenings to paperwork, the other about relying less on word of mouth and platforms for enquiries."
+},
+"Geluisterd naar wat er terugkwam.": {
+"en": "Listened to what came back."
+},
+"Veel bouwbedrijven schreven dat ze werk genoeg hebben. De belofte van meer aanvragen trok daardoor minder, de tijd die ze terugkrijgen van hun administratie raakte wel.": {
+"en": "Many construction companies wrote that they have plenty of work. The promise of more enquiries therefore pulled less, while the time they get back from their paperwork did land."
+},
+"Korte mails met een vraag waar ja of nee op past.": {
+"en": "Short emails with a question you can answer with yes or no."
+},
+"In de tweede mail twee echte voorbeelden uit hun eigen vak, in de derde de vraag wie er binnen het bedrijf over gaat.": {
+"en": "The second email had two real examples from their own trade, the third asked who in the company is responsible."
+},
+"Ook in het weekend verstuurd.": {
+"en": "Sent at the weekend too."
+},
+"Ondernemers in de bouw lezen hun mail vaak buiten werktijd. Van de positieve reacties in de eerste tien dagen kwam bijna de helft op zaterdag of zondag.": {
+"en": "Construction business owners often read their email outside working hours. Of the positive replies in the first ten days, almost half came in on a Saturday or Sunday."
+},
+"Na tien dagen stonden er 28 positieve reacties, na vier maanden 116. De invalshoek over administratie bleef het sterkst en werd de basis voor de campagnes die volgden.": {
+"en": "After ten days there were 28 positive replies, after four months 116. The paperwork angle stayed the strongest and became the basis for the campaigns that followed."
+},
+"Ruim": {
+"en": "Over"
+},
+"in de eerste tien dagen": {
+"en": "in the first ten days"
+},
+", elk gebouwd op wat de vorige liet zien": {
+"en": ", each built on what the previous one showed"
+},
+"64 positieve reacties in zeven weken": {
+"en": "64 positive replies in seven weeks"
+},
+"Een product dat uitleg vraagt, toch reacties uit week één": {
+"en": "A product that needs explaining, still replies from week one"
+},
+"Case: eerste positieve reactie op dag één | Link2Leads": {
+"en": "Case: first positive reply on day one | Link2Leads"
+},
+"Producent van dakgoten voor dakdekkers en aannemers: een smalle niche op 100 mails per dag, eerste positieve reactie op dag één en één op de 165 mails positief.": {
+"en": "Gutter manufacturer for roofers and contractors: a narrow niche at 100 emails a day, first positive reply on day one and one in every 165 emails positive."
+},
+"Case: eerste positieve reactie op dag één": {
+"en": "Case: first positive reply on day one"
+},
+"Een smalle niche, 100 mails per dag en alleen persoonlijke adressen. Eén op de 165 mails leverde een positieve reactie op.": {
+"en": "A narrow niche, 100 emails a day and personal addresses only. One in every 165 emails produced a positive reply."
+},
+"/ Producent van dakgoten": {
+"en": "/ Gutter manufacturer"
+},
+"Eerste positieve reactie": {
+"en": "First positive reply"
+},
+"op dag één": {
+"en": "on day one"
+},
+"Een producent van dakgoten met een product dat montagetijd scheelt. De doelgroep is smal: dakdekkers en aannemers die op hellende daken werken. Daarom een klein volume en een scherpe lijst. De eerste positieve reactie kwam binnen op de dag van livegang.": {
+"en": "A gutter manufacturer with a product that saves installation time. The target group is narrow: roofers and contractors who work on pitched roofs. So a small volume and a sharp list. The first positive reply came in on launch day."
+},
+"Producent van dakgoten": {
+"en": "Gutter manufacturer"
+},
+"per dag": {
+"en": "a day"
+},
+"3 weken": {
+"en": "3 weeks"
+},
+"Positieve reacties in drie weken": {
+"en": "Positive replies in three weeks"
+},
+"1 op 165": {
+"en": "1 in 165"
+},
+"Mails leverde een positieve reactie op": {
+"en": "Emails produced a positive reply"
+},
+"Eerste positieve reactie na livegang": {
+"en": "First positive reply after launch"
+},
+"campagne-overzicht · dakgoten · 3 weken": {
+"en": "campaign overview · gutters · 3 weeks"
+},
+"Mails positief": {
+"en": "Emails positive"
+},
+"12 in 3 weken": {
+"en": "12 in 3 weeks"
+},
+"nu": {
+"en": "now"
+},
+"Het totaal aan positieve reacties aan het eind van elke week na livegang. De campagne loopt nog.": {
+"en": "The total number of positive replies at the end of each week after launch. The campaign is still running."
+},
+"Het product is een kilgoot waarbij de panlatten gewoon kunnen blijven liggen, zonder primer of soldeerwerk. Voor een dakdekker scheelt dat handelingen op het dak. De markt is alleen klein, dus elke mail moet raak zijn. Een brede lijst met algemene adressen zou vooral bij de verkeerde mensen terechtkomen.": {
+"en": "The product is a valley gutter where the roof battens can simply stay in place, with no primer or soldering. For a roofer that saves work on the roof. The market is small though, so every email has to hit the mark. A broad list with generic addresses would mostly end up with the wrong people."
+},
+"Alleen persoonlijke adressen.": {
+"en": "Personal addresses only."
+},
+"Elke mail ging naar een naam bij het bedrijf, nooit naar info@. Zo komt hij bij de persoon die op het dak staat of het materiaal kiest.": {
+"en": "Every email went to a named person at the company, never to info@. That way it reaches the person who is on the roof or chooses the materials."
+},
+"De eerste mail over één handeling op het dak.": {
+"en": "The first email about one task on the roof."
+},
+"Panlatten weghalen en terugleggen kost tijd. Dat herkent iedere dakdekker, dus daar begon het gesprek. In twee varianten, om te zien welke het beste aansloeg.": {
+"en": "Removing and refitting roof battens takes time. Every roofer recognises that, so that is where the conversation started. In two versions, to see which one landed best."
+},
+"Nederland en Vlaanderen.": {
+"en": "The Netherlands and Flanders."
+},
+"Op verzoek van de klant ook aannemers erbij en het werkgebied uitgebreid naar Vlaanderen, zodat de kleine markt langer meegaat.": {
+"en": "At the client's request we added contractors and extended the area to Flanders, so the small market lasts longer."
+},
+"In de laatste mail de vraag naar de juiste collega.": {
+"en": "In the last email, the question about the right colleague."
+},
+"Wie zelf niet over dakmaterialen gaat, kan zo de juiste collega noemen.": {
+"en": "Anyone who does not decide on roofing materials can then name the right colleague."
+},
+"Op de dag van livegang kwamen de eerste reacties binnen. Na drie weken stonden er 12 positieve reacties, op ongeveer 2.000 verstuurde mails. Dat is één positieve reactie op elke 165 mails, in een markt waar je niet kunt schieten met hagel.": {
+"en": "The first replies came in on launch day. After three weeks there were 12 positive replies on roughly 2,000 emails sent. That is one positive reply for every 165 emails, in a market where a scattergun approach does not work."
+},
+"vanaf livegang, campagne loopt door": {
+"en": "from launch, campaign still running"
+},
+"mails per dag": {
+"en": "emails a day"
+},
+"Doelgroep": {
+"en": "Target group"
+},
+"Dakdekkers en aannemers in": {
+"en": "Roofers and contractors in"
+},
+"Nederland en Vlaanderen": {
+"en": "the Netherlands and Flanders"
+},
+"Case 1 van 6": {
+"en": "Case 1 of 6"
+},
+"Case 2 van 6": {
+"en": "Case 2 of 6"
+},
+"Case 3 van 6": {
+"en": "Case 3 of 6"
+},
+"Case 4 van 6": {
+"en": "Case 4 of 6"
+},
+"Case 5 van 6": {
+"en": "Case 5 of 6"
+},
+"Case 6 van 6": {
+"en": "Case 6 of 6"
+},
+"Isolatieleverancier · Bouw en renovatie": {
+"en": "Insulation supplier · Construction and renovation"
+},
+"Scale-pakket · €1.695 per maand": {
+"en": "Scale package · €1,695 per month"
+},
+"Een isolatieproduct dat minder bekend is en dus uitleg vraagt. Dat past slecht in een koude mail.": {
+"en": "An insulation product that is less known and therefore needs explaining. That fits badly in a cold email."
+},
+"Geopend met een vraag uit hun eigen praktijk en per vervolgmail één bezwaar weggenomen. Architecten kregen een eigen campagne.": {
+"en": "Opened with a question from their own daily work and handled one objection in each follow-up. Architects got a campaign of their own."
+},
+"Software voor de bouw · Bouw en installatie": {
+"en": "Software for construction · Construction and installation"
+},
+"3 campagnes · 4 maanden": {
+"en": "3 campaigns · 4 months"
+},
+"Kleine bouwbedrijven waar de eigenaar overdag zelf meewerkt en zijn mail 's avonds leest.": {
+"en": "Small construction companies where the owner works on site during the day and reads his email in the evening."
+},
+"Twee invalshoeken tegelijk getest. De reacties lieten zien dat tijd terug van de administratie het meest aansprak.": {
+"en": "Tested two angles at the same time. The replies showed that getting time back from paperwork appealed most."
+},
+"In de eerste tien dagen": {
+"en": "In the first ten days"
+},
+"Daarvan kwam in het weekend": {
+"en": "Of those came in at the weekend"
+},
+"Producent van dakgoten · Dakdekkers en aannemers": {
+"en": "Gutter manufacturer · Roofers and contractors"
+},
+"100 mails per dag · Nederland en Vlaanderen": {
+"en": "100 emails a day · Netherlands and Flanders"
+},
+"Een product dat montagetijd scheelt, voor een smalle markt. Elke mail moest raak zijn.": {
+"en": "A product that saves installation time, for a narrow market. Every email had to hit the mark."
+},
+"Alleen persoonlijke adressen, geen info@. De eerste mail ging over één handeling op het dak die iedere dakdekker herkent.": {
+"en": "Personal addresses only, no info@. The first email was about one task on the roof that every roofer recognises."
+},
+"Zes cases met de cijfers erbij, van €84.000 pipeline voor een softwarebedrijf tot 116 positieve reacties uit de bouw en 64 in zeven weken voor een isolatieleverancier.": {
+"en": "Six cases with the numbers included, from €84,000 pipeline for a software company to 116 positive replies from construction and 64 in seven weeks for an insulation supplier."
+},
+"Case study · Isolatieleverancier · Scale-pakket": {
+"en": "Case study · Insulation supplier · Scale package"
+},
+"Een isolatieproduct dat uitleg vraagt. Geopend met een vraag uit de praktijk van de bouwer en per vervolgmail één bezwaar weggenomen. In de eerste week al 26 positieve reacties.": {
+"en": "An insulation product that needs explaining. Opened with a question from the builder's daily work and handled one objection in each follow-up. 26 positive replies in the first week alone."
+},
+"Campagnes, waarvan één voor architecten": {
+"en": "Campaigns, one of them for architects"
+},
+"Administratie": {
+"en": "Paperwork"
+},
+"Case study · Software voor de bouw": {
+"en": "Case study · Software for construction"
+},
+"Twee invalshoeken tegelijk getest bij kleine bouw- en installatiebedrijven. De reacties wezen uit dat tijd terug van de administratie het meest aansprak.": {
+"en": "Tested two angles at the same time with small construction and installation companies. The replies showed that getting time back from paperwork appealed most."
+},
+"Van die eerste reacties kwam in het weekend": {
+"en": "Of those first replies came in at the weekend"
+},
+"We zijn (toevallig) met de renovatie van een rijksmonument bezig, waar we wellicht een aantal muren van binnen zo dun mogelijk willen isoleren. In die hoedanigheid kan VIP interessant zijn.": {
+"en": "We happen to be renovating a listed building, where we may want to insulate some walls from the inside as thinly as possible. In that capacity VIP could be interesting."
+},
+"Reactie van een architectenbureau": {
+"en": "Reply from an architecture firm"
+},
+"Ik wil graag een keer kennis maken maar dan na de bouwvak aub. Bel me maar op onderstaand nummer.": {
+"en": "I would like to meet sometime, but after the construction holiday please. Just call me on the number below."
+},
+"Reactie van een bouwbedrijf op de mail over administratie": {
+"en": "Reply from a construction company to the email about paperwork"
+},
+"Stuur maar wat door hoor! Fijne dag nog!": {
+"en": "Go ahead and send something over! Have a nice day!"
+},
+"Reactie van een projectleider bij een bouwbedrijf": {
+"en": "Reply from a project manager at a construction company"
+},
+"BOUW": {
+"en": "BUILD"
+},
+"DAK": {
+"en": "ROOF"
+},
+"Case study · Producent van dakgoten": {
+"en": "Case study · Gutter manufacturer"
+},
+"Een smalle markt van dakdekkers en aannemers, 100 mails per dag en alleen persoonlijke adressen. Eén op de 165 mails leverde een positieve reactie op.": {
+"en": "A narrow market of roofers and contractors, 100 emails a day and personal addresses only. One in every 165 emails produced a positive reply."
 }
 };
