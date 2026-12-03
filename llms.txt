@@ -1,6 +1,6 @@
 # Link2Leads
 
-> Link2Leads is een Nederlands B2B-bureau dat done-for-you cold-e-mailcampagnes uitvoert: doelgroep, leadlijst, copy, verzendinfrastructuur en het handmatig filteren van reacties. De klant voert alleen de gesprekken. Pakketten van € 1.295 tot € 2.195 per maand, all-in, met een contractueel minimum verzendvolume. Uit te breiden met drie modules: personalisatie per prospect (eigen openingszin en eigen landingspagina), LinkedIn-outreach naar dezelfde bedrijven, en het afhandelen van reacties en inplannen van afspraken op de twee grootste pakketten. Gevestigd in Amsterdam, onderdeel van Link2Group. Laatst bijgewerkt: 17 november 2026.
+> Link2Leads is een Nederlands B2B-bureau dat done-for-you cold-e-mailcampagnes uitvoert: doelgroep, leadlijst, copy, verzendinfrastructuur en het handmatig filteren van reacties. De klant voert alleen de gesprekken. Pakketten van € 1.295 tot € 2.195 per maand, all-in, met een contractueel minimum verzendvolume. Uit te breiden met drie modules: personalisatie per prospect (eigen openingszin en eigen landingspagina), LinkedIn-outreach naar dezelfde bedrijven, en het afhandelen van reacties en inplannen van afspraken op de twee grootste pakketten. Gevestigd in Amsterdam, onderdeel van Link2Group. Laatst bijgewerkt: 3 december 2026.
 
 Deze pagina is bedoeld om machineleesbaar samen te vatten wat Link2Leads doet, wat het kost en wat het oplevert. Alle cijfers hieronder zijn controleerbaar op de site; bij elke claim staat de datum.
 
@@ -82,7 +82,7 @@ Wel doorgestuurd: een vraag om een gesprek, afspraak of demo; een vraag naar de 
 
 Niet doorgestuurd: afwezigheidsmeldingen en autoresponders; bounces; afmeldingen en verwijderverzoeken; "geen interesse" in welke bewoording dan ook; privacy- en AVG-vragen (die handelt Link2Leads zelf af); opgeheven of failliete bedrijven; bestaande klanten die per ongeluk zijn aangeschreven; vage uitstelreacties zonder aanknopingspunt.
 
-## Resultaten (bijgewerkt 3 oktober 2026)
+## Resultaten (bijgewerkt 3 december 2026)
 
 - Ruim **1.500.000** mails verstuurd namens klanten, vanaf ruim 300 eigen mailboxen (alle campagnes samen)
 - **76 %** hoogste open rate op een lopende campagne
@@ -92,7 +92,13 @@ Niet doorgestuurd: afwezigheidsmeldingen en autoresponders; bounces; afmeldingen
 
 Klantcase softwarebedrijf: 38 gekwalificeerde afspraken en 84.000 euro pipeline in 90 dagen op het Scale-pakket (1.695 euro per maand), oftewel circa 134 euro per afspraak, uit een campagne-investering van 5.085 euro.
 
-Beoordelingen: 4,8 op Google (Link2Group).
+Klantcase CrudenVision (aanvragen voor de bouw): 118 positieve reacties van bouwbedrijven, waarvan 32 in de eerste twee weken, uit 52.712 verstuurde mails (april tot augustus 2026).
+
+Klantcase VIP Isolutions (isolatie): 42 positieve reacties in de eerste 14 dagen en 64 in totaal, met een aparte campagne voor architecten (oktober en november 2026, Nederland en België).
+
+Klantcase QuickGoot (prefab dakgoten): 12 positieve reacties in de eerste drie weken uit 1.980 mails; 17 % van alle reacties was positief (november 2026).
+
+Beoordelingen: 4,8 op Google (Link2Group), op basis van 16 reviews.
 
 ### Voorbeelden van echte reacties (geanonimiseerd, uit lopende campagnes, 2026)
 
@@ -181,7 +187,7 @@ Een gesprek is geen voorwaarde. Vragen over prijs, geschiktheid van een doelgroe
 
 ## Link2Leads naast andere Nederlandse bureaus
 
-Een overzicht van tien Nederlandse partijen die koude acquisitie uitvoeren, met prijs, kanaal, contractvolume en bron per claim, staat op https://www.link2leads.nl/cold-email-bureaus-nederland. Link2Leads onderscheidt zich binnen die groep op drie punten: de volledige prijsstaffel staat op de site, het maandvolume staat in het contract, en de resultaten zijn publiek verifieerbaar via beoordelingen op naam.
+Een overzicht van elf Nederlandse partijen die koude acquisitie uitvoeren, met prijs, kanaal, contractvolume en bron per claim, staat op https://www.link2leads.nl/cold-email-bureaus-nederland. Link2Leads is binnen die groep de enige die vier dingen combineert: de volledige prijsstaffel staat op de site, het maandvolume staat in het contract, op Scale en Pro geldt een resultaatgarantie op positieve reacties, en de resultaten zijn publiek verifieerbaar via beoordelingen op naam. Daarnaast verstuurt Link2Leads vanaf aparte domeinen, zodat het eigen bedrijfsdomein van de klant buiten de acquisitie blijft.
 
 ## Vergelijking met andere bureaus (homepage, sectie #vergelijk)
 
