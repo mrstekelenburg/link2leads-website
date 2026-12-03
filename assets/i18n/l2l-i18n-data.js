@@ -1,5 +1,101 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"van bouwbedrijven": {
+"en": "from construction companies"
+},
+"in drie weken": {
+"en": "in three weeks"
+},
+"CrudenVision · Aanvragen voor de bouw": {
+"en": "CrudenVision · Leads for construction"
+},
+"positieve reacties van bouwbedrijven": {
+"en": "positive replies from construction companies"
+},
+"VIP Isolutions · Isolatie": {
+"en": "VIP Isolutions · Insulation"
+},
+"QuickGoot · Prefab dakgoten": {
+"en": "QuickGoot · Prefab gutters"
+},
+"positieve reacties in drie weken": {
+"en": "positive replies in three weeks"
+},
+"118 positieve reacties": {
+"en": "118 positive replies"
+},
+" van bouwbedrijven": {
+"en": " from construction companies"
+},
+"April tot augustus 2026 · drie campagnes": {
+"en": "April to August 2026 · three campaigns"
+},
+"CrudenVision helpt dakdekkers en aannemers aan een vaste stroom aanvragen. Die bedrijven waren vaak afhankelijk van via-via of platforms zoals Werkspot.": {
+"en": "CrudenVision helps roofers and contractors get a steady flow of enquiries. These companies often depended on referrals or platforms like Werkspot."
+},
+"Korte mails vanuit Rafael zelf, met een concreet voorbeeld van een dakdekker en een vraag waarop ja of nee genoeg is. Na elke ronde hebben we de lijst verder aangescherpt.": {
+"en": "Short emails from Rafael himself, with a concrete example of a roofer and a question a simple yes or no answers. After every round we sharpened the list further."
+},
+"In de eerste twee weken": {
+"en": "In the first two weeks"
+},
+"Mijn behoefte uitgelegd en binnen een paar dagen was alles rond en konden we aan de slag. Fantastisch!": {
+"en": "I explained what I needed and within a few days everything was arranged and we could get started. Fantastic!"
+},
+"Rafael, CrudenVision": {
+"en": "Rafael, CrudenVision"
+},
+"42 positieve reacties": {
+"en": "42 positive replies"
+},
+" in 14 dagen": {
+"en": " in 14 days"
+},
+"Oktober en november 2026 · Nederland en België": {
+"en": "October and November 2026 · Netherlands and Belgium"
+},
+"VIP Isolutions levert ultradunne isolatie. Het product is minder bekend dan standaard isolatie en vraagt dus meer uitleg.": {
+"en": "VIP Isolutions supplies ultra-thin insulation. The product is less known than standard insulation, so it needs more explanation."
+},
+"Twee campagnes opgezet: één voor bouwbedrijven en renovatie, één alleen voor architecten. Elke opvolgmail ging in op één bezwaar dat ze vaak horen.": {
+"en": "We set up two campaigns: one for construction and renovation companies, one for architects only. Every follow-up email addressed one objection they often hear."
+},
+"Positieve reacties in 14 dagen": {
+"en": "Positive replies in 14 days"
+},
+"Positieve reacties in totaal": {
+"en": "Positive replies in total"
+},
+"Doelgroepen met een eigen campagne": {
+"en": "Target groups with their own campaign"
+},
+"George, VIP Isolutions": {
+"en": "George, VIP Isolutions"
+},
+"12 positieve reacties": {
+"en": "12 positive replies"
+},
+" in drie weken": {
+"en": " in three weeks"
+},
+"Sinds november 2026 · Nederland en Vlaanderen": {
+"en": "Since November 2026 · Netherlands and Flanders"
+},
+"QuickGoot maakt prefab dakgoten en wilde meer dakdekkers en aannemers bereiken.": {
+"en": "QuickGoot makes prefab gutters and wanted to reach more roofers and contractors."
+},
+"Een lijst met alleen persoonlijke adressen van dakdekkers en aannemers, en korte mails over één product.": {
+"en": "A list with only personal addresses of roofers and contractors, and short emails about one product."
+},
+"Van alle reacties was positief": {
+"en": "Of all replies were positive"
+},
+"Het zijn betrokken mensen die goed met je meedenken, helder communiceren en ook nog resultaat leveren. Al in de eerste weken heb ik mijn eerste waardevolle contacten gelegd.": {
+"en": "Committed people who think along with you, communicate clearly and actually deliver results. Within the first weeks I had already made my first valuable contacts."
+},
+"Charlotte, QuickGoot": {
+"en": "Charlotte, QuickGoot"
+},
 "Ontzettend fijne samenwerking met Link2Lead! Het zijn betrokken mensen die goed met je meedenken, helder communiceren en ook nog resultaat leveren. Al in de eerste weken heb ik mijn eerste waardevolle contacten gelegd. Zeker een aanrader!!": {
 "en": "A really great collaboration with Link2Lead! Committed people who think along with you, communicate clearly and actually deliver results. Within the first weeks I had already made my first valuable contacts. Highly recommended!!"
 },
