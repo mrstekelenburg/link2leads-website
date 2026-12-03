@@ -1,5 +1,11 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"MIJU-marketing · E-mailmarketing": {
+"en": "MIJU-marketing · Email marketing"
+},
+"CrudenVision · Bouw": {
+"en": "CrudenVision · Construction"
+},
 "van bouwbedrijven": {
 "en": "from construction companies"
 },
