@@ -1,5 +1,8 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Gegarandeerd resultaat, anders werken we": {
+"en": "Guaranteed results, or we keep working"
+},
 "Ruim 100 bedrijven geholpen": {
 "en": "More than 100 companies helped"
 },
