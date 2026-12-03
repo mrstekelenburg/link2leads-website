@@ -1,3 +1,6 @@
+**3 december 2026: herofilm met voice-over**
+- `assets/video/herofilm-v6.mp4`: herofilm met de stem van Demi die vertelt wat er gebeurt; muziek zakt weg onder de stem. Engelse versie (`herofilm-v5-en.mp4`) ongewijzigd.
+
 **3 december 2026: homepage rustiger en visueler**
 - Bewijsblok onder de hero: klantlogo's, 4,8 op Google, 1.500.000+ mails, garantie, "Ruim 100 bedrijven geholpen" met logobalk.
 - Blauwe garantieband "Gegarandeerd resultaat, anders werken we gratis door" met penstreep.
