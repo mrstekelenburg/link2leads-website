@@ -1,5 +1,11 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"IT-dienstverlener, nieuwe afspraak op locatie ingepland": {
+"en": "IT services firm, new on-site meeting booked"
+},
+"Trainer en spreker, direct na het tekenen": {
+"en": "Trainer and speaker, right after signing"
+},
 "ondernemers": {
 "en": "entrepreneurs"
 },
