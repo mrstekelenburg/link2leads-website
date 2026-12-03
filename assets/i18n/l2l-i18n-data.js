@@ -1,5 +1,14 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Ruim 100 bedrijven geholpen": {
+"en": "More than 100 companies helped"
+},
+"Ruim 100": {
+"en": "100+"
+},
+"Eén vast bedrag per maand, alles inbegrepen. Minimaal drie maanden, daarna maandelijks opzegbaar.": {
+"en": "One fixed monthly fee, everything included. Minimum three months, then cancel monthly."
+},
 "Stel je campagne zelf samen": {
 "en": "Build your own campaign"
 },
