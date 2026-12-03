@@ -1,5 +1,26 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Blij met de nieuwe business. Snel veel nieuwe gesprekken gerealiseerd en bij elke call weet ik dat ik een gekwalificeerde lead heb. Top service en contact. 100% aanrader.": {
+"en": "Happy with the new business. Lots of new conversations in no time, and on every call I know I have a qualified lead. Great service and contact. 100% recommended."
+},
+"Link2Leads onderscheidt zich door een persoonlijke aanpak en echte betrokkenheid. Ze denken actief mee over onze doelgroep en zorgen ervoor dat we in contact komen met de juiste bedrijven. Absolute aanrader voor B2B-leadgeneratie.": {
+"en": "Link2Leads stands out with a personal approach and real commitment. They actively think along about our target audience and make sure we get in touch with the right companies. Highly recommended for B2B lead generation."
+},
+"De samenwerking met Link2Leads verloopt uitstekend. Er wordt goed meegedacht over onze acquisitie en de communicatie is vanaf dag één sterk. Snel schakelen en direct resultaat.": {
+"en": "Working with Link2Leads is going excellently. They think along well about our acquisition and communication has been strong from day one. Quick to act and immediate results."
+},
+"Onze behoefte uitgelegd en binnen een paar dagen alles geregeld. De campagne was snel opgezet en binnen twee weken kwamen de eerste positieve reacties binnen. Precies wat we zochten.": {
+"en": "We explained what we needed and everything was arranged within a few days. The campaign was set up quickly and the first positive replies came in within two weeks. Exactly what we were looking for."
+},
+"De leads sluiten perfect aan op onze doelgroep en zijn direct interessant om op te volgen. Fijne communicatie en ze denken echt met je mee. We hebben meteen een goede basis voor structurele acquisitie gevonden.": {
+"en": "The leads match our target audience perfectly and are immediately worth following up. Pleasant communication and they really think along with you. We found a solid basis for ongoing acquisition right away."
+},
+"Niet alleen de samenwerking, maar ook het resultaat is uitstekend. De campagnes sluiten goed aan op ons aanbod en leveren structureel nieuwe commerciële kansen op. Dikke aanrader.": {
+"en": "Not just the collaboration, the results are excellent too. The campaigns fit our offer well and consistently bring in new commercial opportunities. Highly recommended."
+},
+"Ze komen afspraken na, reageren snel en luisteren goed. De campagnes zijn zorgvuldig opgezet en leveren relevante reacties op. Fijne partij om mee samen te werken. 100% aanrader.": {
+"en": "They keep their promises, respond quickly and listen well. The campaigns are carefully set up and deliver relevant replies. A great party to work with. 100% recommended."
+},
 "1 nieuw": {
 "en": "1 new"
 },
