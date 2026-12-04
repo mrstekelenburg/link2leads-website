@@ -52,15 +52,15 @@
   // ── Basisstijl ──
   var css =
     '.l2t-laag{position:fixed;pointer-events:none;z-index:150}' +
-    '.l2t-slinger{top:0;left:0;right:0;height:26px;overflow:hidden}' +
+    '.l2t-slinger{top:0;left:0;right:0;height:26px;overflow:hidden;opacity:.7}' +
     '.l2t-slinger svg{display:block;width:100%;height:26px}' +
     '.l2t-hoek{left:18px;bottom:16px;width:62px;height:62px;opacity:0;transition:opacity 1.2s ease;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}' +
     '.l2t-hoek.l2t-in{opacity:.95}' +
     '.l2t-hoek svg{width:100%;height:100%;display:block}' +
     '.l2t-doek{inset:0;width:100%;height:100%}' +
     '.l2t-vlieg{top:90px;left:0;will-change:transform}' +
-    '.l2t-lamp{animation:l2tFlik 2.4s ease-in-out infinite}' +
-    '@keyframes l2tFlik{0%,100%{opacity:1}50%{opacity:.35}}' +
+    '.l2t-lamp{animation:l2tFlik 5s ease-in-out infinite}' +
+    '@keyframes l2tFlik{0%,100%{opacity:1}50%{opacity:.6}}' +
     '.l2t-wieg{animation:l2tWieg 4s ease-in-out infinite;transform-origin:50% 100%}' +
     '@keyframes l2tWieg{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}' +
     '.l2t-ei{position:absolute;width:22px;height:28px;z-index:5;cursor:pointer;pointer-events:auto;transition:transform .25s ease,opacity .4s ease}' +
@@ -110,10 +110,12 @@
     c.setAttribute('aria-hidden', 'true');
     function maat() { W = innerWidth; H = innerHeight; c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0); }
     maat(); addEventListener('resize', maat);
-    var aantal = soort === 'sneeuw' ? (klein ? 28 : 55) : (klein ? 5 : 9);
+    // Rustig houden: weinig deeltjes, alleen in de bovenste strook van het scherm en ze vervagen voor ze bij de inhoud komen
+    var aantal = soort === 'sneeuw' ? (klein ? 8 : 16) : (klein ? 2 : 4);
+    var ZONE = 0.4; // deel van de schermhoogte waarin het valt
     function nieuw(boven) {
-      return { x: Math.random() * W, y: boven ? -10 : Math.random() * H, r: soort === 'sneeuw' ? 1 + Math.random() * 2.2 : 4 + Math.random() * 2.5,
-        v: soort === 'sneeuw' ? 0.25 + Math.random() * 0.55 : 0.5 + Math.random() * 0.6, w: Math.random() * 6.28, a: soort === 'sneeuw' ? 0.35 + Math.random() * 0.45 : 0.9 };
+      return { x: Math.random() * W, y: boven ? -10 : Math.random() * H * ZONE, r: soort === 'sneeuw' ? 0.8 + Math.random() * 1.4 : 3 + Math.random() * 1.5,
+        v: soort === 'sneeuw' ? 0.2 + Math.random() * 0.35 : 0.35 + Math.random() * 0.35, w: Math.random() * 6.28, a: soort === 'sneeuw' ? 0.3 + Math.random() * 0.3 : 0.75 };
     }
     for (var i = 0; i < aantal; i++) deel.push(nieuw(false));
     function teken() {
@@ -122,8 +124,8 @@
       for (var i = 0; i < deel.length; i++) {
         var p = deel[i];
         p.y += p.v; p.w += 0.01; p.x += Math.sin(p.w) * 0.3;
-        if (p.y > H + 10) deel[i] = p = nieuw(true);
-        x.globalAlpha = p.a;
+        if (p.y > H * ZONE) deel[i] = p = nieuw(true);
+        x.globalAlpha = p.a * Math.max(0, Math.min(1, (1 - p.y / (H * ZONE)) * 2));
         if (soort === 'sneeuw') { x.fillStyle = '#fff'; x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.28); x.fill(); }
         else { // pepernoot: bruin rondje met lichter vlekje
           x.fillStyle = '#9A5B2E'; x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.28); x.fill();
@@ -168,9 +170,9 @@
     var kl = ['#5B8FF5', '#FFD166', '#F472B6', '#4ADE80', '#FFFFFF'];
     function knal() {
       var cx = W * (0.15 + Math.random() * 0.7), cy = H * (0.12 + Math.random() * 0.3), k = kl[Math.floor(Math.random() * kl.length)];
-      for (var i = 0; i < 46; i++) { var h = i / 46 * 6.28, s = 1.4 + Math.random() * 2.2; vonken.push({ x: cx, y: cy, vx: Math.cos(h) * s, vy: Math.sin(h) * s, l: 1, k: k }); }
+      for (var i = 0; i < 32; i++) { var h = i / 32 * 6.28, s = 1.4 + Math.random() * 2.2; vonken.push({ x: cx, y: cy, vx: Math.cos(h) * s, vy: Math.sin(h) * s, l: 1, k: k }); }
     }
-    [500, 1300, 2100].forEach(function (t) { setTimeout(knal, t); });
+    [700, 1700].forEach(function (t) { setTimeout(knal, t); });
     var eind = performance.now() + 5200;
     (function teken(t) {
       x.clearRect(0, 0, W, H);
@@ -246,7 +248,7 @@
     switch (gekozen) {
       case 'halloween':
         hoek(SVG.pompoen, true);
-        vlieger(SVG.vleermuis, klein ? 90 : 120, klein ? 30 : 40, 45000, 9000);
+        vlieger(SVG.vleermuis, klein ? 90 : 120, klein ? 30 : 40, 120000, 9000);
         break;
       case 'sinterklaas':
         hoek(SVG.mijter, true);
@@ -256,7 +258,7 @@
         slinger('lampjes');
         hoek(SVG.boom, false);
         vallen('sneeuw');
-        vlieger(SVG.slee, klein ? 150 : 220, klein ? 34 : 50, 60000, 12000);
+        vlieger(SVG.slee, klein ? 150 : 220, klein ? 34 : 50, 150000, 12000);
         break;
       case 'oudnieuw':
         hoek(SVG.oliebol, true);
