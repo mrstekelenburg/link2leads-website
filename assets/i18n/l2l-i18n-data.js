@@ -8346,6 +8346,15 @@ window.L2L_I18N_DATA = {
 "LinkedIn erbij": {
 "en": "LinkedIn alongside"
 },
+"Eigen openingszin en eigen pagina per prospect.": {
+"en": "Your own opening line and page for every prospect."
+},
+"Dezelfde bedrijven ook via jouw LinkedIn.": {
+"en": "The same companies, also through your LinkedIn."
+},
+"Wij plannen de afspraken in jouw agenda.": {
+"en": "We book the meetings into your calendar."
+},
 "Dezelfde bedrijven die je mailt, krijgen ook een connectieverzoek en daarna een korte vraag vanuit jouw LinkedIn-profiel. Zo kennen ze je naam al als je mail binnenkomt.": {
 "en": "The same companies you email also get a connection request and then a short question from your LinkedIn profile. That way they already know your name when your email arrives."
 },

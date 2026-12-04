@@ -3926,8 +3926,8 @@ var t=document.querySelector('.cst-grid');if(t){var k=Array.prototype.slice.call
   .cfg-pk em{display:block;margin-top:4px;font-style:normal;font-size:19px;font-weight:900;letter-spacing:-.8px;color:var(--white);}
   .cfg-pk span{display:block;margin-top:2px;font-size:12.5px;color:var(--muted);}
   .cfg-opts{display:grid;gap:10px;}
-  .cfg-opt{display:grid;grid-template-columns:22px 1fr auto;align-items:start;gap:14px;cursor:pointer;
-    background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:16px 18px;transition:border-color .2s,background .2s;}
+  .cfg-opt{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:14px;cursor:pointer;
+    background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:13px 18px;transition:border-color .2s,background .2s;}
   .cfg-opt:hover{border-color:rgba(255,255,255,.2);}
   .cfg-opt:has(input:checked){border-color:rgba(47,111,237,.45);background:rgba(47,111,237,.08);}
   .cfg-opt.is-off{opacity:.55;cursor:not-allowed;}
@@ -3936,7 +3936,7 @@ var t=document.querySelector('.cst-grid');if(t){var k=Array.prototype.slice.call
   .cfg-i{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:7px;flex-shrink:0;
     background:rgba(47,111,237,.14);border:1px solid rgba(47,111,237,.3);color:var(--accent2);}
   .cfg-i svg{display:block;}
-  .cfg-opt-d{display:block;margin-top:4px;font-size:14px;line-height:1.55;color:rgba(255,255,255,.68);}
+  .cfg-opt-d{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:rgba(255,255,255,.62);}
   .cfg-opt-x{display:block;margin-top:8px;padding-left:12px;border-left:2px solid rgba(47,111,237,.5);font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.62);}
   .cfg-opt-x b{color:rgba(255,255,255,.85);font-weight:600;}
   .cfg-opt-p{font-size:15px;font-weight:800;color:var(--white);white-space:nowrap;}
@@ -3987,8 +3987,8 @@ var t=document.querySelector('.cst-grid');if(t){var k=Array.prototype.slice.call
     .cfg-sum-bot{margin-top:0;padding-top:0;flex:0 0 auto;}
     .cfg-btn{padding:11px 16px;font-size:14px;white-space:nowrap;}
   }
-  @media(max-width:560px){.cfg-pk{grid-template-columns:repeat(3,1fr);}.cfg-pk button{padding:12px 6px;}.cfg-pk em{font-size:17px;}.cfg-opt{grid-template-columns:22px 1fr;padding:14px 16px;}
-    .cfg-opt-p{grid-column:2;margin-top:8px;}
+  @media(max-width:560px){.cfg-pk{grid-template-columns:repeat(3,1fr);}.cfg-pk button{padding:12px 6px;}.cfg-pk em{font-size:17px;}.cfg-opt{gap:12px;padding:12px 14px;}
+    .cfg-opt-p{font-size:14px;}
     .cfg-sum-tot{font-size:21px;}}
 </style>
 <h3 class="cfg-head">Stel je campagne <span class="blue">zelf samen</span></h3>
@@ -4010,17 +4010,15 @@ var t=document.querySelector('.cst-grid');if(t){var k=Array.prototype.slice.call
 <input type="checkbox" class="cfg-ao" data-ao="hp">
 <span>
 <span class="cfg-opt-t"><span class="cfg-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>Hyperpersonalisatie</span>
-<span class="cfg-opt-d">Elke prospect krijgt een openingszin over zijn eigen bedrijf en een eigen pagina op jouw domein. <a href="/cases/landingspagina-per-prospect" style="color:var(--accent2);">Bekijk wat het opleverde</a></span>
-<span class="cfg-opt-x"><b>Hoi Martijn, zag dat jullie net een tweede vestiging in Breda hebben geopend.</b> Met een link naar jouwdomein.nl/martijn-bakker</span>
+<span class="cfg-opt-d">Eigen openingszin en eigen pagina per prospect.</span>
 </span>
 <span class="cfg-opt-p" data-p="hp">+ &euro;450</span>
 </label>
 <label class="cfg-opt">
 <input type="checkbox" class="cfg-ao" data-ao="li">
 <span>
-<span class="cfg-opt-t"><span class="cfg-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>LinkedIn erbij</span>
-<span class="cfg-opt-d">Dezelfde bedrijven die je mailt, krijgen ook een connectieverzoek en daarna een korte vraag vanuit jouw LinkedIn-profiel. Zo kennen ze je naam al als je mail binnenkomt.</span>
-<span class="cfg-opt-x"><b>Connectieverzoek, daarna een korte vraag.</b> Reageert iemand, dan gaat het gesprek verder in jouw eigen inbox</span>
+<span class="cfg-opt-t"><span class="cfg-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>LinkedIn</span>
+<span class="cfg-opt-d">Dezelfde bedrijven ook via jouw LinkedIn.</span>
 </span>
 <span class="cfg-opt-p" data-p="li">+ &euro;350</span>
 </label>
@@ -4028,8 +4026,7 @@ var t=document.querySelector('.cst-grid');if(t){var k=Array.prototype.slice.call
 <input type="checkbox" class="cfg-ao" data-ao="fs">
 <span>
 <span class="cfg-opt-t"><span class="cfg-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 16l2 2 4-4"/></svg></span>Full Service</span>
-<span class="cfg-opt-d">Wij beantwoorden de reacties en zetten de afspraak in jouw agenda. Jij voert alleen nog het gesprek.</span>
-<span class="cfg-opt-x"><b>Klinkt interessant, kun je volgende week even bellen?</b> wordt: afspraak ingepland, donderdag 11:00</span>
+<span class="cfg-opt-d">Wij plannen de afspraken in jouw agenda.</span>
 </span>
 <span class="cfg-opt-p" data-p="fs">+ &euro;600</span>
 </label>
@@ -4070,7 +4067,7 @@ var t=document.querySelector('.cst-grid');if(t){var k=Array.prototype.slice.call
 (function(){
   var PK={growth:{n:'Growth',p:1295,v:'150 mails per dag'},scale:{n:'Scale',p:1795,v:'400 mails per dag'},pro:{n:'Pro',p:2195,v:'1.000 mails per dag'}};
   var AO={hp:{n:'Hyperpersonalisatie',p:{growth:350,scale:450,pro:0}},
-          li:{n:'LinkedIn erbij',p:{growth:350,scale:350,pro:350}},
+          li:{n:'LinkedIn',p:{growth:350,scale:350,pro:350}},
           fs:{n:'Full Service',p:{scale:600,pro:800}}};
   var pk='scale';
   var wrap=document.getElementById('samenstellen');
@@ -4829,7 +4826,7 @@ if (starsEl) for (let i = 0; i < 60; i++) {
 </style>
 <a id="l2l-fab" href="https://wa.me/31850805381?text=Hoi%20Link2Leads%2C%20ik%20heb%20een%20vraag." target="_blank" rel="noopener" title="WhatsApp: 085 080 5381" aria-label="Stuur ons een WhatsApp-bericht" onclick="if(window.l2lTrack)l2lTrack('whatsapp_click');"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.49-.9-.8-1.5-1.79-1.67-2.09-.18-.3-.02-.47.13-.62.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.61-.93-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.45 0 1.45 1.06 2.85 1.21 3.05.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01c-1.75 0-3.47-.47-4.98-1.36l-.36-.21-3.7.97.99-3.62-.23-.37a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.43 9.45-9.43 2.52 0 4.89.98 6.67 2.76a9.37 9.37 0 0 1 2.77 6.68c0 5.2-4.24 9.42-9.43 9.42zM20.5 3.49A11.8 11.8 0 0 0 12.04 0C5.49 0 .16 5.33.16 11.88c0 2.09.55 4.13 1.59 5.93L0 24l6.34-1.66a11.83 11.83 0 0 0 5.69 1.45h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.16-3.42-8.42z"/></svg></a>
 <script>if(location.search.indexOf('debug')>-1){var d=document.createElement('script');d.src='/assets/l2l-check.js';document.body.appendChild(d);}</script>
-<script src="/assets/feestdagen.js?v=1" defer></script>
+<script src="/assets/feestdagen.js?v=2" defer></script>
 <script src="/assets/welkom.js?v=2" defer></script>
 <script>(function(){function sw(){var en=(document.documentElement.getAttribute("lang")||"nl").slice(0,2)==="en";document.querySelectorAll("img[data-src-en]").forEach(function(i){if(!i.getAttribute("data-src-nl"))i.setAttribute("data-src-nl",i.getAttribute("src"));var t=en?i.getAttribute("data-src-en"):i.getAttribute("data-src-nl");if(i.getAttribute("src")!==t)i.setAttribute("src",t);var a=i.closest("a");if(a&&/\/assets\/img\/inbox\//.test(a.getAttribute("href")||""))a.setAttribute("href",t);});}document.addEventListener("l2l:langchange",sw);if(document.readyState!=="loading")sw();else document.addEventListener("DOMContentLoaded",sw);})();</script>
 <style id="l2l-rot">
