@@ -8,7 +8,7 @@
      Gym       groen    🏋️
      Eten      oranje   🍳 🥗 🥤 🍽️ 🍇
      Werk      blauw    🧠
-     Routine   grijs    📬 🚶
+     Routine   grijs    📬 🚶 ⚖️
      Reizen    paars    ✈️ 🚗
      Afspraak  rood     alle andere items met een tijd (fitchecks, meetings)
 
@@ -21,7 +21,7 @@ const KLEUREN = [
   { naam: 'Gym', kleur: 'preset4', emoji: ['\u{1F3CB}'] },
   { naam: 'Eten', kleur: 'preset1', emoji: ['\u{1F373}', '\u{1F957}', '\u{1F964}', '\u{1F37D}', '\u{1F347}'] },
   { naam: 'Werk', kleur: 'preset7', emoji: ['\u{1F9E0}'] },
-  { naam: 'Routine', kleur: 'preset12', emoji: ['\u{1F4EC}', '\u{1F6B6}'] },
+  { naam: 'Routine', kleur: 'preset12', emoji: ['\u{1F4EC}', '\u{1F6B6}', '\u{2696}'] },
   { naam: 'Reizen', kleur: 'preset8', emoji: ['\u{2708}', '\u{1F697}'] },
   { naam: 'Afspraak', kleur: 'preset0', emoji: [] }
 ];
