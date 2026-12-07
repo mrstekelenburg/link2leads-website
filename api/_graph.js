@@ -521,4 +521,4 @@ async function isFree(dateKey, time, minutes) {
   return !overlaps(busy, start, start + (minutes || 30));
 }
 
-module.exports = { configured, createEvent, enableAutoTranscription, transcribeUpcoming, CAT_TRANS, getBusy, overlaps, isFree, listUpcoming, addCategory, EVENT_PREFIX, CAT_AAN, CAT_UIT, CAT_VL, markVragenlijst };
+module.exports = { GRAPH, token, configured, createEvent, enableAutoTranscription, transcribeUpcoming, CAT_TRANS, getBusy, overlaps, isFree, listUpcoming, addCategory, EVENT_PREFIX, CAT_AAN, CAT_UIT, CAT_VL, markVragenlijst };
