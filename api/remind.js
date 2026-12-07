@@ -36,6 +36,7 @@
 
 const nodemailer = require('nodemailer');
 const graph = require('./_graph');
+const { kleurAgenda } = require('./_kleuren');
 const VL = require('./_vragenlijst');
 const M = require('./_mail');
 const { esc, KLANT_URL } = M;
@@ -364,7 +365,17 @@ module.exports = async (req, res) => {
       console.error('Transcriptie:', err.message);
     }
 
-    return res.status(200).json({ ok: true, gecontroleerd: events.length, verstuurd: log, transcriptie });
+    // Kleuren in Demi's agenda op basis van de emoji (zie api/_kleuren.js).
+    // Een fout hier mag de herinneringen nooit tegenhouden.
+    let kleuren = null;
+    try {
+      kleuren = await kleurAgenda(graph.GRAPH, graph.token);
+    } catch (err) {
+      kleuren = 'mislukt: ' + err.message;
+      console.error('Kleuren:', err.message);
+    }
+
+    return res.status(200).json({ ok: true, gecontroleerd: events.length, verstuurd: log, transcriptie, kleuren });
   } catch (err) {
     console.error('remind.js', err);
     return res.status(500).json({ ok: false, error: err.message, verstuurd: log });
