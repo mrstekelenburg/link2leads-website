@@ -24,7 +24,8 @@ const ONTVANGERS = [
   'demi@link2leads.nl',
   'anneroos@link2leads.nl',
   'hank@gratisenergiecheck.nl',
-  'george@vipisolutions.nl'
+  'george@vipisolutions.nl',
+  'mail@insolventiespecialist.com' // Loket Social Return (9-12-2026)
 ];
 
 function authorized(req) {
