@@ -4000,20 +4000,20 @@ r2.addEventListener('click',function(e){if(Math.abs(e.clientX-sx)>8||Math.abs(e.
 <span class="cfg-lab">Erbij, per maand</span>
 <div class="cfg-opts">
 <label class="cfg-opt">
-<input type="checkbox" class="cfg-ao" data-ao="hp">
-<span>
-<span class="cfg-opt-t"><span class="cfg-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>Hyperpersonalisatie</span>
-<span class="cfg-opt-d">Eigen openingszin en eigen pagina per prospect.</span>
-</span>
-<span class="cfg-opt-p" data-p="hp">+ &euro;450</span>
-</label>
-<label class="cfg-opt">
 <input type="checkbox" class="cfg-ao" data-ao="li">
 <span>
 <span class="cfg-opt-t"><span class="cfg-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>LinkedIn</span>
 <span class="cfg-opt-d">Dezelfde bedrijven ook via jouw LinkedIn.</span>
 </span>
 <span class="cfg-opt-p" data-p="li">+ &euro;350</span>
+</label>
+<label class="cfg-opt">
+<input type="checkbox" class="cfg-ao" data-ao="hp">
+<span>
+<span class="cfg-opt-t"><span class="cfg-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>Hyperpersonalisatie</span>
+<span class="cfg-opt-d">Eigen openingszin en eigen pagina per prospect.</span>
+</span>
+<span class="cfg-opt-p" data-p="hp">+ &euro;450</span>
 </label>
 <label class="cfg-opt" id="cfgFs">
 <input type="checkbox" class="cfg-ao" data-ao="fs">
@@ -4059,8 +4059,8 @@ r2.addEventListener('click',function(e){if(Math.abs(e.clientX-sx)>8||Math.abs(e.
 <script>
 (function(){
   var PK={growth:{n:'Growth',p:1295,v:'150 mails per dag'},scale:{n:'Scale',p:1795,v:'400 mails per dag'},pro:{n:'Pro',p:2195,v:'1.000 mails per dag'}};
-  var AO={hp:{n:'Hyperpersonalisatie',p:{growth:350,scale:450,pro:0}},
-          li:{n:'LinkedIn',p:{growth:350,scale:350,pro:350}},
+  var AO={li:{n:'LinkedIn',p:{growth:350,scale:350,pro:350}},
+          hp:{n:'Hyperpersonalisatie',p:{growth:350,scale:450,pro:0}},
           fs:{n:'Eigen setter',uur:'vanaf \u20ac30 p/u'}};
   var pk='scale';
   var wrap=document.getElementById('samenstellen');

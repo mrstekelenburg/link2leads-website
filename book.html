@@ -838,7 +838,7 @@ const PAKKET_LABEL=(function(){
   try{
     const q=new URLSearchParams(location.search);
     const PK={growth:['Growth',1295,'150 mails per dag'],scale:['Scale',1795,'400 mails per dag'],pro:['Pro',2195,'1.000 mails per dag']};
-    const AO={hp:['Hyperpersonalisatie',{growth:350,scale:450,pro:0}],li:['LinkedIn',{growth:350,scale:350,pro:350}],fs:['Eigen setter (vanaf \u20ac30 p/u)',{growth:0,scale:0,pro:0}]};
+    const AO={li:['LinkedIn',{growth:350,scale:350,pro:350}],hp:['Hyperpersonalisatie',{growth:350,scale:450,pro:0}],fs:['Eigen setter (vanaf \u20ac30 p/u)',{growth:0,scale:0,pro:0}]};
     const pk=q.get('pakket'); if(!pk||!PK[pk])return '';
     let tot=PK[pk][1], parts=[PK[pk][0]+' (<span>'+PK[pk][2]+'</span>)'];
     const gekozen=(q.get('addons')||'').split(',').filter(Boolean); if(pk==='pro'&&gekozen.indexOf('hp')<0)gekozen.unshift('hp');
