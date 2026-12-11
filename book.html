@@ -838,7 +838,7 @@ const PAKKET_LABEL=(function(){
   try{
     const q=new URLSearchParams(location.search);
     const PK={growth:['Growth',1295,'150 mails per dag'],scale:['Scale',1795,'400 mails per dag'],pro:['Pro',2195,'1.000 mails per dag']};
-    const AO={hp:['Hyperpersonalisatie',{growth:350,scale:450,pro:0}],li:['LinkedIn',{growth:350,scale:350,pro:350}],fs:['Full Service',{scale:600,pro:800}]};
+    const AO={hp:['Hyperpersonalisatie',{growth:350,scale:450,pro:0}],li:['LinkedIn',{growth:350,scale:350,pro:350}],fs:['Eigen setter (vanaf \u20ac30 p/u)',{growth:0,scale:0,pro:0}]};
     const pk=q.get('pakket'); if(!pk||!PK[pk])return '';
     let tot=PK[pk][1], parts=[PK[pk][0]+' (<span>'+PK[pk][2]+'</span>)'];
     const gekozen=(q.get('addons')||'').split(',').filter(Boolean); if(pk==='pro'&&gekozen.indexOf('hp')<0)gekozen.unshift('hp');
@@ -1050,7 +1050,7 @@ document.addEventListener('DOMContentLoaded',function(){
   }catch(e){}
 });
 </script>
-<script src="/assets/i18n/l2l-i18n.js?v=85"></script>
+<script src="/assets/i18n/l2l-i18n.js?v=111"></script>
 <script src="/assets/tracking.js?v=5"></script>
 <script>
 /* Zet bij elke tabel die breder is dan het scherm een hint en een verloop aan de rechterkant.

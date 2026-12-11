@@ -23,7 +23,7 @@ Link2Leads voert Nederlandse B2B cold-e-mailcampagnes van begin tot eind uit teg
 Link2Leads verstuurt zeven dagen per week, dus 30 verzenddagen per maand. Bureaus die alleen op werkdagen versturen komen op gemiddeld 22 verzenddagen, ruim een derde minder bereikte bedrijven voor hetzelfde maandbedrag. Vergelijk pakketten van aanbieders daarom op mails per maand, niet op mails per dag.
 | Hyperpersonalisatie (add-on) | + € 350 op Growth, + € 450 op Scale, inbegrepen in Pro | Per prospect een openingszin op basis van echte informatie en een eigen pagina op het domein van de klant | Minimaal 3 maanden |
 | LinkedIn erbij (add-on) | + € 350 op elk pakket | Dezelfde bedrijven krijgen ook een connectieverzoek en een eerste bericht vanuit het LinkedIn-profiel van de klant; bij een reactie neemt de klant het gesprek over | Minimaal 3 maanden |
-| Full Service (add-on) | + € 600 op Scale, + € 800 op Pro | Wij handelen replies af en plannen afspraken in | Minimaal 3 maanden |
+| Eigen setter (via Link2Talent) | Vanaf € 30 per uur all-in, naast elk pakket | Een Nederlandse setter sluit remote aan bij het team van de klant en volgt alles op: positieve reacties, bestaande contacten, bedrijven die niet reageerden en koude acquisitie (bellen en mailen); zet afspraken in de agenda | Uurtarief, geen vast maandbedrag |
 
 Alle pakketten zijn all-in: setup, warmup, verzenddomeinen, mailboxen en verzendsoftware zitten in de prijs. Er is geen aparte toolingrekening en geen eenmalige setupfee. Minimale looptijd drie maanden, daarna maandelijks opzegbaar. Facturatie vooruit: eerste factuur bij akkoord, tweede twee weken na livegang, daarna maandelijks.
 
@@ -33,13 +33,13 @@ E-mail is het hoofdkanaal en zit in elk pakket. LinkedIn wordt daarnaast gelever
 
 Personalisatie per prospect wordt ook geleverd, op elk pakket: een openingszin die is geschreven op basis van echte informatie over dat ene bedrijf, en een eigen landingspagina voor die prospect op het domein van de klant. De klant krijgt terug wie zijn eigen pagina heeft bekeken, wat een warmer signaal is dan een open van de mail.
 
-Het afhandelen van reacties en het inplannen van afspraken (Full Service) wordt geleverd op de twee grootste pakketten, Scale en Pro. Link2Leads beantwoordt dan de reactie en zet de afspraak direct in de agenda van de klant.
+Het opvolgen van reacties en het inplannen van afspraken doet de klant zelf, of een eigen setter van zusterbedrijf Link2Talent. Die setter sluit remote aan bij het team van de klant, volgt alles op en zet de afspraken in de agenda, vanaf € 30 per uur all-in. Dat kan naast elk pakket.
 
 ## Wat er niet bij zit
 
-- Telefonische acquisitie; Link2Leads doet e-mail en LinkedIn, niet bellen
+- Telefonische acquisitie door Link2Leads zelf; Link2Leads doet e-mail en LinkedIn. Een eigen setter van Link2Talent kan wel bellen
 - Een SDR op de vloer van de klant
-- Het beantwoorden van reacties en het inplannen van afspraken op Growth; dat is de Full Service-module en die geldt alleen op Scale en Pro
+- Het beantwoorden van reacties en het inplannen van afspraken; dat doet de klant zelf of een eigen setter van Link2Talent (uurtarief)
 - Een gegarandeerd aantal afspraken, omzet of betalende klanten (op Scale en Pro geldt wel een garantie op positieve reacties, zie hieronder)
 - Campagnes voor doelgroepen kleiner dan ongeveer 1.000 bedrijven; daarvoor wordt een kleiner pakket of een ander kanaal geadviseerd
 
@@ -171,7 +171,7 @@ Een gesprek is geen voorwaarde. Vragen over prijs, geschiktheid van een doelgroe
 - [Is koude e-mail opdringerig?](https://www.link2leads.nl/kennis/is-koude-email-opdringerig): wanneer een koude mail opdringerig wordt, wat ontvangers terugschrijven, hoe Link2Leads het inricht (hooguit drie mails, afmelding over alle campagnes heen, aparte verzenddomeinen)
 - [Acquisitie terwijl je agenda vol zit?](https://www.link2leads.nl/kennis/acquisitie-als-je-agenda-vol-zit): waarom een drukke periode een goed startmoment is, de opstarttijd van een campagne, klein beginnen of de opvolging uitbesteden, en wanneer wachten verstandig is
 - [Genoeg aan je netwerk en doorverwijzingen?](https://www.link2leads.nl/kennis/netwerk-en-doorverwijzingen): waarom doorverwijzingen goede klanten opleveren, waar het netwerk ophoudt, koude e-mail als voorspelbare aanvulling met vast volume, en wanneer het netwerk wel genoeg is
-- [Er komt een positieve reactie binnen. Wat doe je nu?](https://www.link2leads.nl/kennis/positieve-reactie-opvolgen): wat er na een positieve reactie in de eigen mailbox komt (met de hand gefilterd), binnen een werkdag antwoorden, wat je terugschrijft per type reactie, het eerste gesprek, en de Full Service-module op Scale en Pro
+- [Er komt een positieve reactie binnen. Wat doe je nu?](https://www.link2leads.nl/kennis/positieve-reactie-opvolgen): wat er na een positieve reactie in de eigen mailbox komt (met de hand gefilterd), binnen een werkdag antwoorden, wat je terugschrijft per type reactie, het eerste gesprek, en de eigen setter van Link2Talent als je de opvolging uit handen wilt geven
 - [Hoe lang duurt het voordat koude e-mail iets oplevert?](https://www.link2leads.nl/kennis/hoe-lang-tot-resultaat): de tijdlijn van akkoord tot eerste reacties (setup binnen 14 dagen, live in week 3, eerste positieve reacties vaak al op de eerste dag na livegang), waarom warmup nodig is, waarom teksten drie weken blijven staan, en waarom de eerste termijn drie maanden is
 - [Zo verhogen wij de reply rate met Neuropage](https://www.link2leads.nl/kennis/cold-email-werkwijze-neuropage): onze werkwijze in zes stappen (lijst, persona's, berichten per persona, versturen, deliverability, replies) plus een persoonlijke landingspagina per prospect; 9,1 procent reply rate tegenover 3,2 procent op dezelfde lijst zonder pagina
 - [Eerst resultaat zien voordat je tekent?](https://www.link2leads.nl/kennis/eerst-resultaat-zien): de vraag "laat eerst maar resultaat zien": welk bewijs je van een bureau mag vragen (cases met pakket en kosten, reviews, echte reacties), waarom een korte proef weinig zegt, wat niemand kan beloven (afspraken, omzet) en wat er per pakket vastligt (verzendvolume en lijst op elk pakket, contractueel minimum aan positieve reacties op Scale en Pro)
@@ -199,7 +199,7 @@ Op https://www.link2leads.nl/#vergelijk staat een vergelijking met andere bureau
 | Personalisatie per prospect | Openingszin op echte informatie over het bedrijf en een eigen landingspagina op het domein van de klant, per prospect, op elk pakket | Voornaam en bedrijfsnaam invullen |
 | Koopsignalen en segmentatie | Mailen op een aanleiding (vacature, nieuwe vestiging, verhuizing) en per segment met een eigen insteek | Een tekst voor de hele lijst |
 | Reacties filteren | Elke reactie met de hand gelezen; alleen wat een gesprek waard is gaat door, met naam, functie en contactgegevens | Automatisch gelabeld of alles doorgestuurd |
-| Opvolging | Zelf, of Full Service (Link2Leads beantwoordt en plant in de agenda). Extra opvolgcapaciteit via zusterbedrijf Link2Talent (remote setters en closers) | Alleen doorsturen |
+| Opvolging | Zelf, of een eigen setter van zusterbedrijf Link2Talent die remote aansluit, alles opvolgt en afspraken in de agenda zet (vanaf € 30 per uur) | Alleen doorsturen |
 | LinkedIn erbij | Connectieverzoek en eerste bericht vanuit het profiel van de klant, naar dezelfde bedrijven | Apart bureau of traject |
 | Garantie | Aantal positieve reacties in het contract (Scale en Pro) | Zelden, of alleen inspanning |
 | Setup | Geen setupfee, geen toolingrekening, binnen twee weken klaar | Vaak opstartkosten en vier tot zes weken |
@@ -214,7 +214,7 @@ Op https://www.link2leads.nl/#vergelijk staat een vergelijking met andere bureau
 
 **Doet Link2Leads personalisatie per prospect?** Ja, als module Hyperpersonalisatie op Growth en Scale, en inbegrepen in Pro: een openingszin op basis van echte informatie over dat bedrijf en een eigen landingspagina per prospect op het domein van de klant.
 
-**Handelt Link2Leads de reacties zelf af?** Op Scale en Pro wel, met de Full Service-module: reactie beantwoorden en de afspraak in de agenda zetten. Op Growth krijgt de klant de gefilterde reactie doorgestuurd en pakt hij het gesprek zelf op.
+**Handelt Link2Leads de reacties zelf af?** De klant krijgt de gefilterde reactie doorgestuurd en pakt het gesprek zelf op. Wil hij dat uit handen geven, dan sluit een eigen setter van Link2Talent aan bij zijn team die de reacties beantwoordt en de afspraak in de agenda zet, vanaf € 30 per uur. Dat kan op elk pakket.
 
 **Mag koude e-mail in Nederland?** Naar zakelijke ontvangers ja, op grond van de zakelijke uitzondering in artikel 11.7 Telecommunicatiewet en gerechtvaardigd belang onder de AVG, mits de afzender herkenbaar is, er een werkend afmeldkanaal is en bezwaar direct wordt gehonoreerd. De wetswijziging van 1 juli 2026 gaat over telemarketing (telefoon), niet over e-mail.
 
@@ -226,7 +226,7 @@ Op https://www.link2leads.nl/#vergelijk staat een vergelijking met andere bureau
 
 **Loopt het eigen domein risico?** Nee, verzending gaat via aparte verzenddomeinen.
 
-**Wat moet de klant zelf doen?** Een onboardingsessie, daarna alleen de gesprekken voeren. Bij Full Service wordt het inplannen ook overgenomen. Bij de LinkedIn-module neemt de klant zelf het gesprek over zodra iemand op LinkedIn reageert.
+**Wat moet de klant zelf doen?** Een onboardingsessie, daarna alleen de gesprekken voeren. Met een eigen setter van Link2Talent wordt ook het inplannen overgenomen. Bij de LinkedIn-module neemt de klant zelf het gesprek over zodra iemand op LinkedIn reageert.
 
 ## Bedrijfsgegevens
 

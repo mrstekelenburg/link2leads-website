@@ -1111,3 +1111,8 @@ Cachebusters: `l2l-visuals.css?v=5`, `l2l-page.css?v=5`, `l2l-i18n.js?v=9` en `l
 
 **4 november 2026 (avond): begroeting bij naam uitgezet**
 - Het label "Hoi Bedrijfsnaam, fijn dat je even kijkt" boven de kop op de homepage verschijnt niet meer, op .nl en .co. Bedrijfsnaam alvast invullen op /book en de confetti na boeken blijven werken.
+
+**11 december 2026: Full Service vervangen door Eigen setter**
+- Full Service bestaat niet meer. Overal vervangen door de eigen setter van Link2Talent: remote, volgt alles op (reacties, bestaande contacten, niet-reageerders, koude acquisitie) en zet afspraken in de agenda. Vanaf €30 per uur all-in, naast elk pakket.
+- Samensteller: optie heet Eigen setter, toont "vanaf €30 p/u", telt niet mee in het maandtotaal en is op elk pakket aan te vinken. /book toont hem als "Eigen setter (vanaf €30 p/u)".
+- Pakketkaarten, FAQ, stap 4, structured data, vragenlijst /klant (vraag 11), kennisartikelen, Amsterdam- en vergelijkingspagina, llms.txt en llms-full.txt aangepast. Engelse vertalingen toegevoegd, oude Full Service-vertalingen verwijderd, l2l-i18n.js?v=111.
