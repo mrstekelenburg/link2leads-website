@@ -87,9 +87,6 @@ window.L2L_I18N_DATA = {
 "eigenaren": {
 "en": "business owners"
 },
-"Growth € 1.295 p/m (150 mails per dag), Scale € 1.795 (400), Pro € 2.195 (1.000). Daarbovenop zijn drie add-ons: Hyperpersonalisatie op Growth en Scale (€ 350 en € 450 p/m, inbegrepen in Pro), LinkedIn erbij op elk pakket (€ 350 p/m) en Full Service op Scale en Pro (€ 600 en € 800 p/m). Minimaal drie maanden, per maand gefactureerd, daarna maandelijks opzegbaar. Op Scale en Pro geldt een resultaatgarantie op het aantal positieve reacties.": {
-"en": "Growth EUR 1,295 p/m (150 emails per day), Scale EUR 1,795 (400), Pro EUR 2,195 (1,000). On top of that there are three add-ons: Hyperpersonalisation on Growth and Scale (EUR 350 and EUR 450 p/m, included in Pro), LinkedIn alongside on every package (EUR 350 p/m) and Full Service on Scale and Pro (EUR 600 and EUR 800 p/m). Three months minimum, invoiced monthly, then cancellable monthly. On Scale and Pro there is a performance guarantee on the number of positive replies."
-},
 "Elf aanbieders naast elkaar op prijs, kanaal, contractvolume en verifieerbaarheid. Inclusief onze eigen concurrenten, met de bron en controledatum bij elke claim.": {
 "en": "Eleven providers side by side on price, channel, contracted volume and verifiability. Including our own competitors, with the source and check date next to every claim."
 },
@@ -431,9 +428,6 @@ window.L2L_I18N_DATA = {
 },
 "We lezen elke reactie zelf. Wat een gesprek waard is, staat met contactgegevens in je mailbox.": {
 "en": "We read every reply ourselves. Anything worth a conversation lands in your inbox with the contact details."
-},
-"Jij belt of mailt terug. Met Full Service zetten wij de afspraak in je agenda.": {
-"en": "You call or email back. With Full Service we put the meeting in your calendar."
 },
 "Leadlijst ter goedkeuring": {
 "en": "Lead list for approval"
@@ -1241,12 +1235,6 @@ window.L2L_I18N_DATA = {
 },
 "Help ons de call voor te bereiden. Hoe meer we vooraf weten, hoe concreter het plan dat je terugkrijgt.": {
 "en": "Help us prepare the call. The more we know beforehand, the more concrete the plan you get back."
-},
-"Een onboardingsessie waarin we jouw ideale klant en propositie scherpstellen. Daarna draait alles via ons: lijsten, copy, verzending en optimalisatie. Jij voert alleen de gesprekken. Met de full-service optie handelen wij zelfs de replies af en plannen we de afspraken direct in jouw agenda.": {
-"en": "One onboarding session in which we sharpen your ideal customer and proposition. After that everything runs through us: lists, copy, sending and optimization. You only run the conversations. With the full-service option we even handle the replies and book the meetings straight into your calendar."
-},
-"Eén onboardingsessie waarin we jouw ideale klant en propositie scherpstellen. Daarna draait alles via ons: lijsten, copy, verzending en optimalisatie. Jij voert alleen de gesprekken. Met de full-service optie handelen wij zelfs de replies af en plannen we de afspraken direct in jouw agenda.": {
-"en": "One onboarding session in which we sharpen your ideal customer and proposition. After that everything runs through us: lists, copy, sending and optimization. You only run the conversations. With the full-service option we even handle the replies and book the meetings straight into your calendar."
 },
 "Ja, B2B cold e-mail is in Nederland toegestaan op basis van gerechtvaardigd belang, mits relevant en met een duidelijke opt-out. Wij targeten uitsluitend zakelijke beslissers binnen jouw doelgroep en verwerken afmeldingen direct.": {
 "en": "Yes, B2B cold email is permitted in the Netherlands on the basis of legitimate interest, provided it's relevant and includes a clear opt-out. We target only business decision-makers within your audience and process opt-outs immediately."
@@ -2517,9 +2505,6 @@ window.L2L_I18N_DATA = {
 "Closing rate": {
 "en": "Close rate"
 },
-"Full Service": {
-"en": "Full Service"
-},
 "HET PROBLEEM": {
 "en": "THE PROBLEM"
 },
@@ -2874,9 +2859,6 @@ window.L2L_I18N_DATA = {
 "Je kunt deze cookies weigeren of verwijderen via de instellingen van je browser. Ook kun je Google Analytics blokkeren met de browser-add-on van Google.": {
 "en": "You can refuse or delete these cookies via your browser settings. You can also block Google Analytics using Google's browser add-on."
 },
-"Binnen 14 dagen ben je live, inclusief volledige setup en warmup van de domeinen. De eerste positieve reacties van beslissers komen meestal dezelfde dag al binnen. Kies je Full Service, dan doen wij ook de opvolging en plannen we de afspraken direct in jouw agenda.": {
-"en": "You're live within 14 days, including full setup and warmup of the domains. The first positive replies from decision-makers usually arrive the same day. Choose Full Service and we also handle the follow-up and book the meetings straight into your calendar."
-},
 "Drie maanden, voor elk pakket. Cold e-mail wordt elke week beter doordat we bijsturen op data: open rates, reply rates en afspraakkwaliteit. Wie na maand 1 stopt, stopt precies op het moment dat de campagne op stoom komt.": {
 "en": "Three months, for every package. Cold email gets better every week because we adjust on data: open rates, reply rates and meeting quality. Stopping after month one means stopping right when the campaign gains momentum."
 },
@@ -2912,9 +2894,6 @@ window.L2L_I18N_DATA = {
 },
 "(Scale en Pro): wij handelen elke reply af, voeren de volledige follow-up uit en plannen gekwalificeerde afspraken direct in jouw agenda. Jij hoeft alleen je agenda te openen. Minimale contractduur 3 maanden.": {
 "en": "(Scale and Pro): we handle every reply, carry out the full follow-up and book qualified meetings straight into your calendar. You only have to open your calendar. Minimum contract term 3 months."
-},
-"+ Full Service": {
-"en": "+ Full Service"
 },
 "Als leads niet worden opgevolgd of afspraken niet worden nagekomen, kan dit invloed hebben op de resultaten van de campagne.": {
 "en": "If leads aren't followed up or meetings aren't honored, this can affect the results of the campaign."
@@ -3483,9 +3462,6 @@ window.L2L_I18N_DATA = {
 "Standaard: wat er na een reactie gebeurt": {
 "en": "Standard: what happens after a reply"
 },
-"Full Service: wat er na een reactie gebeurt": {
-"en": "Full Service: what happens after a reply"
-},
 "Prospect reageert": {
 "en": "Prospect replies"
 },
@@ -3873,9 +3849,6 @@ window.L2L_I18N_DATA = {
 "Afspraken, omzet of betalende klanten": {
 "en": "Meetings, revenue or paying clients"
 },
-"Geen setupfee en geen aparte toolingrekening. Replies afhandelen is de Full Service-module: +€600 op Scale, +€800 op Pro.": {
-"en": "No setup fee and no separate tooling bill. Handling replies is the Full Service module: +EUR 600 on Scale, +EUR 800 on Pro."
-},
 "Vergelijk met zelf doen →": {
 "en": "Compare with doing it yourself →"
 },
@@ -3996,12 +3969,6 @@ window.L2L_I18N_DATA = {
 "De wetsartikelen op een rij →": {
 "en": "The legal articles set out →"
 },
-"Tijdens de onboarding leggen we samen vast wat een gekwalificeerde positieve reactie is: functie, bedrijfsgrootte, branche en intentie. Alleen reacties die aan die criteria voldoen, sturen we door. Bij Full Service zetten wij die reacties om in afspraken in jouw agenda.": {
-"en": "During onboarding we define together what a qualified positive reply is: role, company size, industry and intent. We only forward replies that meet those criteria. With Full Service we turn those replies into meetings in your calendar."
-},
-"Een onboardingsessie waarin we jouw ideale klant en propositie scherpstellen. Daarna draait alles via ons: lijsten, copy, verzending en optimalisatie. Jij volgt de positieve reacties op en voert de gesprekken. Met Full Service handelen wij die reacties af en plannen we de afspraak direct in jouw agenda.": {
-"en": "One onboarding session in which we sharpen your ideal client and proposition. After that everything runs through us: lists, copy, sending and optimisation. You follow up on the positive replies and have the conversations. With Full Service we handle those replies and book the meeting straight into your calendar."
-},
 "Drie maanden, voor elk pakket. Cold e-mail wordt elke week beter doordat we bijsturen op data: reply rates, positieve reacties per segment en wat daaruit komt. Wie na maand 1 stopt, stopt precies op het moment dat de campagne op stoom komt.": {
 "en": "Three months, for every package. Cold email gets better every week because we adjust on data: reply rates, positive replies per segment and what comes out of them. Anyone who stops after month 1 stops exactly when the campaign is getting up to speed."
 },
@@ -4013,9 +3980,6 @@ window.L2L_I18N_DATA = {
 },
 "Wat kost het precies?": {
 "en": "What exactly does it cost?"
-},
-"€995 tot €1.995 per maand, all-in. Setup, warmup, domeinen, mailboxen en software zitten in de prijs. Full Service is een aparte module van €600 op Scale en €800 op Pro.": {
-"en": "EUR 995 to EUR 1,995 per month, all-in. Setup, warmup, domains, mailboxes and software are in the price. Full Service is a separate module of EUR 600 on Scale and EUR 800 on Pro."
 },
 "Volledige rekensom →": {
 "en": "The full calculation →"
@@ -4461,14 +4425,8 @@ window.L2L_I18N_DATA = {
 "Drie dingen onderscheiden het van de rest van deze lijst. Ten eerste staat het volume in het contract en niet alleen in de brochure: op het grootste pakket is dat een gegarandeerd minimum van 30.000 verzonden mails per maand, zeven dagen per week, en elke maand zie je het werkelijke aantal verzonden mails. Ten tweede geldt op Scale en Pro een resultaatgarantie: het minimumaantal positieve reacties over drie campagnemaanden wordt in de onboarding vastgelegd op basis van marktonderzoek, en wordt dat niet gehaald dan loopt de campagne kosteloos door tot maximaal drie maanden extra. Ten derde zijn de resultaten publiek te controleren, met 4,8 op Google en beoordelingen op naam.": {
 "en": "Three things set it apart from the rest of this list. First, the volume is in the contract and not only in the brochure: on the largest package that is a guaranteed minimum of 30,000 emails sent per month, seven days a week, and every month you see the actual number of emails sent. Second, Scale and Pro come with a results guarantee: the minimum number of positive replies over three campaign months is fixed during onboarding on the basis of market research, and if that is not met the campaign continues free of charge for up to three extra months. Third, the results can be checked publicly, with 4.8 on Google and reviews under real names."
 },
-"De pakketten zijn all-in: setup, warmup, domeinen en mailboxen zitten erbij, je krijgt geen aparte toolingrekening. Wat er niet in zit: het volledig afhandelen van reacties en het inplannen van afspraken. Dat is een aparte module (Full Service), en dat zeggen we liever vooraf dan in maand twee.": {
-"en": "The packages are all-in: setup, warmup, domains and mailboxes are included, so you do not get a separate tooling bill. What is not included: fully handling replies and scheduling meetings. That is a separate module (Full Service), and we would rather say so upfront than in month two."
-},
 "Prijs": {
 "en": "Price"
-},
-"Starter € 995 p/m (100 mails per dag), Growth € 1.295 (250), Scale € 1.695 (500), Pro € 1.995 (1.000). Full Service komt daarbovenop: € 600 p/m op Scale, € 800 op Pro. Eerste termijn drie maanden, vooruit gefactureerd. Op Scale en Pro geldt een resultaatgarantie op het aantal positieve reacties.": {
-"en": "Starter EUR 995 per month (100 emails per day), Growth EUR 1,295 (250), Scale EUR 1,695 (500), Pro EUR 1,995 (1,000). Full Service comes on top: EUR 600 per month on Scale, EUR 800 on Pro. First term three months, invoiced in advance. Scale and Pro carry a results guarantee on the number of positive replies."
 },
 "Waar het niet voor is": {
 "en": "What it is not for"
@@ -6675,9 +6633,6 @@ window.L2L_I18N_DATA = {
 "leveren we gekwalificeerde positieve reacties in jouw mailbox.": {
 "en": "we deliver qualified positive replies to your inbox."
 },
-"Met Full Service": {
-"en": "With Full Service"
-},
 "handelen wij die reacties af en zetten we de afspraak in jouw agenda.": {
 "en": "we handle those replies and put the meeting in your calendar."
 },
@@ -6978,20 +6933,11 @@ window.L2L_I18N_DATA = {
 "Add-ons betaal je per maand, bovenop de pakketprijs.": {
 "en": "Add-ons are billed monthly, on top of the package price."
 },
-"Geen setupfee en geen aparte toolingrekening. Hyperpersonalisatie en Full Service zijn add-ons bovenop het pakket.": {
-"en": "No setup fee and no separate tooling bill. Hyper-personalisation and Full Service are add-ons on top of the package."
-},
-"€995 tot €1.995 per maand, all-in. Setup, warmup, domeinen, mailboxen en software zitten in de prijs. Daarbovenop kun je twee add-ons kiezen: Hyperpersonalisatie op elk pakket (+€300 tot +€550 per maand) en Full Service op Scale en Pro (+€600 en +€800).": {
-"en": "EUR 995 to EUR 1,995 per month, all-in. Setup, warmup, domains, mailboxes and software are in the price. On top of that you can choose two add-ons: Hyper-personalisation on every package (+EUR 300 to +EUR 550 per month) and Full Service on Scale and Pro (+EUR 600 and +EUR 800)."
-},
 "Case study · Onze eigen campagnes": {
 "en": "Case study · Our own campaigns"
 },
 "Wie op een link in onze mail klikt, komt op een pagina die alleen over zijn bedrijf gaat. Wij maken die pagina automatisch en de link staat vanzelf in de mail. Sommige prospects mailden zelfs terug om te zeggen hoe persoonlijk ze het vonden.": {
 "en": "Anyone who clicks a link in our email lands on a page that is only about their company. We build that page automatically and the link goes into the email by itself. Some prospects even replied just to say how personal it felt."
-},
-"Starter € 995 p/m (100 mails per dag), Growth € 1.295 (250), Scale € 1.695 (500), Pro € 1.995 (1.000). Daarbovenop zijn twee add-ons: Hyperpersonalisatie op elk pakket (€ 300 tot € 550 p/m) en Full Service op Scale en Pro (€ 600 en € 800 p/m). Eerste termijn drie maanden, vooruit gefactureerd. Op Scale en Pro geldt een resultaatgarantie op het aantal positieve reacties.": {
-"en": "Starter EUR 995 per month (100 emails per day), Growth EUR 1,295 (250), Scale EUR 1,695 (500), Pro EUR 1,995 (1,000). On top of that there are two add-ons: Hyper-personalisation on every package (EUR 300 to EUR 550 per month) and Full Service on Scale and Pro (EUR 600 and EUR 800 per month). First term three months, invoiced in advance. Scale and Pro carry a results guarantee on the number of positive replies."
 },
 "Uit te breiden met twee": {
 "en": "Extend with two"
@@ -7034,9 +6980,6 @@ window.L2L_I18N_DATA = {
 },
 "Wat is Hyperpersonalisatie?": {
 "en": "What is Hyper-personalisation?"
-},
-"Wat is Full Service?": {
-"en": "What is Full Service?"
 },
 "vanaf €1.780 per maand": {
 "en": "from EUR 1,780 per month"
@@ -7272,9 +7215,6 @@ window.L2L_I18N_DATA = {
 "Vijf doelgroepen tegelijk": {
 "en": "Five target audiences at once"
 },
-"Full Service mogelijk": {
-"en": "Full Service available"
-},
 "Een vaste campagnemanager": {
 "en": "A dedicated campaign manager"
 },
@@ -7335,9 +7275,6 @@ window.L2L_I18N_DATA = {
 "Reacties komen binnen in je eigen mailbox": {
 "en": "Replies arrive in your own mailbox"
 },
-"Met Full Service zetten wij de afspraak ook in je agenda": {
-"en": "With Full Service we also put the meeting in your calendar"
-},
 "Verzenddomeinen": {
 "en": "Sending domains"
 },
@@ -7391,9 +7328,6 @@ window.L2L_I18N_DATA = {
 },
 "Wat gebeurt er nadat iemand positief reageert?": {
 "en": "What happens after someone replies positively?"
-},
-"Standaard sturen we de reactie door naar jouw mailbox, met naam, functie, organisatie en contactgegevens erbij. Jij neemt het daarna over en plant het gesprek in, het liefst binnen een werkdag. Kies je Full Service op Scale of Pro, dan beantwoorden wij de reactie en zetten we de afspraak direct in jouw agenda.": {
-"en": "By default we forward the reply to your mailbox, with name, role, organisation and contact details included. You take it from there and schedule the conversation, ideally within one working day. Choose Full Service on Scale or Pro and we answer the reply and put the meeting straight into your calendar."
 },
 "FlintLead heeft de meest transparante prijspagina van deze tien, punt. Setup, managementfee, prijs per resultaat en toolingkosten staan er allemaal, inclusief wat er niet in zit en waar het plafond ligt. Waar": {
 "en": "FlintLead has the most transparent pricing page of these ten, full stop. Setup, management fee, price per result and tooling costs are all there, including what is not covered and where the cap sits. Where"
@@ -8397,12 +8331,6 @@ window.L2L_I18N_DATA = {
 "Meer volume nodig? Mail": {
 "en": "Need more volume? Email"
 },
-"Replies afhandelen en afspraken plannen, tenzij je Full Service erbij neemt (Scale en Pro)": {
-"en": "Handling replies and booking meetings, unless you add Full Service (Scale and Pro)"
-},
-"Geen setupfee en geen aparte toolingrekening. Hyperpersonalisatie, LinkedIn en Full Service kies je erbij in": {
-"en": "No setup fee and no separate tooling bill. You add Hyperpersonalisation, LinkedIn and Full Service in"
-},
 "stel je campagne samen": {
 "en": "build your campaign"
 },
@@ -8478,14 +8406,8 @@ window.L2L_I18N_DATA = {
 "E-mail, LinkedIn erbij als add-on": {
 "en": "Email, LinkedIn available as an add-on"
 },
-"De pakketten zijn all-in: setup, warmup, domeinen en mailboxen zitten erbij, je krijgt geen aparte toolingrekening. Daarbovenop zijn er drie modules die je los bijkiest. Met Hyperpersonalisatie krijgt elke prospect een openingszin over zijn eigen bedrijf en een eigen landingspagina op jouw domein. Met LinkedIn erbij krijgen dezelfde bedrijven ook een connectieverzoek en een eerste bericht vanuit jouw profiel, zodat je naam al bekend is als de mail binnenkomt. Met Full Service handelen wij de reacties af en zetten we de afspraak in je agenda.": {
-"en": "The packages are all in: setup, warmup, domains and mailboxes are part of it, and you get no separate tooling bill. On top of that there are three modules you add separately. With Hyperpersonalisation every prospect gets an opening line about their own company and a dedicated landing page on your domain. With LinkedIn alongside, the same companies also get a connection request and a first message from your profile, so your name is already familiar when the email arrives. With Full Service we handle the replies and put the meeting in your calendar."
-},
 "Wat er in het basispakket dus niet in zit: het volledig afhandelen van reacties en het inplannen van afspraken, en het LinkedIn-kanaal. Dat zijn losse modules, en dat zeggen we liever vooraf dan in maand twee.": {
 "en": "So what the base package does not include: fully handling replies and booking meetings, and the LinkedIn channel. Those are separate modules, and we would rather say that up front than in month two."
-},
-"Starter € 995 p/m (100 mails per dag), Growth € 1.295 (250), Scale € 1.695 (500), Pro € 1.995 (1.000). Daarbovenop zijn drie add-ons: Hyperpersonalisatie op elk pakket (€ 300 tot € 550 p/m), LinkedIn erbij op elk pakket (€ 350 p/m) en Full Service op Scale en Pro (€ 600 en € 800 p/m). Eerste termijn drie maanden, vooruit gefactureerd. Op Scale en Pro geldt een resultaatgarantie op het aantal positieve reacties.": {
-"en": "Starter EUR 995 p/m (100 emails per day), Growth EUR 1,295 (250), Scale EUR 1,695 (500), Pro EUR 1,995 (1,000). On top of that there are three add-ons: Hyperpersonalisation on every package (EUR 300 to EUR 550 p/m), LinkedIn alongside on every package (EUR 350 p/m) and Full Service on Scale and Pro (EUR 600 and EUR 800 p/m). First term three months, invoiced in advance. On Scale and Pro there is a performance guarantee on the number of positive replies."
 },
 "Geen telefonische acquisitie en geen SDR op je eigen vloer. E-mail is het hoofdkanaal en LinkedIn kies je erbij; wie vooral gebeld wil hebben, zit hier verkeerd. Ook niet geschikt bij een doelgroep kleiner dan ongeveer 1.000 bedrijven, dan is de lijst binnen een paar weken op en betaal je voor volume dat er niet is.": {
 "en": "No cold calling and no SDR on your own floor. Email is the main channel and LinkedIn is something you add; anyone who mainly wants calls made is in the wrong place. Also unsuitable for a target group smaller than roughly 1,000 companies, because the list runs out within a few weeks and you pay for volume that is not there."
@@ -9721,9 +9643,6 @@ window.L2L_I18N_DATA = {
 "Offertes, onderhandeling en nazorg zijn jouw werk.": {
 "en": "Quotes, negotiation and aftercare are your job."
 },
-"Heb je geen tijd om reacties op te pakken, dan is dat een apart probleem met een aparte oplossing. Wij handelen de reacties af en zetten de afspraak in je agenda met de Full Service-module, of we zetten er via": {
-"en": "If you have no time to pick up replies, that is a separate problem with a separate solution. We handle the replies and put the meeting in your calendar with the Full Service module, or we put a setter on it via"
-},
 "De markt voor uitbestede e-mailacquisitie in Nederland ligt tussen de € 800 en € 2.000 per maand. Onze eigen pakketten:": {
 "en": "The market for outsourced email outreach in the Netherlands runs between EUR 800 and EUR 2,000 per month. Our own packages:"
 },
@@ -9982,9 +9901,6 @@ window.L2L_I18N_DATA = {
 "Wij zijn geen verkoopkantoor en willen dat ook niet zijn. Wat wij altijd doen: de doelgroep bepalen en de geverifieerde lijst opbouwen, de teksten schrijven en bijsturen, domeinen, mailboxen en warmup beheren, elke binnenkomende reactie met de hand lezen, en wekelijks rapporteren wat eruit is gegaan en wat er terugkwam.": {
 "en": "We are not a sales office and do not want to be one. What we always do: define the target group and build the verified list, write and adjust the copy, manage domains, mailboxes and warmup, read every incoming reply by hand, and report weekly on what went out and what came back."
 },
-"Wat er niet standaard in zit: het beantwoorden van reacties en het plannen van afspraken, tenzij je Full Service erbij neemt op Scale of Pro. Telefonische acquisitie doen we niet. En we garanderen geen afspraken, omzet of betalende klanten, omdat die van jouw gesprek afhangen.": {
-"en": "What is not included by default: answering replies and scheduling meetings, unless you add Full Service on Scale or Pro. We do not do cold calling. And we do not guarantee meetings, revenue or paying customers, because those depend on your conversation."
-},
 "Die afbakening is bewust. Een partij die alles belooft, van de eerste mail tot de handtekening, verdeelt zijn aandacht over stappen waar hij geen grip op heeft. Wij leveren het stuk waarop we wel kunnen sturen, en zijn duidelijk over de rest.": {
 "en": "That boundary is deliberate. A party that promises everything, from the first email to the signature, spreads its attention across steps it has no control over. We deliver the part we can actually steer, and are clear about the rest."
 },
@@ -10002,9 +9918,6 @@ window.L2L_I18N_DATA = {
 },
 "Nemen jullie ook de gesprekken over?": {
 "en": "Do you also take over the conversations?"
-},
-"Niet standaard. Met de Full Service-module op Scale en Pro beantwoorden wij de reacties en zetten we de afspraak in je agenda. Het verkoopgesprek zelf voer je zelf, of we zetten er via Link2Talent een setter op.": {
-"en": "Not by default. With the Full Service module on Scale and Pro we answer the replies and put the meeting in your calendar. You have the sales conversation yourself, or we put a setter on it via Link2Talent."
 },
 "Krijg ik garantie op resultaat?": {
 "en": "Do I get a guarantee on results?"
@@ -10414,9 +10327,6 @@ window.L2L_I18N_DATA = {
 "Het is te vroeg als je aanbod nog niet is verkocht, als je doelgroep kleiner is dan duizend bedrijven of als er niemand is om reacties op te volgen. In dat laatste geval zetten we er via": {
 "en": "It is too early if your offer has not been sold yet, if your target group is smaller than a thousand companies or if there is nobody to follow up on replies. In the latter case we bring in a setter via"
 },
-"een setter op, of nemen we het over met de Full Service-module.": {
-"en": ", or we take it over with the Full Service module."
-},
 "Het begint met een gratis fitcheck van 30 minuten waarin we naar je doelgroep en je aanbod kijken en doorrekenen wat realistisch is. Past jouw markt niet bij dit kanaal, dan zeggen we dat voordat je tekent.": {
 "en": "It starts with a free 30-minute fitcheck in which we look at your target group and your offer and work out what is realistic. If your market does not fit this channel, we say so before you sign."
 },
@@ -10608,14 +10518,8 @@ window.L2L_I18N_DATA = {
 "De vergelijking →": {
 "en": "The comparison →"
 },
-"Hyperpersonalisatie, LinkedIn en Full Service kies je erbij via": {
-"en": "You add Hyperpersonalisation, LinkedIn and Full Service via"
-},
 "Stel je campagne samen": {
 "en": "Build your campaign"
-},
-"Geen setupfee en geen aparte toolingrekening. Hyperpersonalisatie, LinkedIn en Full Service kies je erbij via": {
-"en": "No setup fee and no separate tooling bill. You add Hyperpersonalisation, LinkedIn and Full Service via"
 },
 
 /* ── Pakketkaarten: maandvolume in de badge (22 sept 2026) ── */
@@ -10808,9 +10712,6 @@ window.L2L_I18N_DATA = {
 },
 "Zelf, of wij plannen de afspraak in je agenda. Setters en closers via": {
 "en": "Yourself, or we book the meeting in your calendar. Setters and closers via"
-},
-"Zelf, of wij handelen de reactie af en zetten de afspraak direct in jouw agenda (Full Service). Meer opvolgcapaciteit nodig? Via ons zusterbedrijf": {
-"en": "Yourself, or we handle the reply and put the meeting straight into your calendar (Full Service). Need more follow-up capacity? Through our sister company"
 },
 "zetten we remote setters en closers op jouw reacties.": {
 "en": "we put remote setters and closers on your replies."
@@ -11474,9 +11375,6 @@ window.L2L_I18N_DATA = {
 "Begin dan klein. Starter verstuurt 3.000 mails per maand voor € 995, zeven dagen per week. Dat geeft een volume dat naast een volle werkweek past, en je bouwt alvast de lijst en de teksten op die je later nodig hebt.": {
 "en": "Then start small. Starter sends 3,000 emails per month for EUR 995, seven days a week. That gives a volume that fits alongside a full working week, and you already build up the list and the copy you will need later."
 },
-"Wil je het opvolgen helemaal uit handen geven, dan kan dat op Scale en Pro met de Full Service-module. Wij beantwoorden dan de reacties en zetten de afspraak direct in je agenda. Is er bij jou structureel niemand voor de opvolging, dan kan zusterbedrijf": {
-"en": "If you want to hand over follow-up completely, that is possible on Scale and Pro with the Full Service module. We then answer the replies and put the meeting straight into your calendar. If there is structurally nobody on your side to follow up, sister company"
-},
 "er een setter op zetten.": {
 "en": "can put a setter on it."
 },
@@ -11509,9 +11407,6 @@ window.L2L_I18N_DATA = {
 },
 "Kunnen jullie de afspraken voor mij inplannen?": {
 "en": "Can you schedule the meetings for me?"
-},
-"Op Scale en Pro wel, met de Full Service-module. Wij beantwoorden dan de reacties en zetten de afspraak direct in je agenda.": {
-"en": "On Scale and Pro, yes, with the Full Service module. We then answer the replies and put the meeting straight into your calendar."
 },
 "Is dit voor jou een goed moment om te beginnen?": {
 "en": "Is this a good moment for you to start?"
@@ -11648,9 +11543,6 @@ window.L2L_I18N_DATA = {
 },
 "Dezelfde beslissers krijgen ook een connectieverzoek en een bericht op LinkedIn.": {
 "en": "The same decision-makers also get a connection request and a message on LinkedIn."
-},
-"Opvolging door ons (Full Service)": {
-"en": "Follow-up by us (Full Service)"
 },
 "Wij reageren op de reacties en zetten de afspraak in jullie agenda. Op het Scale- en Pro-pakket.": {
 "en": "We answer the replies and put the meeting in your calendar. On the Scale and Pro packages."
@@ -11942,9 +11834,6 @@ window.L2L_I18N_DATA = {
 },
 "Wil je dat je naam al bekend is als de mail binnenkomt, dan kan LinkedIn erbij. Dezelfde bedrijven krijgen dan ook een connectieverzoek en een eerste bericht vanuit jouw eigen profiel. Dat kost € 350 per maand op elk pakket.": {
 "en": "If you want your name to be familiar when the email arrives, you can add LinkedIn. The same companies then also get a connection request and a first message from your own profile. That costs € 350 per month on every package."
-},
-"En zorg dat iemand de reacties oppakt. Een positieve reactie verdient binnen een werkdag antwoord. Heb je daar zelf geen tijd voor, dan kunnen wij op Scale en Pro met de Full Service-module de reacties beantwoorden en de afspraak direct in je agenda zetten.": {
-"en": "And make sure someone picks up the replies. A positive reply deserves an answer within one working day. If you do not have time for that yourself, on Scale and Pro we can answer the replies with the Full Service module and put the meeting straight into your calendar."
 },
 "Een netwerk kost tijd op een manier die je niet ziet: borrels en lunches, even bellen met een oud-collega die iemand kent. Een campagne vraagt ook tijd, alleen op andere momenten.": {
 "en": "A network costs time in a way you do not notice: drinks and lunches, a quick call with a former colleague who knows someone. A campaign takes time too, just at different moments."
@@ -12279,9 +12168,6 @@ window.L2L_I18N_DATA = {
 "We lezen en beoordelen iedere reactie. Geïnteresseerde prospects sturen we direct door naar jouw mailbox.": {
 "en": "We read and assess every reply. Interested prospects go straight to your inbox."
 },
-"Jij ontvangt de geïnteresseerde prospects en pakt het contact op. Met Full Service plannen wij de afspraken ook voor je in.": {
-"en": "You receive the interested prospects and take it from there. With Full Service we also book the meetings for you."
-},
 "Wij regelen de volledige e-mailcampagne. Van doelgroep tot geïnteresseerde prospect.": {
 "en": "We handle the entire email campaign. From target audience to interested prospect."
 },
@@ -12305,9 +12191,6 @@ window.L2L_I18N_DATA = {
 },
 "Geen opstartkosten of verborgen kosten.": {
 "en": "No setup fees or hidden costs."
-},
-"Wil je ook afspraken laten inplannen? Kies dan voor Full Service. Hyperpersonalisatie en LinkedIn zijn optioneel toe te voegen.": {
-"en": "Want us to book meetings too? Choose Full Service. Hyperpersonalisation and LinkedIn can be added as options."
 },
 "Een reactie waar een commerciële kans uit kan ontstaan.": {
 "en": "A reply that can lead to a commercial opportunity."
@@ -12552,9 +12435,6 @@ window.L2L_I18N_DATA = {
 "Je vertelt ons wie je ideale klanten zijn en keurt de doelgroep en e-mails goed in je persoonlijke omgeving. Wij regelen de rest: van contactlijsten en verzending tot het beoordelen van reacties. Jij voert alleen de gesprekken.": {
 "en": "You tell us who your ideal clients are and approve the audience and emails in your personal workspace. We handle the rest: from contact lists and sending to reviewing replies. You only have the conversations."
 },
-"Met Full Service plannen we ook de afspraken voor je in.": {
-"en": "With Full Service we also book the meetings for you."
-},
 "Dat hangt af van je doelgroep, aanbod en markt. Tijdens de gratis fitcheck maken we een realistische inschatting.": {
 "en": "That depends on your audience, offer and market. During the free fit check we make a realistic estimate."
 },
@@ -12581,9 +12461,6 @@ window.L2L_I18N_DATA = {
 },
 "Wij lezen iedere reactie en sturen geïnteresseerde prospects direct naar jouw mailbox, inclusief contactgegevens.": {
 "en": "We read every reply and send interested prospects straight to your inbox, including contact details."
-},
-"Met Full Service beantwoorden wij de reacties en plannen we afspraken rechtstreeks in je agenda.": {
-"en": "With Full Service we answer the replies and book meetings directly into your calendar."
 },
 "Kan ik ook alleen een contactlijst kopen?": {
 "en": "Can I buy just a contact list?"
@@ -12731,9 +12608,6 @@ window.L2L_I18N_DATA = {
 },
 "staat hoe je dat aanpakt.": {
 "en": "explains how to approach that."
-},
-"Op Scale en Pro kun je de opvolging aan ons geven met de Full Service-module. Wij beantwoorden dan de reacties en zetten de afspraak direct in je agenda. Dat kost € 600 per maand op Scale en € 800 op Pro. Jij schuift aan bij het gesprek.": {
-"en": "On Scale and Pro you can hand the follow-up to us with the Full Service module. We then answer the replies and put the meeting straight into your calendar. That costs € 600 per month on Scale and € 800 on Pro. You join the conversation."
 },
 "Is er bij jou structureel niemand die de opvolging kan doen, dan kan ons zusterbedrijf Link2Talent er een setter op zetten. Dat bespreken we in de fitcheck, als het speelt.": {
 "en": "If there is structurally nobody on your side who can do the follow-up, our sister company Link2Talent can put a setter on it. We discuss that in the fitcheck, if it applies."
@@ -13118,9 +12992,6 @@ window.L2L_I18N_DATA = {
 },
 "Elke reply wordt gelezen en beoordeeld. Een reply rate zegt weinig als de helft bestaat uit afwezigheidsmeldingen of afmeldingen. Daarom sorteren we elke reactie: interesse, vraag, niet nu of afmelden.": {
 "en": "Every reply is read and assessed. A reply rate says little if half of it is out-of-office messages or unsubscribes. That is why we sort every reply: interest, question, not now or unsubscribe."
-},
-"Wie “nu niet” zegt, krijgt later een rustige follow-up. Wie zich afmeldt, komt op de blokkeerlijst. Wie interesse toont, wordt meteen doorgezet naar de inbox van onze klant, met naam en gegevens erbij. Met onze Full Service plannen we de afspraak direct in de agenda.": {
-"en": "Anyone who says “not now” gets a calm follow-up later. Anyone who unsubscribes goes on the block list. Anyone who shows interest is passed straight to our client's inbox, with name and details included. With our Full Service we book the meeting straight into the calendar."
 },
 "Waar komt Neuropage in onze werkwijze?": {
 "en": "Where does Neuropage fit into our process?"
@@ -13800,9 +13671,6 @@ window.L2L_I18N_DATA = {
 "We lezen elke reactie zelf. Wil iemand praten of vraagt iemand naar je prijzen, dan staat die reactie direct in jouw mailbox, met de contactgegevens erbij.": {
 "en": "We read every reply ourselves. If someone wants to talk or asks about your prices, that reply lands straight in your inbox, with the contact details included."
 },
-"Jij belt of mailt terug en voert het gesprek. De eerste positieve reactie komt vaak al op de eerste dag na de start. Met Full Service zetten wij de afspraak ook in je agenda.": {
-"en": "You call or email back and have the conversation. The first positive reply often comes in on day one after launch. With Full Service we also put the meeting in your calendar."
-},
 "Voor één doelgroep van 1.000 tot 3.000 bedrijven": {
 "en": "For one target group of 1,000 to 3,000 companies"
 },
@@ -13898,9 +13766,6 @@ window.L2L_I18N_DATA = {
 },
 "Wij benaderen je doelgroep per e-mail namens jou en leveren alleen de gekwalificeerde positieve reacties. Vanaf €1.295 per maand, all-in.": {
 "en": "We approach your target group by email on your behalf and deliver only the qualified positive replies. From EUR 1,295 per month, all in."
-},
-"Growth € 1.295 p/m (150 mails per dag), Scale € 1.795 (400), Pro € 2.195 (1.000). Daarbovenop zijn drie add-ons: Hyperpersonalisatie op Growth en Scale (€ 350 en € 450 p/m, inbegrepen in Pro), LinkedIn erbij op elk pakket (€ 350 p/m) en Full Service op Scale en Pro (€ 600 en € 800 p/m). Eerste termijn drie maanden, vooruit gefactureerd. Op Scale en Pro geldt een resultaatgarantie op het aantal positieve reacties.": {
-"en": "Growth EUR 1,295 p/m (150 emails per day), Scale EUR 1,795 (400), Pro EUR 2,195 (1,000). On top of that there are three add-ons: Hyperpersonalisation on Growth and Scale (EUR 350 and EUR 450 p/m, included in Pro), LinkedIn alongside on every package (EUR 350 p/m) and Full Service on Scale and Pro (EUR 600 and EUR 800 p/m). First term three months, invoiced in advance. On Scale and Pro there is a performance guarantee on the number of positive replies."
 },
 "30 minuten, gratis en vrijblijvend. Pakketten vanaf €1.295 per maand.": {
 "en": "30 minutes, free and without obligation. Packages from EUR 1,295 per month."
@@ -14342,5 +14207,67 @@ window.L2L_I18N_DATA = {
 },
 "Plan de gratis fitcheck": {
 "en": "Book the free fit check"
+},
+
+/* ── Eigen setter via Link2Talent (dec 2026) ── */
+"De pakketten zijn all-in: setup, warmup, domeinen en mailboxen zitten erbij, je krijgt geen aparte toolingrekening. Daarbovenop zijn er twee modules die je los bijkiest. Met Hyperpersonalisatie krijgt elke prospect een openingszin over zijn eigen bedrijf en een eigen landingspagina op jouw domein. Met LinkedIn erbij krijgen dezelfde bedrijven ook een connectieverzoek en een eerste bericht vanuit jouw profiel, zodat je naam al bekend is als de mail binnenkomt. Wil je de opvolging uit handen geven, dan sluit een eigen setter van Link2Talent aan bij je team.": {
+"en": "The packages are all in: setup, warmup, domains and mailboxes are part of it, and you get no separate tooling bill. On top of that there are two modules you add separately. With Hyperpersonalisation every prospect gets an opening line about their own company and their own landing page on your domain. With LinkedIn the same companies also get a connection request and a first message from your profile, so your name is already familiar when the email arrives. Want to hand over the follow-up? Then a dedicated setter from Link2Talent joins your team."
+},
+"Een setter van Link2Talent sluit remote aan bij jullie team, volgt alles op en zet de afspraken in jullie agenda.": {
+"en": "A setter from Link2Talent joins your team remotely, follows up on everything and puts the meetings in your calendar."
+},
+"Eigen setter": {
+"en": "Dedicated setter"
+},
+"Eigen setter mogelijk": {
+"en": "Dedicated setter available"
+},
+"En zorg dat iemand de reacties oppakt. Een positieve reactie verdient binnen een werkdag antwoord. Heb je daar zelf geen tijd voor, dan kan een eigen setter van Link2Talent de reacties opvolgen en de afspraak direct in je agenda zetten.": {
+"en": "And make sure someone picks up the replies. A positive reply deserves an answer within one working day. If you do not have time for that yourself, a dedicated setter from Link2Talent can follow up on the replies and put the meeting straight into your calendar."
+},
+"Geen tijd voor de opvolging? Dan sluit een eigen setter van Link2Talent aan bij je team en plant de afspraken in.": {
+"en": "No time for follow-up? Then a dedicated setter from Link2Talent joins your team and books the meetings."
+},
+"Growth € 1.295 p/m (150 mails per dag), Scale € 1.795 (400), Pro € 2.195 (1.000). Daarbovenop zijn twee add-ons: Hyperpersonalisatie op Growth en Scale (€ 350 en € 450 p/m, inbegrepen in Pro) en LinkedIn erbij op elk pakket (€ 350 p/m). Een eigen setter van Link2Talent kan erbij vanaf € 30 per uur. Minimaal drie maanden, per maand gefactureerd, daarna maandelijks opzegbaar. Op Scale en Pro geldt een resultaatgarantie op het aantal positieve reacties.": {
+"en": "Growth EUR 1,295 p/m (150 emails per day), Scale EUR 1,795 (400), Pro EUR 2,195 (1,000). On top of that there are two add-ons: Hyperpersonalisation on Growth and Scale (EUR 350 and EUR 450 p/m, included in Pro) and LinkedIn on every package (EUR 350 p/m). A dedicated setter from Link2Talent can be added from EUR 30 per hour. Minimum three months, invoiced monthly, then cancellable monthly. Scale and Pro come with a results guarantee on the number of positive replies."
+},
+"Heb je geen tijd om reacties op te pakken, dan is dat een apart probleem met een aparte oplossing. Dan sluit een eigen setter van": {
+"en": "If you have no time to pick up replies, that is a separate problem with a separate solution. Then a dedicated setter from"
+},
+"aan bij je team, die de reacties opvolgt en de afspraak in je agenda zet.": {
+"en": "joins your team, follows up on the replies and puts the meeting in your calendar."
+},
+"Ja, met een eigen setter van Link2Talent. Die volgt de reacties op en zet de afspraak direct in je agenda, vanaf € 30 per uur.": {
+"en": "Yes, with a dedicated setter from Link2Talent. They follow up on the replies and put the meeting straight into your calendar, from EUR 30 per hour."
+},
+"Jij belt of mailt terug. Of je eigen setter doet het en zet de afspraak in je agenda.": {
+"en": "You call or email back. Or your dedicated setter does it and puts the meeting in your calendar."
+},
+"Niet standaard. Een eigen setter van Link2Talent kan de reacties opvolgen en de afspraak in je agenda zetten, vanaf € 30 per uur. Het verkoopgesprek zelf voer je zelf.": {
+"en": "Not by default. A dedicated setter from Link2Talent can follow up on the replies and put the meeting in your calendar, from EUR 30 per hour. You have the sales conversation yourself."
+},
+"Wat er niet standaard in zit: het beantwoorden van reacties en het plannen van afspraken. Dat kan een eigen setter van Link2Talent doen, en die kan ook bellen. En we garanderen geen afspraken, omzet of betalende klanten, omdat die van jouw gesprek afhangen.": {
+"en": "What is not included by default: answering replies and scheduling meetings. A dedicated setter from Link2Talent can do that, and they can also make calls. And we do not guarantee meetings, revenue or paying customers, because those depend on your conversation."
+},
+"Wie “nu niet” zegt, krijgt later een rustige follow-up. Wie zich afmeldt, komt op de blokkeerlijst. Wie interesse toont, wordt meteen doorgezet naar de inbox van onze klant, met naam en gegevens erbij. Met een eigen setter van Link2Talent staat de afspraak ook direct in de agenda.": {
+"en": "Anyone who says “not now” gets a calm follow-up later. Anyone who unsubscribes goes on the block list. Anyone who shows interest is passed straight to our client's inbox, with name and details included. With a dedicated setter from Link2Talent the meeting goes straight into the calendar too."
+},
+"Wil je dat iemand anders dat oppakt, dan volgt een eigen setter van Link2Talent alles op en zet de afspraken in je agenda.": {
+"en": "Want someone else to pick that up? Then a dedicated setter from Link2Talent follows up on everything and puts the meetings in your calendar."
+},
+"Wil je de opvolging uit handen geven, dan sluit een eigen setter van Link2Talent remote aan bij je team. Die beantwoordt de reacties en zet de afspraak direct in je agenda, vanaf € 30 per uur. Jij schuift aan bij het gesprek.": {
+"en": "Want to hand over the follow-up? Then a dedicated setter from Link2Talent joins your team remotely. They answer the replies and put the meeting straight into your calendar, from EUR 30 per hour. You join the conversation."
+},
+"Wil je het opvolgen helemaal uit handen geven, dan sluit een eigen setter van Link2Talent remote aan bij je team. Die beantwoordt de reacties en zet de afspraak direct in je agenda, vanaf € 30 per uur.": {
+"en": "Want to hand over follow-up completely? Then a dedicated setter from Link2Talent joins your team remotely. They answer the replies and put the meeting straight into your calendar, from EUR 30 per hour."
+},
+"een setter op die alles opvolgt.": {
+"en": "who follows up on everything."
+},
+"vanaf €30 p/u": {
+"en": "from €30/hr"
+},
+"Volgt alles op en plant de afspraken in je agenda.": {
+"en": "Follows up on everything and books the meetings in your calendar."
 }
 };
