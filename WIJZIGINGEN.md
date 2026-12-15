@@ -1,3 +1,9 @@
+**15 december 2026: lijn die zichzelf tekent bij het scrollen, en twee correcties**
+- Nieuw: `assets/flowlijn.js`. Boven het blauwe garantieblok tekent een lijn zichzelf mee met het scrollen en loopt het blok in.
+- Cases: een kaart in de carrousel verspringt niet meer als je er met de muis op staat.
+- Samensteller: linker- en rechterkant zijn op computer even hoog. Zelfde op link2leads.co.
+- Geen tekstwijzigingen, dus geen vertalingen nodig.
+
 **3 december 2026: herofilm met voice-over**
 - `assets/video/herofilm-v6.mp4`: herofilm met de stem van Demi die vertelt wat er gebeurt; muziek zakt weg onder de stem. Engelse versie (`herofilm-v5-en.mp4`) ongewijzigd.
 

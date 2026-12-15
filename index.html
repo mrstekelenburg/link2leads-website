@@ -2994,6 +2994,7 @@ html body section.logo-marquee-section{padding-top:0!important;padding-bottom:20
 </div>
 </section>
 <!-- BLAUWE BAND -->
+<div class="flowlijn" data-vorm="mail" aria-hidden="true"></div>
 <section class="bb-section reveal" aria-labelledby="bb-h">
 <style>
 .bb-section{padding:0 24px;margin:36px 0 40px}
@@ -3433,7 +3434,8 @@ window.l2cf=function(root,cards,opts){
 .cs-carousel .cs-sticker,.cs-carousel .cs-track,.cs-carousel .cs-nav,.cs-carousel .cs-swipe{display:none!important}
 .cst-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1100px;margin:0 auto 28px}
 .cst{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:28px 26px;border-radius:20px;text-align:left;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.012));border:1px solid rgba(126,179,255,.14);box-shadow:0 20px 50px rgba(0,0,0,.35);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
-.cst:hover,.cst:focus-visible{transform:translateY(-5px);border-color:rgba(91,143,245,.5);box-shadow:0 30px 70px rgba(47,111,237,.22)}
+.cst:not(.l2cf-card):hover,.cst:not(.l2cf-card):focus-visible{transform:translateY(-5px)}
+.cst:hover,.cst:focus-visible{border-color:rgba(91,143,245,.5);box-shadow:0 30px 70px rgba(47,111,237,.22)}
 .cst-who{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);margin-bottom:10px}
 .cst-who img,.cst-who .cs-logo-np{width:36px;height:36px;border-radius:9px;object-fit:cover;background:#fff}
 .cst-big{font-size:clamp(38px,4.4vw,52px);font-weight:800;letter-spacing:-2px;line-height:1;background:linear-gradient(135deg,#7EB3FF,#2F6FED);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -3958,6 +3960,16 @@ r2.addEventListener('click',function(e){if(Math.abs(e.clientX-sx)>8||Math.abs(e.
     font-family:var(--f);font-size:14.5px;font-weight:700;box-shadow:0 6px 24px rgba(47,111,237,.3);transition:opacity .2s,transform .2s;}
   .cfg-btn:hover{opacity:.9;transform:translateY(-2px);}
   .cfg-note{margin:14px 0 0;font-size:13px;line-height:1.55;color:var(--muted);}
+  /* linker- en rechterkant even hoog, onder- en bovenkant gelijk */
+  @media(min-width:901px){
+    .cfg-grid{align-items:stretch;}
+    .cfg-grid > aside{position:static;align-self:stretch;}
+    .cfg-left{display:flex;flex-direction:column;}
+    .cfg-left > div{display:flex;flex-direction:column;flex:1 1 auto;}
+    .cfg-left > div:last-child{flex-grow:4;}
+    .cfg-pk{flex:1;}
+    .cfg-opts{flex:1;grid-auto-rows:1fr;}
+  }
   .cfg-foot{margin:18px 0 0;font-size:13.5px;line-height:1.6;color:var(--muted);text-align:center;}
   @media(max-width:900px){
     .cfg-grid{grid-template-columns:1fr;}
@@ -4906,7 +4918,8 @@ a.lp-stat:hover .lp-s{color:#fff}
 .cst.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .3s}
 .cst::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(47,111,237,.22),transparent 45%);opacity:0;transition:opacity .3s}
 .cst:hover::before{opacity:1}
-.cst:hover{transform:translateY(-4px)!important;border-color:rgba(126,179,255,.45)!important;box-shadow:0 26px 60px rgba(0,0,0,.45),0 0 0 1px rgba(47,111,237,.25),0 18px 50px -20px rgba(47,111,237,.6)!important}
+.cst:not(.l2cf-card):hover{transform:translateY(-4px)!important}
+.cst:hover{border-color:rgba(126,179,255,.45)!important;box-shadow:0 26px 60px rgba(0,0,0,.45),0 0 0 1px rgba(47,111,237,.25),0 18px 50px -20px rgba(47,111,237,.6)!important}
 .cst:hover .cst-go{transform:translateX(3px)}.cst-go{transition:transform .25s}
 @media(prefers-reduced-motion:reduce){.cst{opacity:1;transform:none}}
 </style>
@@ -4951,5 +4964,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 .s4v-row{padding:8px 11px!important}
 .s4v-row>div:first-child{font-size:13px}
 </style>
+<script src="/assets/flowlijn.js?v=1" defer></script>
 </body>
 </html>
