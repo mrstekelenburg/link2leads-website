@@ -1,5 +1,23 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"20+ reviews": {
+"en": "20+ reviews"
+},
+"op basis van 20+ reviews via Google, WhatsApp en mail": {
+"en": "based on 20+ reviews via Google, WhatsApp and email"
+},
+"4,8 van 5 sterren op basis van 20+ reviews": {
+"en": "4.8 out of 5 stars based on 20+ reviews"
+},
+"Goede samenwerking, snelle en heldere communicatie. Echt aan te raden om een samenwerking mee te starten.": {
+"en": "Good collaboration, fast and clear communication. Really recommended as a partner to start working with."
+},
+", met een 4,8 op basis van 20+ reviews.": {
+"en": ", rated 4.8 based on 20+ reviews."
+},
+"4,8 (20+ reviews)": {
+"en": "4.8 (20+ reviews)"
+},
 "“Ik ben de hele dag druk met opvolgen, en dat is precies de bedoeling van de samenwerking. Sterke copy, echt verstand van e-mailmarketing.”": {
 "en": "“I'm busy following up all day, and that's exactly the point of the collaboration. Strong copy, real expertise in email marketing.”"
 },
