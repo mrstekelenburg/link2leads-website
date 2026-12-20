@@ -1,3 +1,10 @@
+**20 december 2026: pagina leadgeneratie uitbesteden en teller voor de fitcheck-route**
+- Nieuw: `leadgeneratie-uitbesteden.html`, in de footer van alle pagina's en in `llms.txt`.
+- Nieuw: `api/teller.js` en een blok in `assets/tracking.js` (v=6). Telt anoniem agenda gezien, fitcheckknop, datum, tijd, gegevens en geboekt, plus contact, WhatsApp en leads. Geen cookie, IP-adres of bezoekerscode. Opslag in Supabase, tabel `site_teller`; per week in view `site_teller_week`.
+- `privacy.html`: de telling staat bij "Altijd" onder Cookies en bronvermelding.
+- `kennis/wat-kost-b2b-leadgeneratie.html`: fout over bellen hersteld. De regel van 1 juli 2026 gaat over consumenten, niet over bedrijven.
+- Engels in `assets/i18n/l2l-i18n-data.js`, alle pagina's op `l2l-i18n.js?v=115`.
+
 **20 december 2026: vindbaarheid in Google en AI**
 - `sitemap.xml`: `/preview-home` eruit (gaf een 404). `scripts/sitemap-lastmod.js` haalt pagina's die niet meer bestaan voortaan zelf weg.
 - `energie.html` en `industrie.html`: prijzen in de structured data van 995-1.995 (4 pakketten) naar 1.295-2.195 (3 pakketten).
