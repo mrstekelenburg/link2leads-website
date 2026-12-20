@@ -1,5 +1,230 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+". De uitgebreide rekensom per kanaal staat in": {
+"en": ". The full calculation per channel is in"
+},
+". Wil je aanbieders vergelijken, kijk dan bij": {
+"en": ". If you want to compare providers, see"
+},
+"In de gratis fitcheck van 30 minuten kijken we naar je doelgroep, je aanbod en wat je realistisch kunt verwachten. Je krijgt een concreet plan voor je eerste campagne, met volume, boodschap en de datum waarop je live kunt.": {
+"en": "In the free 30-minute fit check we look at your target group, your offer and what you can realistically expect. You get a concrete plan for your first campaign, with volume, message and the date you can go live."
+},
+"uitbesteden: wat het kost": {
+"en": "outsourcing: what it costs"
+},
+"Cookieloze bezoekersstatistieken en een telling van klikken richting een gesprek, zonder dat we zien wie je bent": {
+"en": "Cookieless visitor statistics and a count of clicks towards a call, without us seeing who you are"
+},
+"Duurder per contactmoment, maar je hoort direct waarom iemand nee zegt. Werkt goed bij complexe proposities die uitleg nodig hebben en bij kleine doelgroepen waar je elk bedrijf wilt spreken. Let op: consumenten ongevraagd bellen mag sinds 1 juli 2026 niet meer.": {
+"en": "More expensive per contact moment, but you hear straight away why someone says no. Works well for complex propositions that need explaining and for small target groups where you want to speak to every company. Note: calling consumers without being asked has not been allowed since 1 July 2026."
+},
+"Een bureau laten zoeken naar je volgende klant. Wat je dan precies koopt, wat het per kanaal kost en wanneer je het beter zelf kunt doen.": {
+"en": "Having an agency look for your next client. What exactly you are buying, what each channel costs and when you are better off doing it yourself."
+},
+"Vier vormen en hun prijs": {
+"en": "Four types and their price"
+},
+"Hoe je betaalt": {
+"en": "How you pay"
+},
+"Zo kies je een bureau": {
+"en": "How to choose an agency"
+},
+"Hoe wij het doen": {
+"en": "How we do it"
+},
+"€ 995 tot € 2.200": {
+"en": "EUR 995 to EUR 2,200"
+},
+"Positieve reacties van bedrijven in je doelgroep": {
+"en": "Positive replies from companies in your target group"
+},
+"€ 1.500 tot € 4.000": {
+"en": "EUR 1,500 to EUR 4,000"
+},
+"€ 800 tot € 2.500": {
+"en": "EUR 800 to EUR 2,500"
+},
+"Connecties die uitlopen op een gesprek": {
+"en": "Connections that turn into a conversation"
+},
+"€ 1.000 tot € 10.000 of meer": {
+"en": "EUR 1,000 to EUR 10,000 or more"
+},
+"Leadgeneratie uitbesteden betekent dat een bureau namens jou bedrijven zoekt en benadert, of aanvragen voor je binnenhaalt. Jij krijgt de mensen die interesse tonen en voert het gesprek.": {
+"en": "Outsourcing lead generation means an agency finds and approaches companies on your behalf, or brings in enquiries for you. You get the people who show interest and have the conversation."
+},
+"In Nederland kost leadgeneratie uitbesteden voor B2B meestal tussen de € 800 en € 4.000 per maand, afhankelijk van het kanaal. Koude e-mail zit aan de onderkant en bereikt de meeste bedrijven per euro. Bellen is duurder en past beter bij een kleine doelgroep. Advertenties werken als mensen al zoeken naar wat jij verkoopt.": {
+"en": "In the Netherlands, outsourcing B2B lead generation usually costs between EUR 800 and EUR 4,000 per month, depending on the channel. Cold email is at the lower end and reaches the most companies per euro. Calling costs more and suits a small target group better. Ads work when people are already searching for what you sell."
+},
+"Link2Leads doet het e-mailkanaal, met LinkedIn als uitbreiding. Dat kost € 1.295 tot € 2.195 per maand, all-in en met een minimale looptijd van drie maanden.": {
+"en": "Link2Leads handles the email channel, with LinkedIn as an add-on. That costs EUR 1,295 to EUR 2,195 per month, all-in and with a minimum term of three months."
+},
+"Marktprijzen op basis van gepubliceerde tarieven van Nederlandse aanbieders, gecontroleerd op 3 september 2026. Exclusief btw.": {
+"en": "Market prices based on published rates of Dutch providers, checked on 3 September 2026. Excluding VAT."
+},
+"Verkoop je iets waar niemand op zoekt, dan heb je weinig aan advertenties en moet je zelf het contact beginnen. Dat heet koude acquisitie. Hoe zo’n traject verloopt, lees je in": {
+"en": "If you sell something nobody searches for, ads won’t do much and you have to make the first move yourself. That is called cold outreach. How that works is covered in"
+},
+"De uitgebreide rekensom per kanaal staat in": {
+"en": "The full calculation per channel is in"
+},
+"wat kost B2B leadgeneratie": {
+"en": "what does B2B lead generation cost"
+},
+"Vast maandbedrag.": {
+"en": "Fixed monthly fee."
+},
+"Je weet wat je betaalt en het werkvolume ligt vast. Let op of dat volume ook in het contract staat.": {
+"en": "You know what you pay and the amount of work is fixed. Check whether that volume is in the contract too."
+},
+"Per afspraak.": {
+"en": "Per meeting."
+},
+"In de markt reken je op 150 tot 400 euro per geplande afspraak. Het bureau bepaalt dan mee wat een goede afspraak is, dus leg die definitie vooraf vast.": {
+"en": "In the market, expect 150 to 400 euros per booked meeting. The agency then has a say in what counts as a good meeting, so agree on that definition beforehand."
+},
+"Per lead.": {
+"en": "Per lead."
+},
+"Klinkt goedkoop, maar een lead kan ook een ingevuld formulier of een regel in een bestand zijn. Vraag wat er geteld wordt.": {
+"en": "Sounds cheap, but a lead can also be a completed form or a row in a file. Ask what is being counted."
+},
+"Heb je alleen bedrijfsgegevens nodig en benader je ze zelf, dan is": {
+"en": "If you only need company data and do the outreach yourself, then"
+},
+"losse leads kopen": {
+"en": "buying separate leads"
+},
+"goedkoper dan een heel traject.": {
+"en": "is cheaper than a full programme."
+},
+"Uitbesteden werkt het best als je aanbod al aan betalende klanten is verkocht en een nieuwe klant je een paar duizend euro of meer oplevert. Voor e-mail wil je daarnaast minstens duizend bedrijven in je doelgroep, anders is de lijst te snel op.": {
+"en": "Outsourcing works best when your offer has already been sold to paying clients and a new client brings you a few thousand euros or more. For email you also want at least a thousand companies in your target group, otherwise the list runs out too quickly."
+},
+"Zelf doen is logischer als je nog zoekt naar de juiste klant, want die gesprekken wil je in het begin zelf voeren. Ook met een markt van een paar honderd bedrijven kom je verder door ze persoonlijk te bellen.": {
+"en": "Doing it yourself makes more sense while you are still looking for the right client, because you want to have those conversations yourself at the start. With a market of a few hundred companies, calling them personally also gets you further."
+},
+"En er moet iemand klaarstaan als er een reactie binnenkomt. Blijft die een paar dagen liggen, dan is de interesse vaak weg.": {
+"en": "And someone has to be ready when a reply comes in. Leave it for a few days and the interest is often gone."
+},
+"Vraag bij elke aanbieder hetzelfde, dan kun je offertes echt naast elkaar leggen:": {
+"en": "Ask every provider the same things, so you can really compare quotes side by side:"
+},
+"Wat telt als lead, en wie bepaalt dat?": {
+"en": "What counts as a lead, and who decides that?"
+},
+"Hoeveel bedrijven benaderen jullie per maand, en staat dat in het contract?": {
+"en": "How many companies do you approach per month, and is that in the contract?"
+},
+"Zie ik de lijst en de teksten voordat er iets uitgaat?": {
+"en": "Do I see the list and the copy before anything goes out?"
+},
+"Wat komt er nog bij het maandbedrag, zoals opstartkosten of software?": {
+"en": "What comes on top of the monthly fee, such as set-up costs or software?"
+},
+"Wat gebeurt er als het resultaat tegenvalt?": {
+"en": "What happens if the result is disappointing?"
+},
+"Meer uitleg en onze eigen antwoorden staan in": {
+"en": "More explanation and our own answers are in"
+},
+"Wil je aanbieders vergelijken, kijk dan bij": {
+"en": "If you want to compare providers, see"
+},
+"Wij zoeken bedrijven die op je beste klanten lijken, schrijven de mails en versturen ze namens jou vanaf aparte domeinen. Jij keurt de lijst en de teksten vooraf goed. Positieve reacties komen in je eigen mailbox binnen en elke week krijg je de cijfers.": {
+"en": "We find companies that look like your best clients, write the emails and send them on your behalf from separate domains. You approve the list and the copy beforehand. Positive replies arrive in your own mailbox and you get the numbers every week."
+},
+"Op Scale en Pro spreken we een minimumaantal positieve reacties af. Halen we dat niet in drie campagnemaanden, dan werken we kosteloos door, maximaal drie maanden extra.": {
+"en": "On Scale and Pro we agree on a minimum number of positive replies. If we don’t reach it in three campaign months, we keep working free of charge, for up to three extra months."
+},
+"Voor een softwarebedrijf leverde dat 38 gekwalificeerde afspraken op in 90 dagen, voor € 5.085 aan campagnekosten.": {
+"en": "For a software company that produced 38 qualified meetings in 90 days, for EUR 5,085 in campaign costs."
+},
+"Bekijk de cases": {
+"en": "See the cases"
+},
+"Wat kost leadgeneratie uitbesteden per maand?": {
+"en": "What does outsourcing lead generation cost per month?"
+},
+"Voor B2B in Nederland meestal € 800 tot € 4.000 per maand. Koude e-mail kost € 995 tot € 2.200, telefonische acquisitie € 1.500 tot € 4.000 en LinkedIn € 800 tot € 2.500. Bij Link2Leads betaal je € 1.295 tot € 2.195 per maand, all-in en exclusief btw.": {
+"en": "For B2B in the Netherlands usually EUR 800 to EUR 4,000 per month. Cold email costs EUR 995 to EUR 2,200, cold calling EUR 1,500 to EUR 4,000 and LinkedIn EUR 800 to EUR 2,500. At Link2Leads you pay EUR 1,295 to EUR 2,195 per month, all-in and excluding VAT."
+},
+"Kan ik leadgeneratie uitbesteden op basis van no cure no pay?": {
+"en": "Can I outsource lead generation on a no cure no pay basis?"
+},
+"Dat kan bij sommige bureaus, meestal per afspraak. Je betaalt dan meer per gesprek en het bureau kiest de makkelijkste afspraken eerst. Wij werken met een vast maandbedrag en leggen op Scale en Pro een minimumaantal positieve reacties vast.": {
+"en": "Some agencies offer that, usually per meeting. You then pay more per conversation and the agency picks the easiest meetings first. We work with a fixed monthly fee and agree on a minimum number of positive replies on Scale and Pro."
+},
+"Hoe snel krijg ik leads?": {
+"en": "How quickly will I get leads?"
+},
+"Bij koude e-mail gaan de eerste twee weken op aan de voorbereiding. In week 3 gaat de campagne live en de eerste positieve reacties komen vaak al op de eerste dag daarna binnen.": {
+"en": "With cold email, the first two weeks go into preparation. The campaign goes live in week 3 and the first positive replies often come in on the very first day after that."
+},
+"Wat is het verschil met leads kopen?": {
+"en": "What is the difference with buying leads?"
+},
+"Bij leads kopen krijg je een bestand met bedrijven en contactpersonen en doe je de benadering zelf. Bij uitbesteden doet het bureau de benadering en krijg jij de mensen die interesse hebben.": {
+"en": "When you buy leads, you get a file with companies and contacts and do the outreach yourself. When you outsource, the agency does the outreach and you get the people who are interested."
+},
+"Leadgeneratie uitbesteden": {
+"en": "Outsourcing lead generation"
+},
+"Leadgeneratie uitbesteden: kosten en opties | Link2Leads": {
+"en": "Outsourcing lead generation: costs and options | Link2Leads"
+},
+"Wat kost het om zakelijke leads te kopen?": {
+"en": "What does it cost to buy business leads?"
+},
+"Bij ons betaal je € 0,20 per lead bij een kleine afname, en dat loopt terug tot € 0,10 per lead vanaf 10.000 stuks, exclusief btw. Je bestelt minimaal 500 leads. Extra gegevens, zoals een telefoonnummer of LinkedIn-profiel, komen er per lead bovenop. Wil je eerst de kwaliteit zien, dan krijg je 10 leads gratis.": {
+"en": "With us you pay €0.20 per lead for a small order, going down to €0.10 per lead from 10,000 leads, excluding VAT. The minimum order is 500 leads. Extra data, such as a phone number or LinkedIn profile, is added per lead. If you want to check the quality first, you get 10 leads for free."
+},
+"Is koude acquisitie verboden in Nederland?": {
+"en": "Is cold outreach forbidden in the Netherlands?"
+},
+"Nee, koude acquisitie bij bedrijven is niet verboden, maar er gelden per kanaal andere regels. Mailen mag naar zakelijke ontvangers onder de voorwaarden in dit artikel. Consumenten ongevraagd bellen mag sinds 1 juli 2026 niet meer, ook niet als ze klant zijn geweest.": {
+"en": "No, cold outreach to companies is not forbidden, but each channel has its own rules. Emailing business recipients is allowed under the conditions in this article. Calling consumers without being asked has not been allowed since 1 July 2026, not even if they used to be customers."
+},
+"Wil je dit niet zelf inrichten? Lees hoe": {
+"en": "Don't want to set this up yourself? Read how"
+},
+"koude acquisitie uitbesteden": {
+"en": "outsourcing cold outreach"
+},
+"werkt en wat het kost, of bekijk hoe je": {
+"en": "works and what it costs, or see how to go about"
+},
+"zakelijke leads kopen": {
+"en": "buying business leads"
+},
+"aanpakt als je zelf wilt mailen.": {
+"en": "if you want to do the emailing yourself."
+},
+"Wat is koude acquisitie?": {
+"en": "What is cold outreach?"
+},
+"Koude acquisitie is contact zoeken met bedrijven die je nog niet kennen, met als doel een eerste gesprek. Dat kan per telefoon, per e-mail, via LinkedIn of door langs te gaan. Bij warme acquisitie is er al een aanleiding, zoals een eerdere klant of een doorverwijzing.": {
+"en": "Cold outreach means contacting companies that don't know you yet, with a first conversation as the goal. That can be by phone, by email, through LinkedIn or by visiting in person. With warm outreach there is already a reason to talk, such as a former client or a referral."
+},
+"Voor B2B in Nederland zijn bellen en mailen de twee kanalen die je het makkelijkst uitbesteedt. Bellen levert sneller een gesprek op, mailen bereikt voor hetzelfde bedrag veel meer bedrijven. Het verschil in kosten staat in": {
+"en": "For B2B in the Netherlands, calling and emailing are the two channels that are easiest to outsource. Calling gets you a conversation sooner, emailing reaches far more companies for the same amount. The difference in cost is covered in"
+},
+"cold calling of cold e-mail": {
+"en": "cold calling or cold email"
+},
+"en wat er wettelijk mag in": {
+"en": "and what the law allows in"
+},
+"Zoek je alleen dat eerste deel, dus het benaderen van nieuwe bedrijven? Lees dan": {
+"en": "Only looking for that first part, so approaching new companies? Then read"
+},
+"koude acquisitie uitbesteden: werking, kosten en de eerste drie maanden": {
+"en": "outsourcing cold outreach: how it works, costs and the first three months"
+},
+"20 december 2026": {
+"en": "20 December 2026"
+},
 "20+ reviews": {
 "en": "20+ reviews"
 },
@@ -7536,8 +7761,8 @@ window.L2L_I18N_DATA = {
 ", Frederik Hendrikstraat 59H, 1052 HL Amsterdam. KvK 42025671. BTW NL869359460B01.": {
 "en": ", Frederik Hendrikstraat 59H, 1052 HL Amsterdam, the Netherlands. Chamber of Commerce 42025671. VAT NL869359460B01."
 },
-"Vier pakketten, all-in per maand. Wat erin zit en wat het kost.": {
-"en": "Four packages, all-in per month. What is included and what it costs."
+"Drie pakketten, all-in per maand. Wat erin zit en wat het kost.": {
+"en": "Three packages, all-in per month. What is included and what it costs."
 },
 "Prijzen, wetgeving, deliverability en benchmarks uit onze eigen campagnes.": {
 "en": "Pricing, legislation, deliverability and benchmarks from our own campaigns."
@@ -9601,8 +9826,8 @@ window.L2L_I18N_DATA = {
 "Koude acquisitie uitbesteden betekent dat een externe partij het zoeken en benaderen van nieuwe klanten overneemt, en jij alleen nog de gesprekken voert met wie reageert. Hieronder wat je precies weggeeft, wat je zelf houdt, wat het kost en waar het in de praktijk misgaat.": {
 "en": "Outsourcing cold outreach means an external party takes over finding and approaching new customers, and you only handle the conversations with whoever replies. Below: exactly what you hand over, what you keep, what it costs and where it goes wrong in practice."
 },
-"Een bureau neemt vier dingen over: de lijst met bedrijven die je wilt bereiken, de teksten, de verzendinfrastructuur en het bewaken daarvan. Wat je zelf houdt is het gesprek. In Nederland betaal je voor een volledig beheerd e-mailtraject tussen de € 800 en € 2.000 per maand, met een minimale looptijd van drie maanden omdat een verzendomgeving eerst moet worden opgebouwd.": {
-"en": "An agency takes over four things: the list of companies you want to reach, the copy, the sending infrastructure and the monitoring of it. What you keep is the conversation. In the Netherlands, a fully managed email program costs between EUR 800 and EUR 2,000 per month, with a minimum term of three months because a sending environment has to be built up first."
+"Een bureau neemt vier dingen over: de lijst met bedrijven die je wilt bereiken, de teksten, de verzendinfrastructuur en het bewaken daarvan. Wat je zelf houdt is het gesprek. In Nederland betaal je voor een volledig beheerd e-mailtraject tussen de € 800 en € 2.200 per maand, met een minimale looptijd van drie maanden omdat een verzendomgeving eerst moet worden opgebouwd.": {
+"en": "An agency takes over four things: the list of companies you want to reach, the copy, the sending infrastructure and the monitoring of it. What you keep is the conversation. In the Netherlands, a fully managed email program costs between EUR 800 and EUR 2,200 per month, with a minimum term of three months because a sending environment has to be built up first."
 },
 "De vraag die je eerst beantwoordt is niet welk bureau, maar of jouw markt groot genoeg is. Onder de duizend bedrijven in je doelgroep is een campagne binnen een paar weken door de lijst heen en betaal je voor capaciteit die je niet gebruikt.": {
 "en": "The first question to answer is not which agency, but whether your market is big enough. With fewer than a thousand companies in your target group, a campaign is through the list within a few weeks and you pay for capacity you do not use."
@@ -9661,8 +9886,8 @@ window.L2L_I18N_DATA = {
 "Offertes, onderhandeling en nazorg zijn jouw werk.": {
 "en": "Quotes, negotiation and aftercare are your job."
 },
-"De markt voor uitbestede e-mailacquisitie in Nederland ligt tussen de € 800 en € 2.000 per maand. Onze eigen pakketten:": {
-"en": "The market for outsourced email outreach in the Netherlands runs between EUR 800 and EUR 2,000 per month. Our own packages:"
+"De markt voor uitbestede e-mailacquisitie in Nederland ligt tussen de € 800 en € 2.200 per maand. Onze eigen pakketten:": {
+"en": "The market for outsourced email outreach in the Netherlands runs between EUR 800 and EUR 2,200 per month. Our own packages:"
 },
 "Per maand": {
 "en": "Per month"
@@ -9757,8 +9982,8 @@ window.L2L_I18N_DATA = {
 "Wat kost koude acquisitie uitbesteden per maand?": {
 "en": "What does outsourcing cold outreach cost per month?"
 },
-"In Nederland betaal je voor een volledig beheerd e-mailtraject doorgaans € 800 tot € 2.000 per maand. Onze eigen pakketten zijn € 995, € 1.295, € 1.695 en € 1.995 per maand, all-in en zonder setupfee. Telefonische acquisitie is duurder: daar reken je 150 tot 400 euro per geplande afspraak.": {
-"en": "In the Netherlands, a fully managed email program usually costs EUR 800 to EUR 2,000 per month. Our own packages are EUR 995, EUR 1,295, EUR 1,695 and EUR 1,995 per month, all-in and with no setup fee. Cold calling is more expensive: expect 150 to 400 euros per booked meeting."
+"In Nederland betaal je voor een volledig beheerd e-mailtraject doorgaans € 800 tot € 2.200 per maand. Onze eigen pakketten zijn € 995, € 1.295, € 1.695 en € 1.995 per maand, all-in en zonder setupfee. Telefonische acquisitie is duurder: daar reken je 150 tot 400 euro per geplande afspraak.": {
+"en": "In the Netherlands, a fully managed email program usually costs EUR 800 to EUR 2,200 per month. Our own packages are EUR 995, EUR 1,295, EUR 1,695 and EUR 1,995 per month, all-in and with no setup fee. Cold calling is more expensive: expect 150 to 400 euros per booked meeting."
 },
 "Hoe snel levert het iets op?": {
 "en": "How quickly does it deliver anything?"
@@ -9823,8 +10048,8 @@ window.L2L_I18N_DATA = {
 "Sales uitbesteden klinkt als een ding, maar er zitten drie heel verschillende afspraken achter met heel verschillende prijskaartjes en risico's. Hieronder welk deel van je verkoopproces je werkelijk kunt weggeven, wat dat kost en waarom het model waarin je pas bij resultaat betaalt in B2B meestal tegenvalt.": {
 "en": "Outsourcing sales sounds like one thing, but there are three very different arrangements behind it with very different price tags and risks. Below: which part of your sales process you can really hand over, what it costs and why the model where you only pay on results usually disappoints in B2B."
 },
-"Je kunt de bovenkant van je funnel uitbesteden: het zoeken en benaderen van bedrijven tot en met de eerste geïnteresseerde reactie. Dat kost in Nederland € 800 tot € 2.000 per maand voor e-mail. Je kunt ook het gesprek zelf uitbesteden, aan een setter of closer, en dat gaat per uur of per commissie. Wat je niet kunt uitbesteden is weten waarom klanten bij je kopen, want daar is elke tekst en elk gesprek op gebouwd.": {
-"en": "You can outsource the top of your funnel: finding and approaching companies up to and including the first interested reply. In the Netherlands that costs EUR 800 to EUR 2,000 per month for email. You can also outsource the conversation itself, to a setter or closer, and that is charged per hour or on commission. What you cannot outsource is knowing why customers buy from you, because every piece of copy and every conversation is built on that."
+"Je kunt de bovenkant van je funnel uitbesteden: het zoeken en benaderen van bedrijven tot en met de eerste geïnteresseerde reactie. Dat kost in Nederland € 800 tot € 2.200 per maand voor e-mail. Je kunt ook het gesprek zelf uitbesteden, aan een setter of closer, en dat gaat per uur of per commissie. Wat je niet kunt uitbesteden is weten waarom klanten bij je kopen, want daar is elke tekst en elk gesprek op gebouwd.": {
+"en": "You can outsource the top of your funnel: finding and approaching companies up to and including the first interested reply. In the Netherlands that costs EUR 800 to EUR 2,200 per month for email. You can also outsource the conversation itself, to a setter or closer, and that is charged per hour or on commission. What you cannot outsource is knowing why customers buy from you, because every piece of copy and every conversation is built on that."
 },
 "Wij doen bewust alleen het eerste deel. Wij zoeken de bedrijven, mailen ze namens jou en leveren de gekwalificeerde positieve reacties af in jouw mailbox. Het gesprek voer jij, of wij zetten er een setter op.": {
 "en": "We deliberately only do the first part. We find the companies, email them on your behalf and deliver the qualified positive replies to your inbox. You have the conversation, or we put a setter on it."
@@ -9925,8 +10150,8 @@ window.L2L_I18N_DATA = {
 "Wat kost sales uitbesteden in Nederland?": {
 "en": "What does outsourcing sales cost in the Netherlands?"
 },
-"Voor het e-mailkanaal betaal je doorgaans € 800 tot € 2.000 per maand. Een externe setter of closer gaat per uur (in de markt rond de € 30 tot € 45) of op commissie. Telemarketingbureaus rekenen 150 tot 400 euro per geplande afspraak. Een eigen SDR kost in het eerste jaar € 69.000 tot € 83.000 inclusief lasten en tooling.": {
-"en": "For the email channel you usually pay EUR 800 to EUR 2,000 per month. An external setter or closer is charged per hour (in the market around EUR 30 to EUR 45) or on commission. Telemarketing agencies charge 150 to 400 euros per booked meeting. An in-house SDR costs EUR 69,000 to EUR 83,000 in the first year including employer costs and tooling."
+"Voor het e-mailkanaal betaal je doorgaans € 800 tot € 2.200 per maand. Een externe setter of closer gaat per uur (in de markt rond de € 30 tot € 45) of op commissie. Telemarketingbureaus rekenen 150 tot 400 euro per geplande afspraak. Een eigen SDR kost in het eerste jaar € 69.000 tot € 83.000 inclusief lasten en tooling.": {
+"en": "For the email channel you usually pay EUR 800 to EUR 2,200 per month. An external setter or closer is charged per hour (in the market around EUR 30 to EUR 45) or on commission. Telemarketing agencies charge 150 to 400 euros per booked meeting. An in-house SDR costs EUR 69,000 to EUR 83,000 in the first year including employer costs and tooling."
 },
 "Is no cure no pay niet gewoon veiliger?": {
 "en": "Isn't no cure no pay simply safer?"
@@ -10093,8 +10318,8 @@ window.L2L_I18N_DATA = {
 "Wat is goedkoper, bellen of mailen?": {
 "en": "What is cheaper, calling or emailing?"
 },
-"Mailen, per bereikt bedrijf met afstand. Een uitbesteed e-mailtraject kost € 800 tot € 2.000 per maand en bereikt daarmee duizenden bedrijven. Telemarketing begint rond de € 2.000 per maand of 150 tot 400 euro per geplande afspraak, bij enkele honderden bedrijven.": {
-"en": "Emailing, by a wide margin per company reached. An outsourced email program costs EUR 800 to EUR 2,000 per month and reaches thousands of companies with that. Telemarketing starts around EUR 2,000 per month or 150 to 400 euros per booked meeting, for a few hundred companies."
+"Mailen, per bereikt bedrijf met afstand. Een uitbesteed e-mailtraject kost € 800 tot € 2.200 per maand en bereikt daarmee duizenden bedrijven. Telemarketing begint rond de € 2.000 per maand of 150 tot 400 euro per geplande afspraak, bij enkele honderden bedrijven.": {
+"en": "Emailing, by a wide margin per company reached. An outsourced email program costs EUR 800 to EUR 2,200 per month and reaches thousands of companies with that. Telemarketing starts around EUR 2,000 per month or 150 to 400 euros per booked meeting, for a few hundred companies."
 },
 "Werkt cold calling nog in 2026?": {
 "en": "Does cold calling still work in 2026?"
@@ -13788,8 +14013,8 @@ window.L2L_I18N_DATA = {
 "30 minuten, gratis en vrijblijvend. Pakketten vanaf €1.295 per maand.": {
 "en": "30 minutes, free and without obligation. Packages from EUR 1,295 per month."
 },
-"In Nederland betaal je voor een volledig beheerd e-mailtraject doorgaans € 800 tot € 2.000 per maand. Onze eigen pakketten zijn € 1.295, € 1.795 en € 2.195 per maand, all-in en zonder setupfee. Telefonische acquisitie is duurder: daar reken je 150 tot 400 euro per geplande afspraak.": {
-"en": "In the Netherlands, a fully managed email program usually costs EUR 800 to EUR 2,000 per month. Our own packages are EUR 1,295, EUR 1,795 and EUR 2,195 per month, all-in and with no setup fee. Cold calling is more expensive: expect 150 to 400 euros per booked meeting."
+"In Nederland betaal je voor een volledig beheerd e-mailtraject doorgaans € 800 tot € 2.200 per maand. Onze eigen pakketten zijn € 1.295, € 1.795 en € 2.195 per maand, all-in en zonder setupfee. Telefonische acquisitie is duurder: daar reken je 150 tot 400 euro per geplande afspraak.": {
+"en": "In the Netherlands, a fully managed email program usually costs EUR 800 to EUR 2,200 per month. Our own packages are EUR 1,295, EUR 1,795 and EUR 2,195 per month, all-in and with no setup fee. Cold calling is more expensive: expect 150 to 400 euros per booked meeting."
 },
 "Dit is het verschil dat de meeste mensen onderschatten. Eén beller haalt op een werkdag tussen de zestig en honderd pogingen, waarvan een deel niet opneemt. Een e-mailcampagne op ons Scale-pakket verstuurt 400 mails per dag, zeven dagen per week, dus 12.000 mails per maand naar ongeveer 4.000 bedrijven.": {
 "en": "This is the difference most people underestimate. One caller makes between sixty and a hundred attempts on a working day, some of which are not answered. An email campaign on our Scale package sends 400 emails per day, seven days a week, so 12,000 emails per month to around 4,000 companies."

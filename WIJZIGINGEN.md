@@ -1,3 +1,19 @@
+**20 december 2026: pagina leadgeneratie uitbesteden en teller voor de fitcheck-route**
+- Nieuw: `leadgeneratie-uitbesteden.html`, in de footer van alle pagina's en in `llms.txt`.
+- Nieuw: `api/teller.js` en een blok in `assets/tracking.js` (v=6). Telt anoniem agenda gezien, fitcheckknop, datum, tijd, gegevens en geboekt, plus contact, WhatsApp en leads. Geen cookie, IP-adres of bezoekerscode. Opslag in Supabase, tabel `site_teller`; per week in view `site_teller_week`.
+- `privacy.html`: de telling staat bij "Altijd" onder Cookies en bronvermelding.
+- `kennis/wat-kost-b2b-leadgeneratie.html`: fout over bellen hersteld. De regel van 1 juli 2026 gaat over consumenten, niet over bedrijven.
+- Engels in `assets/i18n/l2l-i18n-data.js`, alle pagina's op `l2l-i18n.js?v=115`.
+
+**20 december 2026: vindbaarheid in Google en AI**
+- `sitemap.xml`: `/preview-home` eruit (gaf een 404). `scripts/sitemap-lastmod.js` haalt pagina's die niet meer bestaan voortaan zelf weg.
+- `energie.html` en `industrie.html`: prijzen in de structured data van 995-1.995 (4 pakketten) naar 1.295-2.195 (3 pakketten).
+- `llms.txt`: Full Service eruit, eigen setter erin, en een regel dat de oude prijzen vervallen zijn.
+- `kennis/acquisitie-uitbesteden.html`: nieuw stuk "Wat is koude acquisitie?". `kennis/sales-uitbesteden.html` verwijst nu naar dat artikel.
+- Marktprijs e-mail in drie artikelen: € 800 tot € 2.200 (was 2.000, lager dan ons eigen Pro-pakket). `404.html`: drie pakketten.
+- Engels in `assets/i18n/l2l-i18n-data.js`, pagina's op `l2l-i18n.js?v=114`.
+- Op basis van Search Console: vraag over de kosten van leads op `/leads`, vraag "Is koude acquisitie verboden?" en links naar de twee dienstpagina's in het best gelezen artikel, en de footerlink heet nu "Koude acquisitie uitbesteden".
+
 **16 december 2026: review Loket Social Return en 4,8 op basis van 20+ reviews**
 - Nieuwe Google-review van Loket Social Return vooraan in de reviewcarrousel en in de structured data.
 - Overal "4,8 op basis van 20+ reviews" (17 op Google plus 5 WhatsApp- en mailreacties, samen 22, gemiddeld 4,8). Structured data op 22.
