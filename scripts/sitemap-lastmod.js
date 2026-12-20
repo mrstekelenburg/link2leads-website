@@ -31,7 +31,7 @@ xml = xml.replace(/<url>([\s\S]*?)<\/url>/g, (blok, inhoud) => {
   const loc = (inhoud.match(/<loc>([^<]+)<\/loc>/) || [])[1];
   if (!loc) return blok;
   const file = fileFor(new URL(loc).pathname);
-  if (!file) { missend.push(loc); return blok; }
+  if (!file) { missend.push(loc); gewijzigd++; return ''; } // pagina bestaat niet meer: uit de sitemap
   const datum = laatsteWijziging(file);
   if (!datum) return blok;
   if (/<lastmod>[^<]*<\/lastmod>/.test(inhoud)) {
@@ -80,4 +80,4 @@ if (origin && nieuw.length) {
 
 fs.writeFileSync(sitemapPath, xml);
 console.log(`Sitemap: ${gewijzigd} datum(s) bijgewerkt.`);
-if (missend.length) console.log('Geen bestand gevonden voor: ' + missend.join(', '));
+if (missend.length) console.log('Uit de sitemap gehaald, pagina bestaat niet meer: ' + missend.join(', '));

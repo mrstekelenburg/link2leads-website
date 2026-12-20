@@ -1,3 +1,11 @@
+**20 december 2026: vindbaarheid in Google en AI**
+- `sitemap.xml`: `/preview-home` eruit (gaf een 404). `scripts/sitemap-lastmod.js` haalt pagina's die niet meer bestaan voortaan zelf weg.
+- `energie.html` en `industrie.html`: prijzen in de structured data van 995-1.995 (4 pakketten) naar 1.295-2.195 (3 pakketten).
+- `llms.txt`: Full Service eruit, eigen setter erin, en een regel dat de oude prijzen vervallen zijn.
+- `kennis/acquisitie-uitbesteden.html`: nieuw stuk "Wat is koude acquisitie?". `kennis/sales-uitbesteden.html` verwijst nu naar dat artikel.
+- Marktprijs e-mail in drie artikelen: € 800 tot € 2.200 (was 2.000, lager dan ons eigen Pro-pakket). `404.html`: drie pakketten.
+- Engels in `assets/i18n/l2l-i18n-data.js`, gewijzigde pagina's op `l2l-i18n.js?v=112`.
+
 **16 december 2026: review Loket Social Return en 4,8 op basis van 20+ reviews**
 - Nieuwe Google-review van Loket Social Return vooraan in de reviewcarrousel en in de structured data.
 - Overal "4,8 op basis van 20+ reviews" (17 op Google plus 5 WhatsApp- en mailreacties, samen 22, gemiddeld 4,8). Structured data op 22.
