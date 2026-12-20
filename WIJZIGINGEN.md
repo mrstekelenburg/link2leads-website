@@ -4,7 +4,8 @@
 - `llms.txt`: Full Service eruit, eigen setter erin, en een regel dat de oude prijzen vervallen zijn.
 - `kennis/acquisitie-uitbesteden.html`: nieuw stuk "Wat is koude acquisitie?". `kennis/sales-uitbesteden.html` verwijst nu naar dat artikel.
 - Marktprijs e-mail in drie artikelen: € 800 tot € 2.200 (was 2.000, lager dan ons eigen Pro-pakket). `404.html`: drie pakketten.
-- Engels in `assets/i18n/l2l-i18n-data.js`, gewijzigde pagina's op `l2l-i18n.js?v=112`.
+- Engels in `assets/i18n/l2l-i18n-data.js`, pagina's op `l2l-i18n.js?v=114`.
+- Op basis van Search Console: vraag over de kosten van leads op `/leads`, vraag "Is koude acquisitie verboden?" en links naar de twee dienstpagina's in het best gelezen artikel, en de footerlink heet nu "Koude acquisitie uitbesteden".
 
 **16 december 2026: review Loket Social Return en 4,8 op basis van 20+ reviews**
 - Nieuwe Google-review van Loket Social Return vooraan in de reviewcarrousel en in de structured data.

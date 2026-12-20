@@ -1,10 +1,37 @@
 /* Link2Leads i18n data — NL is the source language. Keys = exact Dutch text. */
 window.L2L_I18N_DATA = {
+"Wat kost het om zakelijke leads te kopen?": {
+"en": "What does it cost to buy business leads?"
+},
+"Bij ons betaal je € 0,20 per lead bij een kleine afname, en dat loopt terug tot € 0,10 per lead vanaf 10.000 stuks, exclusief btw. Je bestelt minimaal 500 leads. Extra gegevens, zoals een telefoonnummer of LinkedIn-profiel, komen er per lead bovenop. Wil je eerst de kwaliteit zien, dan krijg je 10 leads gratis.": {
+"en": "With us you pay €0.20 per lead for a small order, going down to €0.10 per lead from 10,000 leads, excluding VAT. The minimum order is 500 leads. Extra data, such as a phone number or LinkedIn profile, is added per lead. If you want to check the quality first, you get 10 leads for free."
+},
+"Is koude acquisitie verboden in Nederland?": {
+"en": "Is cold outreach forbidden in the Netherlands?"
+},
+"Nee, koude acquisitie bij bedrijven is niet verboden, maar er gelden per kanaal andere regels. Mailen mag naar zakelijke ontvangers onder de voorwaarden in dit artikel. Consumenten ongevraagd bellen mag sinds 1 juli 2026 niet meer, ook niet als ze klant zijn geweest.": {
+"en": "No, cold outreach to companies is not forbidden, but each channel has its own rules. Emailing business recipients is allowed under the conditions in this article. Calling consumers without being asked has not been allowed since 1 July 2026, not even if they used to be customers."
+},
+"Wil je dit niet zelf inrichten? Lees hoe": {
+"en": "Don't want to set this up yourself? Read how"
+},
+"koude acquisitie uitbesteden": {
+"en": "outsourcing cold outreach"
+},
+"werkt en wat het kost, of bekijk hoe je": {
+"en": "works and what it costs, or see how to go about"
+},
+"zakelijke leads kopen": {
+"en": "buying business leads"
+},
+"aanpakt als je zelf wilt mailen.": {
+"en": "if you want to do the emailing yourself."
+},
 "Wat is koude acquisitie?": {
-"en": "What is cold acquisition?"
+"en": "What is cold outreach?"
 },
 "Koude acquisitie is contact zoeken met bedrijven die je nog niet kennen, met als doel een eerste gesprek. Dat kan per telefoon, per e-mail, via LinkedIn of door langs te gaan. Bij warme acquisitie is er al een aanleiding, zoals een eerdere klant of een doorverwijzing.": {
-"en": "Cold acquisition means contacting companies that don't know you yet, with a first conversation as the goal. That can be by phone, by email, through LinkedIn or by visiting in person. With warm acquisition there is already a reason to talk, such as a former client or a referral."
+"en": "Cold outreach means contacting companies that don't know you yet, with a first conversation as the goal. That can be by phone, by email, through LinkedIn or by visiting in person. With warm outreach there is already a reason to talk, such as a former client or a referral."
 },
 "Voor B2B in Nederland zijn bellen en mailen de twee kanalen die je het makkelijkst uitbesteedt. Bellen levert sneller een gesprek op, mailen bereikt voor hetzelfde bedrag veel meer bedrijven. Het verschil in kosten staat in": {
 "en": "For B2B in the Netherlands, calling and emailing are the two channels that are easiest to outsource. Calling gets you a conversation sooner, emailing reaches far more companies for the same amount. The difference in cost is covered in"
@@ -19,7 +46,7 @@ window.L2L_I18N_DATA = {
 "en": "Only looking for that first part, so approaching new companies? Then read"
 },
 "koude acquisitie uitbesteden: werking, kosten en de eerste drie maanden": {
-"en": "outsourcing cold acquisition: how it works, costs and the first three months"
+"en": "outsourcing cold outreach: how it works, costs and the first three months"
 },
 "20 december 2026": {
 "en": "20 December 2026"
