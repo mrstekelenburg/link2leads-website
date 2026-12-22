@@ -435,6 +435,48 @@ window.L2L_I18N_DATA = {
 "QuickGoot · Prefab dakgoten": {
 "en": "QuickGoot · Prefab gutters"
 },
+"ZorgPraktijkAcademie · Zorgopleidingen": {
+"en": "ZorgPraktijkAcademie · Healthcare training"
+},
+"28 positieve reacties": {
+"en": "28 positive replies"
+},
+"Sinds december 2026 · Ziekenhuizen en zorginstellingen": {
+"en": "Since December 2026 · Hospitals and care organisations"
+},
+"ZorgPraktijkAcademie leidt zorgmedewerkers op en wilde in gesprek komen met ziekenhuizen en zorginstellingen die eigen mensen laten doorgroeien.": {
+"en": "ZorgPraktijkAcademie trains care staff and wanted conversations with hospitals and care organisations that develop their own people."
+},
+"Drie campagnes, elk over één opleiding, naar praktijkopleiders en managers. De mails gaan uit op persoonlijke naam.": {
+"en": "Three campaigns, each about one course, to practice educators and managers. The emails go out under a personal name."
+},
+"Doorverwijzingen naar de juiste persoon": {
+"en": "Referrals to the right person"
+},
+"Loket Social Return · Social return": {
+"en": "Loket Social Return · Social return"
+},
+"positieve reacties in twee weken": {
+"en": "positive replies in two weeks"
+},
+"18 positieve reacties": {
+"en": "18 positive replies"
+},
+"in twee weken": {
+"en": "in two weeks"
+},
+"Sinds december 2026 · Mail en LinkedIn": {
+"en": "Since December 2026 · Email and LinkedIn"
+},
+"Loket Social Return wilde bedrijven bereiken die na een gewonnen aanbesteding een social return verplichting hebben.": {
+"en": "Loket Social Return wanted to reach companies that have a social return obligation after winning a public tender."
+},
+"Drie campagnes met elk een eigen afzender en eigen domeinen, en LinkedIn op dezelfde bedrijven.": {
+"en": "Three campaigns, each with its own sender and domains, plus LinkedIn to the same companies."
+},
+"Campagnes met elk een eigen afzender": {
+"en": "Campaigns, each with its own sender"
+},
 "positieve reacties in drie weken": {
 "en": "positive replies in three weeks"
 },
