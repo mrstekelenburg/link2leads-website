@@ -1,3 +1,7 @@
+**22 december 2026: twee nieuwe cases op de homepage**
+- `index.html`: case 7 (opleider in de zorg, 28 positieve reacties en 23 doorverwijzingen in drie weken) en case 8 (dienstverlener in social return, 18 positieve reacties in twee weken). Anoniem, zonder logo en zonder review, tot de klant akkoord geeft op naam. Cijfers t/m 21-12-2026.
+- `llms.txt` en Engels in `assets/i18n/l2l-i18n-data.js`, homepage op `l2l-i18n.js?v=117`. Zelfde kaarten op link2leads.co.
+
 **22 december 2026: oude maandprijs uit de Nafite-case**
 - `index.html`, `cases/softwarebedrijf.html`, `kennis/eerst-resultaat-zien.html` en `llms.txt`: de maandprijs van toen (Scale € 1.695) staat er niet meer bij. Het totaal van € 5.085 over 3 maanden, de 38 afspraken en € 134 per afspraak blijven staan. Reden: een bezoeker zag twee verschillende prijzen voor Scale.
 - Engels in `assets/i18n/l2l-i18n-data.js`, deze drie pagina's op `l2l-i18n.js?v=116`. Zelfde wijziging op link2leads.co.
