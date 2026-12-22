@@ -435,8 +435,8 @@ window.L2L_I18N_DATA = {
 "QuickGoot · Prefab dakgoten": {
 "en": "QuickGoot · Prefab gutters"
 },
-"Opleider · Zorg": {
-"en": "Training provider · Healthcare"
+"ZorgPraktijkAcademie · Zorgopleidingen": {
+"en": "ZorgPraktijkAcademie · Healthcare training"
 },
 "28 positieve reacties": {
 "en": "28 positive replies"
@@ -444,17 +444,17 @@ window.L2L_I18N_DATA = {
 "Sinds december 2026 · Ziekenhuizen en zorginstellingen": {
 "en": "Since December 2026 · Hospitals and care organisations"
 },
-"Een opleider voor zorgmedewerkers wilde in gesprek komen met ziekenhuizen en zorginstellingen die eigen mensen laten doorgroeien.": {
-"en": "A training provider for care staff wanted conversations with hospitals and care organisations that develop their own people."
+"ZorgPraktijkAcademie leidt zorgmedewerkers op en wilde in gesprek komen met ziekenhuizen en zorginstellingen die eigen mensen laten doorgroeien.": {
+"en": "ZorgPraktijkAcademie trains care staff and wanted conversations with hospitals and care organisations that develop their own people."
 },
-"Drie campagnes, elk over één opleiding, naar praktijkopleiders en managers. De mails gaan uit op naam van de opleider zelf.": {
-"en": "Three campaigns, each about one course, to practice educators and managers. The emails go out in the name of the trainer himself."
+"Drie campagnes, elk over één opleiding, naar praktijkopleiders en managers. De mails gaan uit op persoonlijke naam.": {
+"en": "Three campaigns, each about one course, to practice educators and managers. The emails go out under a personal name."
 },
 "Doorverwijzingen naar de juiste persoon": {
 "en": "Referrals to the right person"
 },
-"Dienstverlener · Social return": {
-"en": "Service provider · Social return"
+"Loket Social Return · Social return": {
+"en": "Loket Social Return · Social return"
 },
 "positieve reacties in twee weken": {
 "en": "positive replies in two weeks"
@@ -468,8 +468,8 @@ window.L2L_I18N_DATA = {
 "Sinds december 2026 · Mail en LinkedIn": {
 "en": "Since December 2026 · Email and LinkedIn"
 },
-"Een dienstverlener in social return wilde bedrijven bereiken die na een gewonnen aanbesteding een social return verplichting hebben.": {
-"en": "A social return service provider wanted to reach companies that have a social return obligation after winning a public tender."
+"Loket Social Return wilde bedrijven bereiken die na een gewonnen aanbesteding een social return verplichting hebben.": {
+"en": "Loket Social Return wanted to reach companies that have a social return obligation after winning a public tender."
 },
 "Drie campagnes met elk een eigen afzender en eigen domeinen, en LinkedIn op dezelfde bedrijven.": {
 "en": "Three campaigns, each with its own sender and domains, plus LinkedIn to the same companies."
