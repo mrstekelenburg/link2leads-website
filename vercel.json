@@ -163,6 +163,10 @@
     {
       "source": "/campagne/:code",
       "destination": "/campagne"
+    },
+    {
+      "source": "/lead",
+      "destination": "/api/lead"
     }
   ]
 }

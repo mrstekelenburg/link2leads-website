@@ -1159,3 +1159,8 @@ Cachebusters: `l2l-visuals.css?v=5`, `l2l-page.css?v=5`, `l2l-i18n.js?v=9` en `l
 - Full Service bestaat niet meer. Overal vervangen door de eigen setter van Link2Talent: remote, volgt alles op (reacties, bestaande contacten, niet-reageerders, koude acquisitie) en zet afspraken in de agenda. Vanaf €30 per uur all-in, naast elk pakket.
 - Samensteller: optie heet Eigen setter, toont "vanaf €30 p/u", telt niet mee in het maandtotaal en is op elk pakket aan te vinken. /book toont hem als "Eigen setter (vanaf €30 p/u)".
 - Pakketkaarten, FAQ, stap 4, structured data, vragenlijst /klant (vraag 11), kennisartikelen, Amsterdam- en vergelijkingspagina, llms.txt en llms-full.txt aangepast. Engelse vertalingen toegevoegd, oude Full Service-vertalingen verwijderd, l2l-i18n.js?v=111.
+
+**22 december 2026: pagina /lead voor "Was dit een goede lead?"**
+- Nieuw: link2leads.nl/lead (api/lead.js, route in vercel.json). Een klant krijgt een paar werkdagen na een doorgestuurde reactie een korte mail met vier antwoorden: Afspraak of offerte, In gesprek, Niet bereikt, Past niet bij ons. Elk antwoord is een link naar deze pagina; de klant bevestigt met één knop en pas dan slaan we het op. Bij "Past niet bij ons" kan hij er een regel bij typen.
+- Opslag in Supabase (tabel lead_feedback, dicht met RLS; alleen de functies lead_feedback_info en lead_feedback_tik zijn met de publieke sleutel aan te roepen). De pagina is noindex en verstuurt zelf nooit een mail.
+- Geen tekst op de bestaande pagina's gewijzigd, dus geen nieuwe vertalingen.
