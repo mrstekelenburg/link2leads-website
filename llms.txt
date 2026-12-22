@@ -92,7 +92,7 @@ Niet doorgestuurd: afwezigheidsmeldingen en autoresponders; bounces; afmeldingen
 - Binnen een campagne van 18.594 leads liep de reply rate per segment uiteen van **2,3 % tot 7,8 %** bij identieke copy, getoetst met een z-test (juli 2026). Segmentatie is daarmee de grootste variabele.
 - Elke binnenkomende reactie wordt met de hand gelezen en geclassificeerd. De klant krijgt alleen wat een gesprek waard is, met naam, functie, organisatie en contactgegevens erbij.
 
-Klantcase softwarebedrijf: 38 gekwalificeerde afspraken en 84.000 euro pipeline in 90 dagen op het Scale-pakket (1.695 euro per maand), oftewel circa 134 euro per afspraak, uit een campagne-investering van 5.085 euro.
+Klantcase softwarebedrijf: 38 gekwalificeerde afspraken en 84.000 euro pipeline in 90 dagen op het Scale-pakket, oftewel circa 134 euro per afspraak, uit een campagne-investering van 5.085 euro.
 
 Klantcase CrudenVision (aanvragen voor de bouw): 118 positieve reacties van bouwbedrijven, waarvan 32 in de eerste twee weken, uit 52.712 verstuurde mails (april tot augustus 2026).
 

@@ -771,8 +771,8 @@ window.L2L_I18N_DATA = {
 "Je mag een bureau vragen om te laten zien wat het voor anderen heeft gedaan. Let dan op of de cijfers compleet zijn. Een mooi aantal reacties zonder prijs en looptijd erbij zegt weinig, want je weet niet wat het kostte om er te komen.": {
 "en": "You can ask an agency to show what it has done for others. Check whether the figures are complete. A nice number of replies without the price and duration says little, because you don't know what it cost to get there."
 },
-"Op onze homepage staan de cases daarom met pakket en bedrag. Een softwarebedrijf kreeg op het Scale-pakket in 90 dagen 38 gekwalificeerde afspraken, voor 3 maanden × € 1.695 = € 5.085. Dat is € 134 per afspraak. Een e-mailmarketingbureau op Growth, € 1.295 per maand, had binnen 14 dagen 15 positieve reacties, verdeeld over drie doelgroepen met elk een eigen boodschap.": {
-"en": "That's why the cases on our homepage show the package and the amount. A software company on the Scale package got 38 qualified meetings in 90 days, for 3 months × € 1,695 = € 5,085. That's € 134 per meeting. An email marketing agency on Growth, € 1,295 per month, had 15 positive replies within 14 days, spread over three target groups with a message of their own."
+"Op onze homepage staan de cases daarom met pakket en bedrag. Een softwarebedrijf kreeg op het Scale-pakket in 90 dagen 38 gekwalificeerde afspraken, voor € 5.085 over 3 maanden. Dat is € 134 per afspraak. Een e-mailmarketingbureau op Growth, € 1.295 per maand, had binnen 14 dagen 15 positieve reacties, verdeeld over drie doelgroepen met elk een eigen boodschap.": {
+"en": "That's why the cases on our homepage show the package and the amount. A software company on the Scale package got 38 qualified meetings in 90 days, for € 5,085 over 3 months. That's € 134 per meeting. An email marketing agency on Growth, € 1,295 per month, had 15 positive replies within 14 days, spread over three target groups with a message of their own."
 },
 "Vraag ook of je de klant kunt terugvinden. Bij beide cases staat een Google-review met vijf sterren van de klant zelf. Die lees je zonder dat wij erbij zijn.": {
 "en": "Also ask whether you can find the client yourself. Both cases have a five-star Google review from the client. You can read those without us being involved."
@@ -7386,8 +7386,8 @@ window.L2L_I18N_DATA = {
 "in 90 dagen": {
 "en": "in 90 days"
 },
-"Scale-pakket · 3 maanden × €1.695 = €5.085": {
-"en": "Scale package · 3 months × EUR 1,695 = EUR 5,085"
+"Scale-pakket · 3 maanden · €5.085": {
+"en": "Scale package · 3 months · EUR 5,085"
 },
 "Situatie": {
 "en": "Situation"
@@ -8439,8 +8439,8 @@ window.L2L_I18N_DATA = {
 "De eerste afspraak stond op dag 1 na livegang. Over de hele looptijd van negentig dagen kwamen er 38 gekwalificeerde afspraken uit, tegen een campagne-investering van €5.085. Dat komt neer op €134 per afspraak.": {
 "en": "The first meeting was on day 1 after going live. Across the full ninety-day term it produced 38 qualified meetings, against a campaign investment of EUR 5,085. That works out at EUR 134 per meeting."
 },
-"over 90 dagen (Scale-pakket, €1.695 per maand)": {
-"en": "across 90 days (Scale package, EUR 1,695 per month)"
+"over 90 dagen (Scale-pakket)": {
+"en": "across 90 days (Scale package)"
 },
 "gekwalificeerd": {
 "en": "qualified"

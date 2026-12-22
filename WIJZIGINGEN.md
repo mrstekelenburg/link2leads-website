@@ -1,3 +1,7 @@
+**22 december 2026: oude maandprijs uit de Nafite-case**
+- `index.html`, `cases/softwarebedrijf.html`, `kennis/eerst-resultaat-zien.html` en `llms.txt`: de maandprijs van toen (Scale € 1.695) staat er niet meer bij. Het totaal van € 5.085 over 3 maanden, de 38 afspraken en € 134 per afspraak blijven staan. Reden: een bezoeker zag twee verschillende prijzen voor Scale.
+- Engels in `assets/i18n/l2l-i18n-data.js`, deze drie pagina's op `l2l-i18n.js?v=116`. Zelfde wijziging op link2leads.co.
+
 **20 december 2026: pagina leadgeneratie uitbesteden en teller voor de fitcheck-route**
 - Nieuw: `leadgeneratie-uitbesteden.html`, in de footer van alle pagina's en in `llms.txt`.
 - Nieuw: `api/teller.js` en een blok in `assets/tracking.js` (v=6). Telt anoniem agenda gezien, fitcheckknop, datum, tijd, gegevens en geboekt, plus contact, WhatsApp en leads. Geen cookie, IP-adres of bezoekerscode. Opslag in Supabase, tabel `site_teller`; per week in view `site_teller_week`.
