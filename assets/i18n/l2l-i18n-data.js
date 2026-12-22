@@ -435,6 +435,9 @@ window.L2L_I18N_DATA = {
 "QuickGoot · Prefab dakgoten": {
 "en": "QuickGoot · Prefab gutters"
 },
+"Acht campagnes in acht branches, met de cijfers erbij.": {
+"en": "Eight campaigns in eight industries, with the figures included."
+},
 "ZorgPraktijkAcademie · Zorgopleidingen": {
 "en": "ZorgPraktijkAcademie · Healthcare training"
 },

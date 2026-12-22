@@ -1,3 +1,7 @@
+**22 december 2026: de acht cases naast elkaar**
+- `index.html`: op desktop staan de acht cases als losse tegels in een raster van 4 x 2 in plaats van in de carrousel, zodat je in één blik ziet hoeveel het er zijn. Op telefoons blijft de carrousel. Ondertitel: "Acht campagnes in acht branches, met de cijfers erbij."
+- Engels in `assets/i18n/l2l-i18n-data.js`, homepage op `l2l-i18n.js?v=118`. Zelfde wijziging op link2leads.co.
+
 **22 december 2026: twee nieuwe cases op de homepage**
 - `index.html`: case 7 (ZorgPraktijkAcademie, 28 positieve reacties en 23 doorverwijzingen in drie weken) en case 8 (Loket Social Return, 18 positieve reacties in twee weken). Met naam en logo, akkoord van beide klanten volgens Demi op 22-12. Cijfers t/m 21-12-2026.
 - `llms.txt` en Engels in `assets/i18n/l2l-i18n-data.js`, homepage op `l2l-i18n.js?v=117`. Zelfde kaarten op link2leads.co.
