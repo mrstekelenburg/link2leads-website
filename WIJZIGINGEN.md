@@ -1,6 +1,6 @@
 **28 december 2026: Engels op /leads en vuurpijl op link2leads.co**
 - `assets/i18n/l2l-i18n-data.js`: drie koppen op de Engelse versie van `leads.html` verbeterd (o.a. dubbel "you can" in de titel). Pagina op `l2l-i18n.js?v=122`.
-- Link2leads.co: bij oud en nieuw een vuurpijl in plaats van een oliebol (`assets/feestdagen.js` daar op `?v=5`). De Nederlandse sites houden de oliebol.
+- Link2leads.co: bij oud en nieuw een vuurpijl in plaats van een oliebol (`assets/feestdagen.js` daar op `?v=5`). Later die dag ook op link2leads.nl, link2talent.nl en link2group.nl.
 
 **28 december 2026: startprijs losse leads klopt weer**
 - `leads.html`: onderaan stond "Leads kopen vanaf €50", dat is nu "vanaf €100". De kleinste bestelling is 500 leads voor €100.
