@@ -1,3 +1,7 @@
+**28 december 2026: startprijs losse leads klopt weer**
+- `leads.html`: onderaan stond "Leads kopen vanaf €50", dat is nu "vanaf €100". De kleinste bestelling is 500 leads voor €100.
+- Engels in `assets/i18n/l2l-i18n-data.js`, deze pagina op `l2l-i18n.js?v=121`.
+
 **28 december 2026: twee pagina's versterkt op basis van Search Console**
 - `kennis/acquisitie-uitbesteden.html` (stond rond plek 11 tot 14 op "koude acquisitie uitbesteden"): titel en omschrijving, stuk over warme en koude acquisitie, tabel bellen of mailen, zelf doen of uitbesteden, een bureau kiezen, twee vragen erbij (no cure no pay, mag koude acquisitie). Cijfers komen uit bestaande artikelen.
 - `leads.html` (rond plek 12 tot 17 op "zakelijke leads kopen" en "leads kopen"): titel, omschrijving en een blok met de kosten per aantal.

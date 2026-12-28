@@ -8949,8 +8949,8 @@ window.L2L_I18N_DATA = {
 "Wij leveren een startklare lijst, of we zetten de verzendkant op en draaien de campagne namens jou.": {
 "en": "We deliver a ready-to-use list, or we set up the sending side and run the campaign on your behalf."
 },
-"vanaf €50": {
-"en": "from EUR 50"
+"vanaf €100": {
+"en": "from EUR 100"
 },
 "eenmalig": {
 "en": "one-off"
