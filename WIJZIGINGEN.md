@@ -1,3 +1,10 @@
+**28 december 2026: snellere homepage en kleine SEO-fixes (audit OpenSEO)**
+- Lettertypes staan nu in `assets/fonts/` in plaats van bij Google. Op alle pagina's behalve `campagne.html`. Uiterlijk gelijk.
+- `index.html`: oprichtersfoto, gezichtjes en filmbeeld verkleind (webp), ruimte voor de foto vooraf gereserveerd zodat de pagina niet meer verspringt, achtergrondgloed tekent bij stilstand 10 in plaats van 30 keer per seconde, twee doorlopende animaties pauzeren buiten beeld. Geluidsknop en pakketkeuze leesbaar voor schermlezers.
+- Footer: link naar `/leadgeneratie-amsterdam`, die had nergens een link.
+- Kortere titel van `kennis/netwerk-en-doorverwijzingen.html`, kortere omschrijving van `cold-email-bureaus-nederland.html` en `kennis/waarom-koude-mail-gelezen.html`, koppenvolgorde op twee casepagina's.
+- Engels in `assets/i18n/l2l-i18n-data.js`, alle pagina's op `l2l-i18n.js?v=119`.
+
 **22 december 2026: de acht cases naast elkaar**
 - `index.html`: op desktop staan de acht cases als losse tegels in een raster van 4 x 2 in plaats van in de carrousel, zodat je in één blik ziet hoeveel het er zijn. Op telefoons blijft de carrousel. Ondertitel: "Acht campagnes in acht branches, met de cijfers erbij."
 - Engels in `assets/i18n/l2l-i18n-data.js`, homepage op `l2l-i18n.js?v=118`. Zelfde wijziging op link2leads.co.

@@ -92,8 +92,8 @@
 .viz-lp{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:20px 20px 22px;}
 .viz-lp-tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.2px;
   color:var(--accent2);background:rgba(47,111,237,.14);border:1px solid rgba(47,111,237,.28);border-radius:100px;padding:4px 10px;}
-.viz-lp h4{margin:14px 0 0;font-size:clamp(17px,2.6vw,22px);font-weight:800;letter-spacing:-.7px;line-height:1.2;color:var(--white);}
-.viz-lp h4 em{font-style:normal;color:var(--accent2);}
+.viz-lp h4,.viz-lp .viz-kop{margin:14px 0 0;font-size:clamp(17px,2.6vw,22px);font-weight:800;letter-spacing:-.7px;line-height:1.2;color:var(--white);}
+.viz-lp h4 em,.viz-lp .viz-kop em{font-style:normal;color:var(--accent2);}
 .viz-lp p{margin:10px 0 0;font-size:14px;line-height:1.6;color:rgba(240,239,237,.62);}
 .viz-lp-rows{display:grid;gap:7px;margin-top:16px;}
 .viz-lp-rows i{display:block;height:8px;border-radius:100px;background:rgba(255,255,255,.09);}

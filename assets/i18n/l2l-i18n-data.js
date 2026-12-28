@@ -14557,5 +14557,14 @@ window.L2L_I18N_DATA = {
 },
 "Volgt alles op en plant de afspraken in je agenda.": {
 "en": "Follows up on everything and books the meetings in your calendar."
+},
+"Leadgeneratie Amsterdam": {
+"en": "Lead generation Amsterdam"
+},
+"Netwerk en doorverwijzingen aanvullen met mail | Link2Leads": {
+"en": "Adding email to your network and referrals | Link2Leads"
+},
+"Elf Nederlandse cold email bureaus naast elkaar: prijs, kanaal en wat er in het contract staat over volume. Laatst gecontroleerd op 3 december 2026.": {
+"en": "Eleven Dutch cold email agencies side by side: price, channel and what the contract says about volume. Last checked on 3 December 2026."
 }
 };
