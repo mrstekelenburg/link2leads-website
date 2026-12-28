@@ -1,3 +1,8 @@
+**28 december 2026: twee pagina's versterkt op basis van Search Console**
+- `kennis/acquisitie-uitbesteden.html` (stond rond plek 11 tot 14 op "koude acquisitie uitbesteden"): titel en omschrijving, stuk over warme en koude acquisitie, tabel bellen of mailen, zelf doen of uitbesteden, een bureau kiezen, twee vragen erbij (no cure no pay, mag koude acquisitie). Cijfers komen uit bestaande artikelen.
+- `leads.html` (rond plek 12 tot 17 op "zakelijke leads kopen" en "leads kopen"): titel, omschrijving en een blok met de kosten per aantal.
+- Engels in `assets/i18n/l2l-i18n-data.js`, deze twee pagina's op `l2l-i18n.js?v=120`.
+
 **28 december 2026: snellere homepage en kleine SEO-fixes (audit OpenSEO)**
 - Lettertypes staan nu in `assets/fonts/` in plaats van bij Google. Op alle pagina's behalve `campagne.html`. Uiterlijk gelijk.
 - `index.html`: oprichtersfoto, gezichtjes en filmbeeld verkleind (webp), ruimte voor de foto vooraf gereserveerd zodat de pagina niet meer verspringt, achtergrondgloed tekent bij stilstand 10 in plaats van 30 keer per seconde, twee doorlopende animaties pauzeren buiten beeld. Geluidsknop en pakketkeuze leesbaar voor schermlezers.

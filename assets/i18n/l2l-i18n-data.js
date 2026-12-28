@@ -14566,5 +14566,179 @@ window.L2L_I18N_DATA = {
 },
 "Elf Nederlandse cold email bureaus naast elkaar: prijs, kanaal en wat er in het contract staat over volume. Laatst gecontroleerd op 3 december 2026.": {
 "en": "Eleven Dutch cold email agencies side by side: price, channel and what the contract says about volume. Last checked on 3 December 2026."
+},
+"Koude acquisitie uitbesteden in B2B: de kosten | Link2Leads": {
+"en": "Outsourcing cold outreach in B2B: the costs | Link2Leads"
+},
+"Koude acquisitie uitbesteden? Lees wat een bureau overneemt, wat het per maand kost, of bellen of mailen bij je past en wanneer je het beter zelf doet.": {
+"en": "Outsourcing cold outreach? Read what an agency takes over, what it costs per month, whether calling or emailing suits you and when to do it yourself."
+},
+"28 december 2026": {
+"en": "28 December 2026"
+},
+"Leestijd 11 minuten": {
+"en": "11 minute read"
+},
+"Bellen, mailen of LinkedIn": {
+"en": "Calling, emailing or LinkedIn"
+},
+"Zelf doen of uitbesteden": {
+"en": "Do it yourself or outsource"
+},
+"Een bureau kiezen": {
+"en": "Choosing an agency"
+},
+"Het verschil tussen warme en koude acquisitie": {
+"en": "The difference between warm and cold outreach"
+},
+"Een warm contact kent je naam al en belt je soms zelf. Dat gesprek loopt makkelijker, alleen heb je weinig invloed op hoeveel van die contacten er binnenkomen. Koude acquisitie bepaal je zelf: jij kiest welke bedrijven je benadert en hoeveel per maand. Heb je al een netwerk dat klanten oplevert, dan zet koude acquisitie daar een vaste stroom naast.": {
+"en": "A warm contact already knows your name and sometimes calls you. That conversation is easier, but you have little say in how many of those contacts come in. Cold outreach is in your hands: you choose which companies you approach and how many per month. If you already have a network that brings in customers, cold outreach adds a steady flow alongside it."
+},
+"Telefonische acquisitie, e-mail of LinkedIn uitbesteden?": {
+"en": "Outsourcing phone calls, email or LinkedIn?"
+},
+"Zoek je een partij voor je acquisitie, dan kom je vooral belbureaus tegen. Een belbureau verkoopt uren of afspraken, een e-mailbureau verkoopt bereik. Zo verhouden die twee zich:": {
+"en": "When you look for someone to handle your outreach, you mostly find call centres. A call centre sells hours or appointments, an email agency sells reach. This is how the two compare:"
+},
+"Telefonisch uitbesteden": {
+"en": "Outsourced calling"
+},
+"E-mail uitbesteden": {
+"en": "Outsourced email"
+},
+"Vanaf ± € 2.000": {
+"en": "From approx. € 2,000"
+},
+"€ 800 tot € 2.200": {
+"en": "€ 800 to € 2,200"
+},
+"€ 150 tot € 400": {
+"en": "€ 150 to € 400"
+},
+"Doorgaans € 100 tot € 200": {
+"en": "Usually € 100 to € 200"
+},
+"Past bij": {
+"en": "Suits"
+},
+"Een kleine doelgroep of een aanbod dat uitleg vraagt": {
+"en": "A small audience or an offer that needs explaining"
+},
+"Een doelgroep vanaf duizend bedrijven": {
+"en": "An audience of a thousand companies or more"
+},
+"LinkedIn werkt vooral goed naast e-mail: dezelfde bedrijven zien je naam dan op twee plekken. Bij ons kan dat erbij voor € 350 per maand.": {
+"en": "LinkedIn works best alongside email: the same companies then see your name in two places. With us you can add it for € 350 per month."
+},
+"Link2Leads doet zelf geen telefonische acquisitie. Is je markt klein of moet je aanbod echt uitgelegd worden, kies dan een belpartij. Alle cijfers staan naast elkaar in": {
+"en": "Link2Leads does not do phone outreach. If your market is small or your offer really needs explaining, choose a calling partner. All the figures are side by side in"
+},
+"bellen of mailen vergeleken": {
+"en": "calling versus emailing"
+},
+"Zelf doen of uitbesteden: wanneer loont het?": {
+"en": "Do it yourself or outsource: when does it pay off?"
+},
+"Iemand aannemen is de derde route. Een eigen SDR kost in het eerste jaar € 69.000 tot € 83.000 inclusief lasten en tooling. Die rekensom staat uitgewerkt in": {
+"en": "Hiring someone is the third route. Your own SDR costs € 69,000 to € 83,000 in the first year, including employer costs and tooling. The full calculation is in"
+},
+"uitbesteden of een SDR aannemen": {
+"en": "outsourcing or hiring an SDR"
+},
+"Waar je op let als je een acquisitiebureau kiest": {
+"en": "What to look for when choosing an outreach agency"
+},
+"Offertes lijken op elkaar tot je doorvraagt. Met deze vragen zie je snel wat je echt koopt:": {
+"en": "Quotes look alike until you ask further. These questions quickly show what you are really buying:"
+},
+"Hoeveel bedrijven benader je per maand, en staat dat aantal in het contract?": {
+"en": "How many companies will you approach per month, and is that number in the contract?"
+},
+"Wat komt er bovenop het maandbedrag?": {
+"en": "What comes on top of the monthly fee?"
+},
+"Wat telt precies als resultaat, en wie bepaalt dat?": {
+"en": "What exactly counts as a result, and who decides?"
+},
+"Meer vragen staan in": {
+"en": "You will find more questions in"
+},
+"een leadgeneratiebureau kiezen": {
+"en": "choosing a lead generation agency"
+},
+"Wil je prijzen vergelijken, kijk dan bij": {
+"en": "To compare prices, see"
+},
+"elf Nederlandse bureaus naast elkaar": {
+"en": "eleven Dutch agencies side by side"
+},
+". Wil je prijzen vergelijken, kijk dan bij": {
+"en": ". To compare prices, see"
+},
+"Kan ik acquisitie uitbesteden op basis van no cure no pay?": {
+"en": "Can I outsource outreach on a no cure no pay basis?"
+},
+"Dat bestaat, vooral bij belbureaus, en je betaalt er een hogere prijs per afspraak voor omdat het bureau zijn risico terugverdient. Spreek vooraf af wat als afspraak telt en waar het plafond ligt. Wij werken met een vast maandbedrag, en op Scale en Pro met een contractuele garantie op positieve reacties.": {
+"en": "It exists, mainly with call centres, and you pay a higher price per appointment because the agency has to earn back its risk. Agree in advance what counts as an appointment and where the cap is. We work with a fixed monthly fee, and on Scale and Pro with a contractual guarantee on positive replies."
+},
+"Mag koude acquisitie nog?": {
+"en": "Is cold outreach still allowed?"
+},
+"Naar zakelijke ontvangers mag koude e-mail in Nederland, onder voorwaarden. Voor bellen gelden andere regels. Wat er precies mag en wat er per 1 juli 2026 is veranderd, staat in ons artikel over koude e-mail en de wet. Voor je eigen situatie is juridisch advies op zijn plaats.": {
+"en": "Cold email to business recipients is allowed in the Netherlands, under conditions. Different rules apply to calling. What exactly is allowed and what changed on 1 July 2026 is in our article on cold email and the law. For your own situation, legal advice is appropriate."
+},
+"Zakelijke leads kopen? Vanaf € 0,10 per lead, met beslisser, geverifieerd e-mailadres en bron per record. Binnen een werkdag geleverd, eerst 10 leads gratis.": {
+"en": "Buying business leads? From € 0.10 per lead, with decision maker, verified email address and source per record. Delivered within one working day, first 10 leads free."
+},
+"Zakelijke leads kopen: B2B-leads op maat | Link2Leads": {
+"en": "Buy business leads: B2B leads made to order | Link2Leads"
+},
+"Zakelijke leads kopen:": {
+"en": "Buying business leads:"
+},
+"wat kost het?": {
+"en": "what does it cost?"
+},
+"Je betaalt eenmalig per lead. Een leadlijst van 500 bedrijven is de kleinste bestelling, en hoe groter de lijst, hoe lager de prijs per stuk.": {
+"en": "You pay once per lead. A lead list of 500 companies is the smallest order, and the larger the list, the lower the price per lead."
+},
+"Leadlijst": {
+"en": "Lead list"
+},
+"Prijs per lead": {
+"en": "Price per lead"
+},
+"Totaal, exclusief btw": {
+"en": "Total, excluding VAT"
+},
+"€ 0,20": {
+"en": "€ 0.20"
+},
+"€ 100": {
+"en": "€ 100"
+},
+"€ 0,15": {
+"en": "€ 0.15"
+},
+"€ 300": {
+"en": "€ 300"
+},
+"€ 0,12": {
+"en": "€ 0.12"
+},
+"€ 600": {
+"en": "€ 600"
+},
+"€ 0,10": {
+"en": "€ 0.10"
+},
+"€ 1.000": {
+"en": "€ 1,000"
+},
+"In elke lead zitten het bedrijf, de beslisser met functie, een geverifieerd zakelijk e-mailadres en de bron. Telefoonnummer, LinkedIn-profiel en een persoonlijke openingszin kun je erbij kiezen.": {
+"en": "Every lead includes the company, the decision maker with job title, a verified business email address and the source. You can add a phone number, LinkedIn profile and a personal opening line."
+},
+"Bereken je eigen bestelling": {
+"en": "Calculate your own order"
 }
 };
