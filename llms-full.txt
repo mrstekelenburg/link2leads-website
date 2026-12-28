@@ -1,6 +1,6 @@
 # Link2Leads, volledige tekst van alle kennispagina's
 
-Laatst bijgewerkt: 22 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2leads.nl/llms.txt
+Laatst bijgewerkt: 28 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2leads.nl/llms.txt
 Alle cijfers komen uit campagnes die Link2Leads namens klanten draait, gemeten op 2 september 2026.
 
 
@@ -3521,7 +3521,7 @@ pagina.link2leads.nl/voor/jouwbedrijf Persoonlijk
 
 Speciaal voor jouw bedrijf
 
-#### Wat een campagne voor Jouw Bedrijf B.V. zou opleveren
+## Wat een campagne voor Jouw Bedrijf B.V. zou opleveren
 
 De pagina noemt het bedrijf, de branche en de aanleiding uit de mail. Wie klikt, leest verder over zijn eigen situatie in plaats van over ons.
 
