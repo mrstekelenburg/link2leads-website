@@ -3934,7 +3934,7 @@ window.L2L_I18N_DATA = {
 "en": "Not reached? We keep going."
 },
 "Eerst": {
-"en": "Want to look into it"
+"en": "First"
 },
 "zelf uitzoeken?": {
 "en": "yourself first?"
@@ -8752,7 +8752,7 @@ window.L2L_I18N_DATA = {
 "en": "Buy leads you can"
 },
 "meteen mee aan de slag kunt": {
-"en": "you can get started with right away"
+"en": "get started with right away"
 },
 "Jij vertelt ons wie je zoekt, wij tellen eerst hoeveel geschikte bedrijven er zijn. Daarna bouwen we de lijst: bedrijf, beslisser en een geverifieerd zakelijk e-mailadres, met de bron per record. Telefoonnummer en LinkedIn-profiel kun je erbij aanvinken. Wat je ermee doet bepaal je zelf. Binnen een werkdag in je mailbox als Excel of CSV.": {
 "en": "You tell us who you are looking for, we first count how many suitable companies there are. Then we build the list: company, decision maker and a verified business email address, with the source per record. You can add a phone number and LinkedIn profile. What you do with it is up to you. In your inbox within one working day as Excel or CSV."
@@ -8866,7 +8866,7 @@ window.L2L_I18N_DATA = {
 "en": "Swipe sideways to see all columns"
 },
 "Wat je": {
-"en": "what you"
+"en": "What you"
 },
 "met de lijst doet": {
 "en": "do with the list"
