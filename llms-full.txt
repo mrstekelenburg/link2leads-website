@@ -1144,7 +1144,7 @@ Bron: https://www.link2leads.nl/kennis/acquisitie-uitbesteden
 
 Je geeft de lijst, de teksten en de verzending weg, en je houdt het gesprek. Wat dat kost, hoe de eerste drie maanden lopen en waarom de meeste trajecten op de doelgroep stuklopen.
 
-Bijgewerkt 20 december 2026 · Demi Stekelenburg · Leestijd 9 minuten
+Bijgewerkt 28 december 2026 · Demi Stekelenburg · Leestijd 11 minuten
 
 Koude acquisitie uitbesteden betekent dat een externe partij het zoeken en benaderen van nieuwe klanten overneemt, en jij alleen nog de gesprekken voert met wie reageert. Hieronder wat je precies weggeeft, wat je zelf houdt, wat het kost en waar het in de praktijk misgaat.
 
@@ -1160,7 +1160,25 @@ Link2Leads is zo’n bureau. Wij bouwen de lijst en schrijven de teksten, verstu
 
 Koude acquisitie is contact zoeken met bedrijven die je nog niet kennen, met als doel een eerste gesprek. Dat kan per telefoon, per e-mail, via LinkedIn of door langs te gaan. Bij warme acquisitie is er al een aanleiding, zoals een eerdere klant of een doorverwijzing.
 
+### Het verschil tussen warme en koude acquisitie
+
+Een warm contact kent je naam al en belt je soms zelf. Dat gesprek loopt makkelijker, alleen heb je weinig invloed op hoeveel van die contacten er binnenkomen. Koude acquisitie bepaal je zelf: jij kiest welke bedrijven je benadert en hoeveel per maand. Heb je al een netwerk dat klanten oplevert, dan zet koude acquisitie daar een vaste stroom naast.
+
 Voor B2B in Nederland zijn bellen en mailen de twee kanalen die je het makkelijkst uitbesteedt. Bellen levert sneller een gesprek op, mailen bereikt voor hetzelfde bedrag veel meer bedrijven. Het verschil in kosten staat in cold calling of cold e-mail en wat er wettelijk mag in mag koude e-mail in Nederland.
+
+## Telefonische acquisitie, e-mail of LinkedIn uitbesteden?
+
+Zoek je een partij voor je acquisitie, dan kom je vooral belbureaus tegen. Een belbureau verkoopt uren of afspraken, een e-mailbureau verkoopt bereik. Zo verhouden die twee zich:
+
+	Telefonisch uitbesteden	E-mail uitbesteden
+Kosten per maand	Vanaf ± € 2.000	€ 800 tot € 2.200
+Kosten per geplande afspraak	€ 150 tot € 400	Doorgaans € 100 tot € 200
+Bedrijven per maand	Enkele honderden	1.000 tot 10.000
+Past bij	Een kleine doelgroep of een aanbod dat uitleg vraagt	Een doelgroep vanaf duizend bedrijven
+
+LinkedIn werkt vooral goed naast e-mail: dezelfde bedrijven zien je naam dan op twee plekken. Bij ons kan dat erbij voor € 350 per maand.
+
+Link2Leads doet zelf geen telefonische acquisitie. Is je markt klein of moet je aanbod echt uitgelegd worden, kies dan een belpartij. Alle cijfers staan naast elkaar in bellen of mailen vergeleken.
 
 ## Wat je precies uitbesteedt
 
@@ -1221,11 +1239,24 @@ Te vroeg ingrijpen. Na twee weken concluderen dat de teksten niet werken en alle
 
 Wat er technisch mis kan gaan met de bezorging staat apart uitgewerkt in waarom komen je koude mails niet aan.
 
-## Wanneer uitbesteden loont
+## Zelf doen of uitbesteden: wanneer loont het?
 
 Uitbesteden is de betere keuze als je doelgroep minstens duizend bedrijven telt, je aanbod al aan betalende klanten is verkocht en een nieuwe klant je in het eerste jaar enkele duizenden euro’s waard is. Dan verdient een van de eerste klanten de hele looptijd terug.
 
 Zelf doen kan prima als je iemand hebt met tijd en kennis van bezorging, adresdata en teksten, en als je onder de 250 mails per dag blijft. Boven de 500 per dag lopen de mailbox- en datakosten zo op dat het verschil met een all-in pakket klein wordt, en dan betaal je bij zelf doen ook nog de uren en het risico op verbrande domeinen.
+
+Iemand aannemen is de derde route. Een eigen SDR kost in het eerste jaar € 69.000 tot € 83.000 inclusief lasten en tooling. Die rekensom staat uitgewerkt in uitbesteden of een SDR aannemen.
+
+## Waar je op let als je een acquisitiebureau kiest
+
+Offertes lijken op elkaar tot je doorvraagt. Met deze vragen zie je snel wat je echt koopt:
+
+- Hoeveel bedrijven benader je per maand, en staat dat aantal in het contract?
+- Zie ik de lijst en de teksten voordat er iets uitgaat?
+- Wat komt er bovenop het maandbedrag?
+- Wat telt precies als resultaat, en wie bepaalt dat?
+
+Meer vragen staan in een leadgeneratiebureau kiezen. Wil je prijzen vergelijken, kijk dan bij elf Nederlandse bureaus naast elkaar.
 
 ## Veelgestelde vragen
 
@@ -1248,6 +1279,14 @@ Reken op minimaal duizend bedrijven. Daaronder is je lijst binnen een paar weken
 Wat moet ik zelf nog doen?
 
 Een onboardingsessie waarin we je ideale klant en je aanbod scherpstellen, daarna het goedkeuren van de lijst en de teksten, en vervolgens het voeren van de gesprekken met wie reageert. De rest loopt via ons.
+
+Kan ik acquisitie uitbesteden op basis van no cure no pay?
+
+Dat bestaat, vooral bij belbureaus, en je betaalt er een hogere prijs per afspraak voor omdat het bureau zijn risico terugverdient. Spreek vooraf af wat als afspraak telt en waar het plafond ligt. Wij werken met een vast maandbedrag, en op Scale en Pro met een contractuele garantie op positieve reacties.
+
+Mag koude acquisitie nog?
+
+Naar zakelijke ontvangers mag koude e-mail in Nederland, onder voorwaarden. Voor bellen gelden andere regels. Wat er precies mag en wat er per 1 juli 2026 is veranderd, staat in ons artikel over koude e-mail en de wet. Voor je eigen situatie is juridisch advies op zijn plaats.
 
 Demi Stekelenburg
 
@@ -4204,6 +4243,18 @@ vanaf €0,10 per lead, vanaf 10.000 stuks
 max 3% bouncedaarboven vullen we kosteloos aan
 
 Bron per recordje weet waar elk adres vandaan komt
+
+## Zakelijke leads kopen: wat kost het?
+
+Je betaalt eenmalig per lead. Een leadlijst van 500 bedrijven is de kleinste bestelling, en hoe groter de lijst, hoe lager de prijs per stuk.
+
+Leadlijst	Prijs per lead	Totaal, exclusief btw
+500 leads	€ 0,20	€ 100
+2.000 leads	€ 0,15	€ 300
+5.000 leads	€ 0,12	€ 600
+10.000 leads	€ 0,10	€ 1.000
+
+In elke lead zitten het bedrijf, de beslisser met functie, een geverifieerd zakelijk e-mailadres en de bron. Telefoonnummer, LinkedIn-profiel en een persoonlijke openingszin kun je erbij kiezen. Bereken je eigen bestelling
 
 ## Wat je met de lijst doet
 
