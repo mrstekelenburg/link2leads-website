@@ -9949,8 +9949,8 @@ window.L2L_I18N_DATA = {
 "Gerekend met zeven verzenddagen per week, dus 30 per maand, en drie mails per bedrijf (een eerste mail en twee opvolgmails). Bedragen exclusief btw, zonder setupfee en zonder aparte toolingrekening.": {
 "en": "Based on seven sending days per week, so 30 per month, and three emails per company (a first email and two follow-up emails). Amounts exclude VAT, with no setup fee and no separate tooling bill."
 },
-"Let bij elke offerte op wat er buiten het maandbedrag valt. Eenmalige opstartkosten, datakosten en tooling komen bij veel aanbieders apart, en dat scheelt al snel € 100 tot € 200 per maand plus een bedrag ineens. Vraag ook naar het aantal verzenddagen: wie alleen op werkdagen mailt, zit op gemiddeld 22 dagen per maand in plaats van 30, en dat is ruim een derde minder bereikte bedrijven voor dezelfde factuur. De volledige rekensom staat in": {
-"en": "With every quote, check what falls outside the monthly amount. One-off setup costs, data costs and tooling are charged separately by many providers, and that quickly adds EUR 100 to EUR 200 per month plus a lump sum. Also ask about the number of sending days: anyone who only emails on working days averages 22 days per month instead of 30, and that is well over a third fewer companies reached for the same invoice. The full calculation is in"
+"Let bij elke offerte op wat er buiten het maandbedrag valt. Eenmalige opstartkosten, datakosten en tooling komen bij veel aanbieders apart, en dat scheelt al snel € 100 tot € 200 per maand plus een bedrag ineens. Vraag ook naar het aantal verzenddagen: wie alleen op werkdagen mailt, zit op gemiddeld 22 dagen per maand in plaats van 30, en dat is ruim een kwart minder bereikte bedrijven voor dezelfde factuur. De volledige rekensom staat in": {
+"en": "With every quote, check what falls outside the monthly amount. One-off setup costs, data costs and tooling are charged separately by many providers, and that quickly adds EUR 100 to EUR 200 per month plus a lump sum. Also ask about the number of sending days: anyone who only emails on working days averages 22 days per month instead of 30, and that is more than a quarter fewer companies reached for the same invoice. The full calculation is in"
 },
 "Zo loopt een traject bij ons, en de tijdlijn is bij elk serieus bureau vergelijkbaar.": {
 "en": "This is how a program runs with us, and the timeline is similar at any serious agency."
@@ -10447,8 +10447,8 @@ window.L2L_I18N_DATA = {
 "3. Hoeveel wordt er per maand verstuurd, en staat dat in het contract?": {
 "en": "3. How much is sent per month, and is that in the contract?"
 },
-"Bij een vast maandbedrag koop je in feite verzendcapaciteit. Vraag dus wat er gebeurt als er in week drie niets is verzonden. Vraag ook op hoeveel dagen per maand er wordt verstuurd: wie alleen op werkdagen mailt, zit op gemiddeld 22 dagen in plaats van 30, en dat is ruim een derde minder bereikte bedrijven voor dezelfde factuur.": {
-"en": "With a fixed monthly fee, you are effectively buying sending capacity. So ask what happens if nothing has been sent in week three. Also ask on how many days per month sending takes place: anyone who only emails on working days averages 22 days instead of 30, and that is well over a third fewer companies reached for the same invoice."
+"Bij een vast maandbedrag koop je in feite verzendcapaciteit. Vraag dus wat er gebeurt als er in week drie niets is verzonden. Vraag ook op hoeveel dagen per maand er wordt verstuurd: wie alleen op werkdagen mailt, zit op gemiddeld 22 dagen in plaats van 30, en dat is ruim een kwart minder bereikte bedrijven voor dezelfde factuur.": {
+"en": "With a fixed monthly fee, you are effectively buying sending capacity. So ask what happens if nothing has been sent in week three. Also ask on how many days per month sending takes place: anyone who only emails on working days averages 22 days instead of 30, and that is more than a quarter fewer companies reached for the same invoice."
 },
 "het maandvolume van je pakket staat in het contract: 3.000, 7.500, 15.000 of 30.000 verzonden mails. Zeven verzenddagen per week. Elke maand zie je het werkelijke aantal verzonden mails.": {
 "en": "the monthly volume of your package is set out in the contract: 3,000, 7,500, 15,000 or 30,000 emails sent. Seven sending days per week. Every month you see the actual number of emails sent."
@@ -14740,5 +14740,194 @@ window.L2L_I18N_DATA = {
 },
 "Bereken je eigen bestelling": {
 "en": "Calculate your own order"
+},
+"29 december 2026": {
+"en": "29 December 2026"
+},
+"Koude acquisitie per e-mail verboden? De regels | Link2Leads": {
+"en": "Is cold email outreach banned in the Netherlands? | Link2Leads"
+},
+"Koude acquisitie bij bedrijven mag, per e-mail onder voorwaarden. Wat de wet en de AVG eisen en wie je sinds 1 juli 2026 niet zomaar mag bellen.": {
+"en": "Cold outreach to companies is allowed, by email under conditions. What Dutch law and the GDPR require, and who you may no longer simply call since 1 July 2026."
+},
+"Koude acquisitie per e-mail verboden? De regels met de wetsartikelen": {
+"en": "Is cold email outreach banned in the Netherlands? The rules with the legal articles"
+},
+"Nee, koude acquisitie bij bedrijven is niet verboden, maar er gelden per kanaal andere regels. Mailen mag naar zakelijke ontvangers onder de voorwaarden in dit artikel. Consumenten, zzp’ers en vof’s bellen mag sinds 1 juli 2026 in de regel alleen nog met toestemming vooraf.": {
+"en": "No, cold outreach to companies is not banned, but different rules apply per channel. You may email business recipients under the conditions in this article. Since 1 July 2026, calling consumers, sole traders and general partnerships generally requires their prior consent."
+},
+"Nee. De wijziging per 1 juli 2026 gaat over telemarketing: consumenten, zzp’ers en vof’s bellen mag in de regel alleen nog met toestemming vooraf, ook als ze klant zijn geweest. Voor koude e-mail is er niets veranderd. In de markt worden die twee regelmatig door elkaar gehaald.": {
+"en": "No. The change of 1 July 2026 concerns telemarketing: calling consumers, sole traders and general partnerships generally requires prior consent, even if they have been a customer. Nothing has changed for cold email. The two are regularly confused in the market."
+},
+"Koude acquisitie: wat mag en wat is verboden?": {
+"en": "Cold outreach: what is allowed and what is banned?"
+},
+"Dat hangt af van het kanaal en van wie je benadert. Voor bellen is de grens in 2026 verschoven. Voor e-mail bleef alles gelijk.": {
+"en": "That depends on the channel and on who you approach. For calling, the line shifted in 2026. For email, everything stayed the same."
+},
+"Wie je benadert": {
+"en": "Who you approach"
+},
+"Per e-mail": {
+"en": "By email"
+},
+"Per telefoon": {
+"en": "By phone"
+},
+"Bv’s en andere rechtspersonen": {
+"en": "BVs and other legal entities"
+},
+"Mag, onder de voorwaarden in dit artikel": {
+"en": "Allowed, under the conditions in this article"
+},
+"Mag": {
+"en": "Allowed"
+},
+"Zzp’ers en vof’s": {
+"en": "Sole traders and general partnerships"
+},
+"Mag, onder dezelfde voorwaarden": {
+"en": "Allowed, under the same conditions"
+},
+"Alleen met toestemming vooraf, of op een nummer dat voor dit soort telefoontjes is bekendgemaakt": {
+"en": "Only with prior consent, or on a number published for this kind of call"
+},
+"Consumenten": {
+"en": "Consumers"
+},
+"Alleen met toestemming vooraf, of als bestaande klant": {
+"en": "Only with prior consent, or as an existing customer"
+},
+"Alleen met toestemming vooraf": {
+"en": "Only with prior consent"
+},
+"Op basis van artikel 11.7 van de Telecommunicatiewet en de uitleg van de ACM, geraadpleegd 29 december 2026.": {
+"en": "Based on article 11.7 of the Dutch Telecommunications Act and guidance from the ACM, consulted on 29 December 2026."
+},
+"Koude acquisitie per e-mail:": {
+"en": "Cold outreach by email:"
+},
+"mag dat in Nederland?": {
+"en": "is it allowed in the Netherlands?"
+},
+"Wat mag en wat niet": {
+"en": "What is and is not allowed"
+},
+"Sinds 1 juli 2026 gelden er strengere regels voor telefonische benadering. Bedrijven mogen consumenten alleen nog met een aanbod bellen als die daar vooraf toestemming voor gaven, ook als ze klant zijn geweest. Volgens de ACM geldt dat ook voor kleine ondernemers, zoals zzp’ers en vof’s. Er zijn uitzonderingen voor goede doelen, loterijen die aan goede doelen afdragen en uitgevers van dag-, week- en maandbladen.": {
+"en": "Since 1 July 2026, stricter rules apply to approaching people by phone. Companies may only call consumers with an offer if they gave prior consent, even if they have been a customer. According to the ACM, the Dutch regulator, this also applies to small businesses such as sole traders and general partnerships. There are exceptions for charities, lotteries that donate to charities and publishers of daily, weekly and monthly publications."
+},
+"Over zzp’ers en vof’s:": {
+"en": "On sole traders and general partnerships:"
+},
+"de ACM": {
+"en": "the ACM"
+},
+"geraadpleegd 29 december 2026.": {
+"en": "consulted on 29 December 2026."
+},
+". Over zzp’ers en vof’s:": {
+"en": ". On sole traders and general partnerships:"
+},
+", geraadpleegd 29 december 2026.": {
+"en": ", consulted on 29 December 2026."
+},
+"Sales uitbesteden: kosten, vormen en wanneer | Link2Leads": {
+"en": "Outsourcing sales: costs, options and when | Link2Leads"
+},
+"Sales uitbesteden kost € 800 tot € 2.200 per maand voor e-mail en € 30 tot € 45 per uur voor een setter. Wat je weggeeft en wanneer het loont.": {
+"en": "Outsourcing sales costs € 800 to € 2,200 per month for email and € 30 to € 45 per hour for a setter. What you hand over and when it pays off."
+},
+"Sales uitbesteden: wat het kost en wanneer het loont": {
+"en": "Outsourcing sales: what it costs and when it pays off"
+},
+"Nieuwe bedrijven benaderen per e-mail": {
+"en": "Approaching new companies by email"
+},
+"€ 800 tot € 2.200 per maand": {
+"en": "€ 800 to € 2,200 per month"
+},
+"Reacties opvolgen en afspraken plannen": {
+"en": "Following up replies and booking meetings"
+},
+"Per uur": {
+"en": "Per hour"
+},
+"€ 30 tot € 45 per uur": {
+"en": "€ 30 to € 45 per hour"
+},
+"Afspraken via een telemarketingbureau": {
+"en": "Meetings through a telemarketing agency"
+},
+"Per afspraak": {
+"en": "Per meeting"
+},
+"€ 150 tot € 400 per afspraak": {
+"en": "€ 150 to € 400 per meeting"
+},
+"Ter vergelijking: een eigen SDR": {
+"en": "For comparison: an in-house SDR"
+},
+"Salaris, lasten en tooling": {
+"en": "Salary, employer costs and tooling"
+},
+"€ 69.000 tot € 83.000 in het eerste jaar": {
+"en": "€ 69,000 to € 83,000 in the first year"
+},
+"Wat kost sales uitbesteden?": {
+"en": "What does outsourcing sales cost?"
+},
+"Dat hangt af van het deel dat je weggeeft. Dit zijn de gangbare prijzen in Nederland, exclusief btw.": {
+"en": "That depends on the part you hand over. These are the usual prices in the Netherlands, excluding VAT."
+},
+"Gangbare kosten": {
+"en": "Usual cost"
+},
+"Wanneer kun je sales uitbesteden?": {
+"en": "When can you outsource sales?"
+},
+"Zodra je aanbod al aan betalende klanten is verkocht en je doelgroep minstens duizend bedrijven telt. Een ander kan dan herhalen wat bij jou al werkt.": {
+"en": "As soon as your offer has been sold to paying customers and your target group has at least a thousand companies. Someone else can then repeat what already works for you."
+},
+"Zoek je nog uit wie je beste klant is? Voer die eerste gesprekken dan zelf, want daar hoor je waarom mensen kopen. Ook met een markt van een paar honderd bedrijven kom je verder door ze persoonlijk te bellen.": {
+"en": "Still working out who your best customer is? Then have those first conversations yourself, because that is where you hear why people buy. With a market of a few hundred companies, too, you get further by calling them personally."
+},
+"Wil je alleen nieuwe aanvragen en de rest zelf blijven doen? Dan zoek je": {
+"en": "Do you only want new enquiries and to keep doing the rest yourself? Then you are looking for"
+},
+"leadgeneratie uitbesteden": {
+"en": "outsourced lead generation"
+},
+"Wanneer je het doet": {
+"en": "When to do it"
+},
+"Kosten B2B leadgeneratie: prijs en rendement | Link2Leads": {
+"en": "B2B lead generation costs: price and return | Link2Leads"
+},
+"Wat B2B leadgeneratie in Nederland kost per kanaal, van € 800 tot € 10.000 per maand. Met een rekensom voor de kosten per gesprek en het rendement.": {
+"en": "What B2B lead generation costs in the Netherlands per channel, from € 800 to € 10,000 per month. With a calculation of cost per conversation and return."
+},
+"Kosten B2B leadgeneratie: vijf kanalen, prijs en rendement": {
+"en": "B2B lead generation costs: five channels, price and return"
+},
+"Leadgeneratie is een verzamelnaam voor vijf heel verschillende manieren om aan gesprekken te komen, met prijzen die een factor tien uit elkaar liggen. Hieronder wat elk kanaal in Nederland kost, wat je ervoor terugkrijgt en hoe je ze eerlijk naast elkaar zet.": {
+"en": "Lead generation is an umbrella term for five very different ways of getting conversations, with prices that differ by a factor of ten. Below: what each channel costs in the Netherlands, what you get in return and how to compare them fairly."
+},
+"Duurder per contactmoment, maar je hoort direct waarom iemand nee zegt. Werkt goed bij complexe proposities die uitleg nodig hebben en bij kleine doelgroepen waar je elk bedrijf wilt spreken. Let op: consumenten, zzp’ers en vof’s bellen mag sinds 1 juli 2026 in de regel alleen nog met toestemming vooraf.": {
+"en": "More expensive per contact moment, but you hear straight away why someone says no. Works well for complex propositions that need explaining and for small target groups where you want to speak to every company. Note: since 1 July 2026, calling consumers, sole traders and general partnerships generally requires prior consent."
+},
+"Kosten tegenover rendement: reken per gesprek": {
+"en": "Cost versus return: calculate per conversation"
+},
+"Hoe zo’n traject eruitziet als een bureau het voor je doet, lees je in": {
+"en": "What such a programme looks like when an agency does it for you is covered in"
+},
+"Twijfel je nog of je het wel uit handen wilt geven? Begin dan bij": {
+"en": "Not sure yet whether you want to hand it over? Then start with"
+},
+"leadgeneratie uitbesteden: kosten en opties": {
+"en": "outsourcing lead generation: costs and options"
+},
+"Dit is bellen, geen cold e-mail. Let op: consumenten, zzp’ers en vof’s bellen mag in Nederland sinds 1 juli 2026 in de regel alleen nog met toestemming vooraf. Die wijziging gaat over telefoon en niet over e-mail; wat er precies veranderde staat in": {
+"en": "This is calling, not cold email. Note: since 1 July 2026, calling consumers, sole traders and general partnerships in the Netherlands generally requires prior consent. That change concerns the phone and not email; what exactly changed is set out in"
 }
 };
