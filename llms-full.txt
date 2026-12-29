@@ -1,6 +1,6 @@
 # Link2Leads, volledige tekst van alle kennispagina's
 
-Laatst bijgewerkt: 28 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2leads.nl/llms.txt
+Laatst bijgewerkt: 29 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2leads.nl/llms.txt
 Alle cijfers komen uit campagnes die Link2Leads namens klanten draait, gemeten op 2 september 2026.
 
 
@@ -914,7 +914,7 @@ No cure no pay, geen bedragen gepubliceerd.
 
 Waar het niet voor is
 
-Dit is bellen, geen cold e-mail. Let op: sinds 1 juli 2026 mag je consumenten in Nederland niet meer ongevraagd bellen, ook niet als ze klant zijn geweest. Die wijziging gaat over telefoon en niet over e-mail; wat er precies veranderde staat in ons artikel over de regels.
+Dit is bellen, geen cold e-mail. Let op: consumenten, zzp’ers en vof’s bellen mag in Nederland sinds 1 juli 2026 in de regel alleen nog met toestemming vooraf. Die wijziging gaat over telefoon en niet over e-mail; wat er precies veranderde staat in ons artikel over de regels.
 
 Best geschikt voor
 
@@ -1212,7 +1212,7 @@ Pro	€ 2.195	1.000	30.000	± 10.000
 
 Gerekend met zeven verzenddagen per week, dus 30 per maand, en drie mails per bedrijf (een eerste mail en twee opvolgmails). Bedragen exclusief btw, zonder setupfee en zonder aparte toolingrekening.
 
-Let bij elke offerte op wat er buiten het maandbedrag valt. Eenmalige opstartkosten, datakosten en tooling komen bij veel aanbieders apart, en dat scheelt al snel € 100 tot € 200 per maand plus een bedrag ineens. Vraag ook naar het aantal verzenddagen: wie alleen op werkdagen mailt, zit op gemiddeld 22 dagen per maand in plaats van 30, en dat is ruim een derde minder bereikte bedrijven voor dezelfde factuur. De volledige rekensom staat in wat kost cold email uitbesteden.
+Let bij elke offerte op wat er buiten het maandbedrag valt. Eenmalige opstartkosten, datakosten en tooling komen bij veel aanbieders apart, en dat scheelt al snel € 100 tot € 200 per maand plus een bedrag ineens. Vraag ook naar het aantal verzenddagen: wie alleen op werkdagen mailt, zit op gemiddeld 22 dagen per maand in plaats van 30, en dat is ruim een kwart minder bereikte bedrijven voor dezelfde factuur. De volledige rekensom staat in wat kost cold email uitbesteden.
 
 ## De eerste drie maanden
 
@@ -2597,6 +2597,8 @@ Vergelijk bureaus niet op het maandbedrag, maar op vier dingen die je zwart op w
 
 Hieronder staan de zeven vragen die je elk bureau kunt stellen, met de antwoorden die Link2Leads er zelf op geeft.
 
+Twijfel je nog of je het wel uit handen wilt geven? Begin dan bij leadgeneratie uitbesteden: kosten en opties.
+
 ## De zeven vragen
 
 ### 1. Wat telt bij jullie als lead?
@@ -2613,7 +2615,7 @@ Ons antwoord: € 1.295, € 1.795 en € 2.195 per maand, all-in, geen setupfee
 
 ### 3. Hoeveel wordt er per maand verstuurd, en staat dat in het contract?
 
-Bij een vast maandbedrag koop je in feite verzendcapaciteit. Vraag dus wat er gebeurt als er in week drie niets is verzonden. Vraag ook op hoeveel dagen per maand er wordt verstuurd: wie alleen op werkdagen mailt, zit op gemiddeld 22 dagen in plaats van 30, en dat is ruim een derde minder bereikte bedrijven voor dezelfde factuur.
+Bij een vast maandbedrag koop je in feite verzendcapaciteit. Vraag dus wat er gebeurt als er in week drie niets is verzonden. Vraag ook op hoeveel dagen per maand er wordt verstuurd: wie alleen op werkdagen mailt, zit op gemiddeld 22 dagen in plaats van 30, en dat is ruim een kwart minder bereikte bedrijven voor dezelfde factuur.
 
 Ons antwoord: het maandvolume van je pakket staat in het contract: 4.500, 12.000 of 30.000 verzonden mails. Zeven verzenddagen per week. Elke maand zie je het werkelijke aantal verzonden mails.
 
@@ -2694,19 +2696,30 @@ Liever eerst even mailen? Dat kan ook: info@link2leads.nl
 
 
 ==============================================================================
-# Mag koude e-mail in Nederland?
+# Koude acquisitie per e-mail: mag dat in Nederland?
 Bron: https://www.link2leads.nl/kennis/mag-koude-email-nederland
 ==============================================================================
 
 Naar zakelijke ontvangers mag het, onder voorwaarden. Hier staan die voorwaarden, met de wetsartikelen en de bronnen erbij.
 
-Bijgewerkt 2 september 2026 · Demi Stekelenburg · Leestijd 10 minuten
+Bijgewerkt 29 december 2026 · Demi Stekelenburg · Leestijd 10 minuten
 
 Anne-Roos. Elke campagne die wij draaien gaat langs dezelfde controle.
 
 Kort antwoord: naar zakelijke ontvangers mag het, onder voorwaarden. Hieronder staat wat die voorwaarden zijn, waar ze vandaan komen, en wat er per 1 juli 2026 wel en niet is veranderd.
 
 Link2Leads verstuurt namens Nederlandse B2B-bedrijven koude e-mail. De regels hieronder zijn de controle waar elke campagne van Link2Leads langs gaat.
+
+## Koude acquisitie: wat mag en wat is verboden?
+
+Dat hangt af van het kanaal en van wie je benadert. Voor bellen is de grens in 2026 verschoven. Voor e-mail bleef alles gelijk.
+
+Wie je benadert	Per e-mail	Per telefoon
+Bv’s en andere rechtspersonen	Mag, onder de voorwaarden in dit artikel	Mag
+Zzp’ers en vof’s	Mag, onder dezelfde voorwaarden	Alleen met toestemming vooraf, of op een nummer dat voor dit soort telefoontjes is bekendgemaakt
+Consumenten	Alleen met toestemming vooraf, of als bestaande klant	Alleen met toestemming vooraf
+
+Op basis van artikel 11.7 van de Telecommunicatiewet en de uitleg van de ACM, geraadpleegd 29 december 2026.
 
 ## Twee wetten, twee vragen
 
@@ -2748,13 +2761,13 @@ Recht van bezwaar. Bij direct marketing is het bezwaarrecht absoluut, artikel 21
 
 ## Wat er per 1 juli 2026 veranderde
 
-Sinds 1 juli 2026 gelden er strengere regels voor telefonische benadering: bedrijven mogen consumenten niet meer ongevraagd bellen, ook niet als die klant zijn of zijn geweest. Er gelden uitzonderingen voor goede doelen, loterijen die aan goede doelen afdragen, en uitgevers van dag-, week- en maandbladen.
+Sinds 1 juli 2026 gelden er strengere regels voor telefonische benadering. Bedrijven mogen consumenten alleen nog met een aanbod bellen als die daar vooraf toestemming voor gaven, ook als ze klant zijn geweest. Volgens de ACM geldt dat ook voor kleine ondernemers, zoals zzp’ers en vof’s. Er zijn uitzonderingen voor goede doelen, loterijen die aan goede doelen afdragen en uitgevers van dag-, week- en maandbladen.
 
 Het misverstand van dit jaar
 
 Die wijziging gaat over telefonie, niet over e-mail. Voor koude e-mail is er per 1 juli 2026 niets veranderd. In de markt wordt dat regelmatig door elkaar gehaald.
 
-Bronnen: Rijksoverheid over de beperking van ongevraagd bellen per juli 2026 en Ondernemersplein over de nieuwe telemarketingregels, geraadpleegd 2 september 2026.
+Bronnen: Rijksoverheid over de beperking van ongevraagd bellen per juli 2026 en Ondernemersplein over de nieuwe telemarketingregels. Over zzp’ers en vof’s: de ACM, geraadpleegd 29 december 2026.
 
 ## Wat je moet kunnen als iemand een verzoek stuurt
 
@@ -2800,7 +2813,7 @@ Dit artikel is geen juridisch advies. Het geeft de hoofdlijn van artikel 11.7 Te
 
 Is koude acquisitie verboden in Nederland?
 
-Nee, koude acquisitie bij bedrijven is niet verboden, maar er gelden per kanaal andere regels. Mailen mag naar zakelijke ontvangers onder de voorwaarden in dit artikel. Consumenten ongevraagd bellen mag sinds 1 juli 2026 niet meer, ook niet als ze klant zijn geweest.
+Nee, koude acquisitie bij bedrijven is niet verboden, maar er gelden per kanaal andere regels. Mailen mag naar zakelijke ontvangers onder de voorwaarden in dit artikel. Consumenten, zzp’ers en vof’s bellen mag sinds 1 juli 2026 in de regel alleen nog met toestemming vooraf.
 
 Mag je in Nederland een koude e-mail sturen naar een bedrijf?
 
@@ -2808,7 +2821,7 @@ Ja, naar zakelijke ontvangers mag dat zonder voorafgaande toestemming, mits je g
 
 Veranderde de wet van 1 juli 2026 iets voor cold email?
 
-Nee. De wijziging per 1 juli 2026 gaat over telemarketing: bedrijven mogen consumenten niet meer ongevraagd bellen, ook niet als ze klant zijn geweest. Voor koude e-mail is er niets veranderd. In de markt worden die twee regelmatig door elkaar gehaald.
+Nee. De wijziging per 1 juli 2026 gaat over telemarketing: consumenten, zzp’ers en vof’s bellen mag in de regel alleen nog met toestemming vooraf, ook als ze klant zijn geweest. Voor koude e-mail is er niets veranderd. In de markt worden die twee regelmatig door elkaar gehaald.
 
 Op welke AVG-grondslag mag ik cold email versturen?
 
@@ -3075,7 +3088,7 @@ Bron: https://www.link2leads.nl/kennis/sales-uitbesteden
 
 Je kunt de bovenkant van je funnel weggeven, het kwalificatiegesprek, of allebei. Wat elk van die drie kost, en waarom betalen per afspraak zelden goedkoper uitpakt.
 
-Bijgewerkt 22 september 2026 · Demi Stekelenburg · Leestijd 8 minuten
+Bijgewerkt 29 december 2026 · Demi Stekelenburg · Leestijd 8 minuten
 
 Sales uitbesteden klinkt als een ding, maar er zitten drie heel verschillende afspraken achter met heel verschillende prijskaartjes en risico’s. Hieronder welk deel van je verkoopproces je werkelijk kunt weggeven, wat dat kost en waarom het model waarin je pas bij resultaat betaalt in B2B meestal tegenvalt.
 
@@ -3086,6 +3099,24 @@ Je kunt de bovenkant van je funnel uitbesteden: het zoeken en benaderen van bedr
 Link2Leads doet bewust alleen het eerste deel. Wij zoeken de bedrijven, mailen ze namens jou en leveren de gekwalificeerde positieve reacties af in jouw mailbox. Het gesprek voer jij, of wij zetten er een setter op.
 
 Zoek je alleen dat eerste deel, dus het benaderen van nieuwe bedrijven? Lees dan koude acquisitie uitbesteden: werking, kosten en de eerste drie maanden.
+
+## Wat kost sales uitbesteden?
+
+Dat hangt af van het deel dat je weggeeft. Dit zijn de gangbare prijzen in Nederland, exclusief btw.
+
+Wat je uitbesteedt	Hoe je betaalt	Gangbare kosten
+Nieuwe bedrijven benaderen per e-mail	Vast maandbedrag	€ 800 tot € 2.200 per maand
+Reacties opvolgen en afspraken plannen	Per uur	€ 30 tot € 45 per uur
+Afspraken via een telemarketingbureau	Per afspraak	€ 150 tot € 400 per afspraak
+Ter vergelijking: een eigen SDR	Salaris, lasten en tooling	€ 69.000 tot € 83.000 in het eerste jaar
+
+## Wanneer kun je sales uitbesteden?
+
+Zodra je aanbod al aan betalende klanten is verkocht en je doelgroep minstens duizend bedrijven telt. Een ander kan dan herhalen wat bij jou al werkt.
+
+Zoek je nog uit wie je beste klant is? Voer die eerste gesprekken dan zelf, want daar hoor je waarom mensen kopen. Ook met een markt van een paar honderd bedrijven kom je verder door ze persoonlijk te bellen.
+
+Wil je alleen nieuwe aanvragen en de rest zelf blijven doen? Dan zoek je leadgeneratie uitbesteden.
 
 ## Drie dingen die sales uitbesteden kan betekenen
 
@@ -3286,11 +3317,11 @@ Bron: https://www.link2leads.nl/kennis/wat-kost-b2b-leadgeneratie
 
 Vijf kanalen, vijf prijskaartjes die een factor tien uit elkaar liggen. Wat je per maand betaalt, wat je ervoor terugkrijgt en hoe je ze eerlijk naast elkaar zet.
 
-Bijgewerkt 3 september 2026 · Demi Stekelenburg · Leestijd 8 minuten
+Bijgewerkt 29 december 2026 · Demi Stekelenburg · Leestijd 8 minuten
 
 Anne-Roos. Wij rekenen campagnes zelf door voordat we een prijs noemen.
 
-Leadgeneratie is een verzamelnaam voor vier heel verschillende manieren om aan gesprekken te komen, met prijzen die een factor tien uit elkaar liggen. Hieronder wat elk kanaal in Nederland kost, wat je ervoor terugkrijgt en hoe je ze eerlijk naast elkaar zet.
+Leadgeneratie is een verzamelnaam voor vijf heel verschillende manieren om aan gesprekken te komen, met prijzen die een factor tien uit elkaar liggen. Hieronder wat elk kanaal in Nederland kost, wat je ervoor terugkrijgt en hoe je ze eerlijk naast elkaar zet.
 
 ## Het korte antwoord
 
@@ -3328,7 +3359,7 @@ Het goedkoopste kanaal per contactmoment en het best schaalbaar, mits je doelgro
 
 ### Telefonische acquisitie
 
-Duurder per contactmoment, maar je hoort direct waarom iemand nee zegt. Werkt goed bij complexe proposities die uitleg nodig hebben en bij kleine doelgroepen waar je elk bedrijf wilt spreken. Let op: consumenten ongevraagd bellen mag sinds 1 juli 2026 niet meer.
+Duurder per contactmoment, maar je hoort direct waarom iemand nee zegt. Werkt goed bij complexe proposities die uitleg nodig hebben en bij kleine doelgroepen waar je elk bedrijf wilt spreken. Let op: consumenten, zzp’ers en vof’s bellen mag sinds 1 juli 2026 in de regel alleen nog met toestemming vooraf.
 
 ### LinkedIn-outreach
 
@@ -3342,7 +3373,7 @@ Het enige kanaal waar de koper zelf begint. Daarmee is de intentie het hoogst en
 
 De duurste optie in jaar 1 en de goedkoopste in jaar 3, mits diegene blijft. Reken op zes tot twaalf weken inwerktijd waarin je volledig betaalt en niets ontvangt. De volledige businesscase staat in cold email uitbesteden of een SDR aannemen.
 
-## Reken het om naar kosten per gesprek
+## Kosten tegenover rendement: reken per gesprek
 
 Neem een uitbesteed e-mailtraject van € 1.795 per maand. Levert dat 45 positieve reacties op, dan is dat € 40 per reactie. Levert het er 15 op, dan is het € 120. Zet daar een SDR naast op € 6.300 per maand die 25 gesprekken voert: € 252 per gesprek, plus de maanden waarin hij nog wordt ingewerkt.
 
@@ -3351,6 +3382,8 @@ Vul daarna je eigen conversie in. Sluit je een op de vijf gesprekken en is een k
 Let op
 
 Dit zijn rekenvoorbeelden om de vergelijking te laten zien, geen belofte. Hoeveel reacties een campagne oplevert hangt af van je aanbod, je doelgroep en het seizoen. Wat het bij ons werkelijk is, staat in hoeveel reacties krijg je op 30.000 mails.
+
+Hoe zo’n traject eruitziet als een bureau het voor je doet, lees je in leadgeneratie uitbesteden.
 
 ## Welk kanaal past bij jou
 
