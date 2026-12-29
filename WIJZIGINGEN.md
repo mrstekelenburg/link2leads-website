@@ -1,3 +1,11 @@
+**29 december 2026: drie artikelen versterkt op basis van Search Console, en belregels gecorrigeerd**
+- `kennis/mag-koude-email-nederland.html` (best gelezen artikel, rond plek 10): titel en kop op "koude acquisitie per e-mail", tabel met wat mag per e-mail en telefoon. Belregels gecorrigeerd: ze gelden volgens de ACM ook voor zzp'ers en vof's. Zelfde correctie in `cold-email-bureaus-nederland.html` en `kennis/wat-kost-b2b-leadgeneratie.html`.
+- `kennis/sales-uitbesteden.html`: titel, prijstabel en stuk "Wanneer kun je sales uitbesteden?".
+- `kennis/wat-kost-b2b-leadgeneratie.html`: titel en kop op kosten en rendement.
+- Links in de tekst naar `/leadgeneratie-uitbesteden` vanaf deze artikelen en `kennis/leadgeneratie-bureau-kiezen.html`.
+- Rekenfout: 22 in plaats van 30 verzenddagen is ruim een kwart minder, geen derde. Ook in `llms.txt` en op link2leads.co.
+- Engels in `assets/i18n/l2l-i18n-data.js`, deze pagina's op `l2l-i18n.js?v=123`.
+
 **28 december 2026: Engels op /leads en vuurpijl op link2leads.co**
 - `assets/i18n/l2l-i18n-data.js`: drie koppen op de Engelse versie van `leads.html` verbeterd (o.a. dubbel "you can" in de titel). Pagina op `l2l-i18n.js?v=122`.
 - Link2leads.co: bij oud en nieuw een vuurpijl in plaats van een oliebol (`assets/feestdagen.js` daar op `?v=5`). Later die dag ook op link2leads.nl, link2talent.nl en link2group.nl.
