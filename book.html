@@ -689,7 +689,7 @@ html body .l2n-menu a.l2n-mcta{margin-top:20px;background:#2F6FED;color:#fff;tex
       </div>
       <div class="meta-row">
         <div class="meta-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></div>
-        <div class="meta-text"><div class="lbl">Beschikbaar</div><div class="val">Ma t/m do 9:00–17:00, vr 9:00–13:00</div></div>
+        <div class="meta-text"><div class="lbl">Beschikbaar</div><div class="val" id="uren">Ma t/m do 9:00–17:00, vr 9:00–13:00</div><script>/* Rio-rooster, vervalt vanzelf na 21-02-2027 */(function(n){var k=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();if(k>=20270201&&k<=20270221)document.getElementById("uren").textContent="13:00–17:00";})(new Date());</script></div>
       </div>
       <div class="meta-row">
         <div class="meta-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3.2 9h17.6M3.2 15h17.6"></path><path d="M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3Z"></path></svg></div>
@@ -712,9 +712,10 @@ let vY=now.getFullYear(),vM=now.getMonth(),selD=null,selSlot=null;
 function getSlots(d){
   const day=d.getDay();
   if(!day||day===6)return[];
-  const endH=day===5?13:16.5;
+  const k=dateKeyOf(d), rio=k>='2027-02-02'&&k<='2027-02-21'; // Demi in Rio, zie api/slots.js
+  const endH=day===5&&!rio?13:16.5;
   const out=[];
-  for(let h=9.5;h<=endH;h+=.5){
+  for(let h=rio?13:9.5;h<=endH;h+=.5){
     const hh=Math.floor(h),mm=h%1?'30':'00';
     out.push(`${String(hh).padStart(2,'0')}:${mm}`);
   }
