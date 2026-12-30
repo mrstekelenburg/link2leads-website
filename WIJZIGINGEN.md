@@ -1,6 +1,6 @@
-**30 december 2026: twee nieuwe kennisartikelen**
-- Nieuw: `/kennis/no-cure-no-pay` (Werken jullie ook op basis van no cure no pay?) en `/kennis/ervaring-in-mijn-branche` (Hebben jullie ervaring in mijn branche?). Zelfde sjabloon als de andere kennisartikelen. Beide vragen kwamen deze week terug op eigen campagnemails. Alleen cijfers die al op de site staan, geen namen.
-- `kennis.html`: twee kaarten vooraan en twee items in het ItemList-schema. `sitemap.xml`, `llms.txt` en `llms-full.txt` bijgewerkt.
+**30 december 2026: nieuw kennisartikel**
+- Nieuw: `/kennis/ervaring-in-mijn-branche` (Hebben jullie ervaring in mijn branche?). Zelfde sjabloon als de andere kennisartikelen. De vraag kwam deze week terug op een eigen campagnemail. Alleen cijfers die al op de site staan, geen namen.
+- `kennis.html`: kaart vooraan en item in het ItemList-schema. `sitemap.xml`, `llms.txt` en `llms-full.txt` bijgewerkt.
 - Engels in `assets/i18n/l2l-i18n-data.js`, deze pagina's en `/kennis` op `l2l-i18n.js?v=124`.
 
 **29 december 2026: drie artikelen versterkt op basis van Search Console, en belregels gecorrigeerd**
