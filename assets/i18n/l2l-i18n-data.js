@@ -14929,5 +14929,416 @@ window.L2L_I18N_DATA = {
 },
 "Dit is bellen, geen cold e-mail. Let op: consumenten, zzp’ers en vof’s bellen mag in Nederland sinds 1 juli 2026 in de regel alleen nog met toestemming vooraf. Die wijziging gaat over telefoon en niet over e-mail; wat er precies veranderde staat in": {
 "en": "This is calling, not cold email. Note: since 1 July 2026, calling consumers, sole traders and general partnerships in the Netherlands generally requires prior consent. That change concerns the phone and not email; what exactly changed is set out in"
+},
+"No cure no pay bij leadgeneratie: kan dat? | Link2Leads": {
+"en": "No cure no pay in lead generation: is it possible? | Link2Leads"
+},
+"Kan koude e-mail op basis van no cure no pay of een percentage van de omzet? Wat dat model kost, waar je op let en welke garantie er wel bestaat.": {
+"en": "Can cold email be done on a no cure no pay basis or for a percentage of revenue? What that model costs, what to look out for and which guarantee does exist."
+},
+"Werken jullie ook op basis van no cure no pay?": {
+"en": "Do you also work on a no cure no pay basis?"
+},
+"Werken jullie ook op basis van": {
+"en": "Do you also work on a"
+},
+"no cure no pay?": {
+"en": "no cure no pay basis?"
+},
+"Waarom betalen per resultaat bij koude e-mail duurder kan uitpakken dan het klinkt, en welke zekerheid je wel zwart op wit kunt krijgen.": {
+"en": "Why paying per result in cold email can turn out more expensive than it sounds, and which certainty you can get in black and white."
+},
+"Deze week kwam er op een van onze eigen mails een duidelijke vraag terug. Werken jullie volledig no cure no pay, en dan betaald met een percentage van wat wij eraan verdienen?": {
+"en": "This week one of our own emails got a clear question in return. Do you work entirely on a no cure no pay basis, paid with a percentage of what we earn from it?"
+},
+"Die vraag krijgen we vaker, en ik snap hem. Je kent ons nog niet en je weet niet wat koude e-mail in jouw markt gaat doen. Dan is het prettig als een ander het risico draagt. Toch zeggen we er nee op. Hieronder lees je waarom, en wat je in plaats daarvan kunt vragen.": {
+"en": "We get that question more often, and I understand it. You do not know us yet and you do not know what cold email will do in your market. It is reassuring if someone else carries the risk. We still say no to it. Below you can read why, and what you can ask for instead."
+},
+"Nee, wij werken met een vast bedrag per maand: € 1.295 op Growth, € 1.795 op Scale en € 2.195 op Pro, exclusief btw. Daar zit alles in, van de leads en de teksten tot de domeinen en mailboxen. Van je omzet vragen we niets.": {
+"en": "No, we work with a fixed amount per month: EUR 1,295 on Growth, EUR 1,795 on Scale and EUR 2,195 on Pro, excluding VAT. Everything is included, from the leads and the copy to the domains and mailboxes. We ask for no share of your revenue."
+},
+"Op Scale en Pro staat er wel een resultaat in je contract. We spreken vooraf een minimumaantal positieve reacties af. Dat is het deel waar een campagne invloed op heeft, dus daar durven we ons aan te binden.": {
+"en": "On Scale and Pro there is a result in your contract. We agree on a minimum number of positive replies in advance. That is the part a campaign can influence, so that is what we are willing to commit to."
+},
+"Wat er al betaald is voor de eerste mail": {
+"en": "What has already been paid for before the first email"
+},
+"Bij koude e-mail zitten de kosten vooraan. Voordat er iets uitgaat, registreren we aparte domeinen en richten we mailboxen in. Die draaien twee weken warm. In die tijd bouwen we de lijst, controleren we elk adres en schrijven we de teksten. Pas in week 3 gaat de campagne live.": {
+"en": "In cold email the costs come first. Before anything goes out, we register separate domains and set up mailboxes. Those warm up for two weeks. In that time we build the list, check every address and write the copy. The campaign only goes live in week 3."
+},
+"Een bureau dat op no cure no pay werkt, schiet dat allemaal voor. Dat geld moet ergens terugkomen. Meestal zit het in de prijs per resultaat, en soms in een opstartbedrag met de software als aparte post.": {
+"en": "An agency that works on a no cure no pay basis advances all of that. The money has to come back somewhere. Usually it is in the price per result, and sometimes in a start-up fee with the software as a separate item."
+},
+"Waarom een percentage van de omzet lastig is": {
+"en": "Why a percentage of revenue is difficult"
+},
+"Een percentage klinkt eerlijk: verdien jij, dan verdienen wij. Alleen zit er tussen een positieve reactie en een betaalde factuur een heel traject waar wij niet bij zijn. Jij belt terug, jij voert het gesprek en jij maakt de offerte. Of het een klant wordt, hangt ook af van je prijs en van hoe snel je reageert.": {
+"en": "A percentage sounds fair: when you earn, we earn. But between a positive reply and a paid invoice lies a whole process that we are not part of. You call back, you have the conversation and you write the quote. Whether it becomes a client also depends on your price and on how fast you respond."
+},
+"Daarnaast moet je het samen kunnen meten. Iemand reageert in maart, tekent in september en koopt een jaar later nog eens. Telt die tweede opdracht mee? En wat als hij je naam al kende van een beurs? Voor zo’n afspraak zou je ons in je boekhouding moeten laten kijken, en elk kwartaal overleggen over welke klant van wie kwam.": {
+"en": "You also have to be able to measure it together. Someone replies in March, signs in September and buys again a year later. Does that second order count? And what if they already knew your name from a trade fair? For an arrangement like that you would have to let us look into your books, and discuss every quarter which client came from whom."
+},
+"Het kan ook duur worden. Eén grote opdracht is dan genoeg om meer af te dragen dan een heel jaar vast bedrag had gekost. Bij een vast bedrag is wat je binnenhaalt helemaal van jou.": {
+"en": "It can also get expensive. One large order is then enough to hand over more than a whole year at a fixed fee would have cost. With a fixed fee, everything you bring in is yours."
+},
+"Betalen per reactie of per afspraak": {
+"en": "Paying per reply or per appointment"
+},
+"Naast een percentage bestaat er ook een prijs per reactie of per afspraak. Bij telefonische bureaus betaal je doorgaans 150 tot 400 euro per geplande afspraak. Bij e-mail bestaat een mengvorm, bijvoorbeeld 500 euro vast per maand plus 125 euro per gekwalificeerde positieve reactie, met 1.000 euro opstartkosten en de software apart.": {
+"en": "Besides a percentage, there is also a price per reply or per appointment. Telephone agencies usually charge EUR 150 to EUR 400 per scheduled appointment. In email there is a hybrid, for example EUR 500 fixed per month plus EUR 125 per qualified positive reply, with EUR 1,000 in start-up costs and the software charged separately."
+},
+"Zet je dat naast een vast bedrag, dan krijg je dit:": {
+"en": "Put that next to a fixed fee and you get this:"
+},
+"Positieve reacties in een maand": {
+"en": "Positive replies in a month"
+},
+"Vast bedrag van € 1.795": {
+"en": "Fixed fee of EUR 1,795"
+},
+"€ 500 vast plus € 125 per reactie": {
+"en": "EUR 500 fixed plus EUR 125 per reply"
+},
+"15 reacties": {
+"en": "15 replies"
+},
+"€ 120 per reactie": {
+"en": "EUR 120 per reply"
+},
+"€ 158 per reactie, € 2.375 in totaal": {
+"en": "EUR 158 per reply, EUR 2,375 in total"
+},
+"45 reacties": {
+"en": "45 replies"
+},
+"€ 40 per reactie": {
+"en": "EUR 40 per reply"
+},
+"€ 136 per reactie, € 6.125 in totaal": {
+"en": "EUR 136 per reply, EUR 6,125 in total"
+},
+"Dit zijn rekenvoorbeelden om het verschil tussen de modellen te laten zien. Het zijn geen verwachtingen voor jouw campagne.": {
+"en": "These are sample calculations to show the difference between the models. They are not expectations for your campaign."
+},
+"Hoe beter de campagne loopt, hoe groter het verschil wordt. Bij een vast bedrag daalt de prijs per reactie. Betaal je per stuk, dan loopt je factuur juist op in de maanden waarin het goed gaat. De volledige vergelijking van de drie prijsmodellen staat in": {
+"en": "The better the campaign runs, the bigger the difference becomes. With a fixed fee the price per reply drops. If you pay per item, your invoice actually rises in the months when things go well. The full comparison of the three pricing models is in"
+},
+"Wat het doet met de kwaliteit": {
+"en": "What it does to quality"
+},
+"Wie per afspraak betaald wordt, verdient aan aantallen. Een twijfelgeval gaat dan sneller als afspraak de agenda in, want elk gesprek levert geld op. Jij zit vervolgens tegenover iemand die vooral ja zei om van het telefoontje af te zijn.": {
+"en": "Whoever is paid per appointment earns from volume. A borderline case then ends up in the calendar as an appointment more quickly, because every conversation brings in money. You are then sitting opposite someone who mainly said yes to end the phone call."
+},
+"Bij een vast bedrag valt die prikkel weg. Wij lezen elke reactie zelf en sturen door waar een gesprek in zit. Een afwijzing doorsturen als lead levert ons niets op.": {
+"en": "With a fixed fee that incentive disappears. We read every reply ourselves and forward the ones that could lead to a conversation. Forwarding a rejection as a lead gains us nothing."
+},
+"Wat je bij ons wel zwart op wit krijgt": {
+"en": "What you do get from us in black and white"
+},
+"Achter de vraag naar no cure no pay zit meestal een andere vraag: wie zegt mij dat het iets oplevert? Daar hebben we op Scale en Pro een antwoord op dat in het contract staat. Voor de start bepalen we op basis van je doelgroep en je aanbod hoeveel positieve reacties je minimaal krijgt, gerekend over drie campagnemaanden. Staat dat aantal er dan nog niet, dan werken we maximaal drie maanden door zonder dat je iets betaalt.": {
+"en": "Behind the question about no cure no pay there is usually another one: who says this will bring me anything? On Scale and Pro we have an answer to that, and it is in the contract. Before the start we determine, based on your target group and your offer, how many positive replies you will receive at minimum, counted over three campaign months. If that number has not been reached by then, we keep working for up to three more months without you paying anything."
+},
+"Een positieve reactie is een reactie waar een commerciële kans uit kan ontstaan. Iemand wil bijvoorbeeld een gesprek, vraagt naar de prijs of verwijst je door naar de juiste collega. Afmeldingen en automatische antwoorden tellen niet mee.": {
+"en": "A positive reply is a reply that could lead to a commercial opportunity. Someone wants a conversation, for example, asks about the price or refers you to the right colleague. Unsubscribes and automatic replies do not count."
+},
+"Afspraken en omzet vallen buiten de garantie, om dezelfde reden waarom we geen percentage vragen: die hangen af van gesprekken die jij voert. Op Growth liggen het verzendvolume en genoeg gecontroleerde contacten vast, en hoort er geen garantie op reacties bij.": {
+"en": "Appointments and revenue fall outside the guarantee, for the same reason we do not ask for a percentage: they depend on conversations that you have. On Growth the sending volume and enough verified contacts are fixed, and there is no guarantee on replies."
+},
+"Kies je toch voor betalen per resultaat?": {
+"en": "Do you still prefer to pay per result?"
+},
+"Dat kan een logische keuze zijn. Heb je een kleine doelgroep van bijvoorbeeld 1.500 bedrijven, dan past een model per resultaat soms beter dan een vast bedrag. Laat dan drie dingen vastleggen voordat je tekent.": {
+"en": "That can be a sensible choice. If you have a small target group of, say, 1,500 companies, a model per result sometimes fits better than a fixed fee. In that case, have three things put in writing before you sign."
+},
+"Laat ook opschrijven wat niet telt. Anders betaal je voor iemand die alleen een folder wil.": {
+"en": "Have them write down what does not count as well. Otherwise you pay for someone who only wants a brochure."
+},
+"Wie beoordeelt dat?": {
+"en": "Who decides that?"
+},
+"Als het bureau zelf telt en zelf de factuur stuurt, wil je een termijn waarin je een resultaat kunt afkeuren.": {
+"en": "If the agency does the counting and sends the invoice, you want a period in which you can reject a result."
+},
+"Wat is het maximum per maand?": {
+"en": "What is the maximum per month?"
+},
+"Zonder plafond weet je pas achteraf wat een goede maand kost.": {
+"en": "Without a cap you only find out afterwards what a good month costs."
+},
+"Meer vragen om te stellen staan in": {
+"en": "More questions to ask are in"
+},
+"Zo reken je uit of een vast bedrag past": {
+"en": "How to work out whether a fixed fee fits"
+},
+"Pak je gemiddelde klantwaarde erbij en zet die naast het maandbedrag. Levert één nieuwe klant je € 5.000 op, dan verdient die ene klant ruim drie maanden Growth terug. Levert een klant € 300 op, dan heb je er elke maand vijf nodig om op nul uit te komen, en is dit waarschijnlijk niet jouw kanaal.": {
+"en": "Take your average client value and put it next to the monthly fee. If one new client brings you EUR 5,000, that one client pays back more than three months of Growth. If a client brings in EUR 300, you need five of them every month to break even, and this is probably not your channel."
+},
+"Met de": {
+"en": "With the"
+},
+"omzetcalculator": {
+"en": "revenue calculator"
+},
+"kun je het met je eigen cijfers proberen. In de fitcheck doen we dezelfde som samen. Komt die niet uit, dan zeggen we dat.": {
+"en": "you can try it with your own figures. In the fit check we do the same sum together. If it does not add up, we will tell you."
+},
+"Werkt Link2Leads op basis van no cure no pay?": {
+"en": "Does Link2Leads work on a no cure no pay basis?"
+},
+"Nee. Je betaalt een vast bedrag per maand: € 1.295, € 1.795 of € 2.195, exclusief btw en all-in. Op Scale en Pro staat er een minimumaantal positieve reacties in je contract.": {
+"en": "No. You pay a fixed amount per month: EUR 1,295, EUR 1,795 or EUR 2,195, excluding VAT and all-in. On Scale and Pro your contract contains a minimum number of positive replies."
+},
+"Kan ik betalen met een percentage van de omzet?": {
+"en": "Can I pay with a percentage of revenue?"
+},
+"Nee. Of een reactie een klant wordt, hangt af van jouw gesprek en jouw aanbod. Met een vast bedrag is alles wat je eruit haalt voor jou.": {
+"en": "No. Whether a reply becomes a client depends on your conversation and your offer. With a fixed fee, everything you get out of it is yours."
+},
+"Krijg ik een garantie op afspraken of omzet?": {
+"en": "Do I get a guarantee on appointments or revenue?"
+},
+"Nee. De garantie op Scale en Pro gaat over positieve reacties. Afspraken en omzet hangen ook af van je opvolging.": {
+"en": "No. The guarantee on Scale and Pro is about positive replies. Appointments and revenue also depend on your follow-up."
+},
+"Komen er nog kosten bij het maandbedrag?": {
+"en": "Are there any costs on top of the monthly fee?"
+},
+"Nee. Leads, teksten, domeinen, mailboxen en software zitten erin, en er zijn geen opstartkosten. Alleen add-ons die je zelf kiest komen erbij, zoals LinkedIn of Hyperpersonalisatie.": {
+"en": "No. Leads, copy, domains, mailboxes and software are included, and there are no start-up costs. Only add-ons you choose yourself are extra, such as LinkedIn or Hyperpersonalisation."
+},
+"Wanneer is betalen per resultaat wel logisch?": {
+"en": "When does paying per result make sense?"
+},
+"Bij een kleine doelgroep, als vooraf vaststaat wat als resultaat telt, wie dat beoordeelt en wat je per maand maximaal betaalt.": {
+"en": "With a small target group, provided it is fixed in advance what counts as a result, who decides that and what you pay per month at most."
+},
+"Benieuwd of een vast bedrag voor jou uitkomt?": {
+"en": "Wondering whether a fixed fee works out for you?"
+},
+"In de gratis fitcheck van 30 minuten zetten we je klantwaarde naast het maandbedrag en kijken we wat er in jouw markt haalbaar is. Past koude e-mail niet bij je, dan hoor je dat ook.": {
+"en": "In the free 30-minute fit check we put your client value next to the monthly fee and look at what is achievable in your market. If cold email does not suit you, we will tell you that too."
+},
+"Welk bewijs je vooraf mag vragen": {
+"en": "What proof you can ask for in advance"
+},
+"Opvolgen, van antwoord tot eerste gesprek": {
+"en": "Following up, from reply to first conversation"
+},
+"30 december 2026": {
+"en": "30 December 2026"
+},
+"Leadgeneratie: ervaring in jouw branche nodig? | Link2Leads": {
+"en": "Lead generation: is experience in your industry needed? | Link2Leads"
+},
+"Moet een leadgeneratiebureau jouw branche kennen? Wat een vergelijkbare klant echt zegt, hoe wij je markt leren kennen en wat je een bureau kunt vragen.": {
+"en": "Does a lead generation agency need to know your industry? What a comparable client really tells you, how we get to know your market and what you can ask an agency."
+},
+"Hebben jullie ervaring in mijn branche?": {
+"en": "Do you have experience in my industry?"
+},
+"Hebben jullie ervaring": {
+"en": "Do you have experience"
+},
+"in mijn branche?": {
+"en": "in my industry?"
+},
+"Wat een vergelijkbare klant je wel en niet vertelt, hoe wij een markt leren kennen die nieuw voor ons is en welke vragen je een bureau kunt stellen.": {
+"en": "What a comparable client does and does not tell you, how we get to know a market that is new to us and which questions you can ask an agency."
+},
+"Op een van onze eigen mails kwam deze week een scherpe vraag terug. We hadden geschreven dat we voor een vergelijkbaar bedrijf gesprekken hadden geregeld. De ontvanger wilde weten welk bedrijf dat dan was, of in elk geval wat wij dachten dat zijn bedrijf deed.": {
+"en": "One of our own emails got a sharp question in return this week. We had written that we had arranged conversations for a comparable company. The recipient wanted to know which company that was, or at least what we thought his company did."
+},
+"Terecht. ‘Vergelijkbaar’ is snel opgeschreven, en als ondernemer wil je weten of iemand jouw markt snapt voordat je hem namens jou laat mailen. Dus: moet een bureau ervaring hebben in jouw branche?": {
+"en": "Fair enough. ‘Comparable’ is easily written, and as a business owner you want to know whether someone understands your market before you let them send emails on your behalf. So: does an agency need experience in your industry?"
+},
+"Het helpt, en het is zelden doorslaggevend. Een koude mail wordt gelezen door jouw klant. Het telt daarom zwaarder of een bureau weet hoe je díe bereikt dan of het eerder voor een bedrijf als het jouwe werkte.": {
+"en": "It helps, and it is rarely decisive. A cold email is read by your client. So it matters more whether an agency knows how to reach them than whether it has worked for a company like yours before."
+},
+"Wat er over je vak in de mails moet staan, komt van jou. Wij vragen het uit, schrijven het op en jij keurt het goed voordat er iets uitgaat.": {
+"en": "What the emails need to say about your trade comes from you. We ask the questions, write it down and you approve it before anything goes out."
+},
+"Wat je met die vraag wilt weten": {
+"en": "What you want to find out with that question"
+},
+"Meestal zitten er twee zorgen achter. De eerste is dat je mail straks klinkt als iets van een buitenstaander, met woorden die in jouw vak niemand gebruikt. Zo’n mail kost je geloofwaardigheid bij precies de bedrijven die je wilt hebben.": {
+"en": "There are usually two concerns behind it. The first is that your email will sound like it was written by an outsider, with words nobody in your trade uses. An email like that costs you credibility with exactly the companies you want."
+},
+"De tweede is dat jij het leergeld betaalt. Als een bureau nog moet uitzoeken hoe jouw markt werkt, wil je niet dat dat op jouw kosten gebeurt.": {
+"en": "The second is that you pay for the learning curve. If an agency still has to find out how your market works, you do not want that to happen at your expense."
+},
+"Beide zorgen kun je toetsen. Daar heb je meer aan dan aan een lijst met logo’s uit je eigen branche.": {
+"en": "You can test both concerns. That gets you further than a list of logos from your own industry."
+},
+"Vergelijkbaar in wat?": {
+"en": "Comparable in what way?"
+},
+"Twee bedrijven in dezelfde branche kunnen totaal verschillende campagnes nodig hebben. Een softwarebedrijf dat aan ziekenhuizen verkoopt, heeft voor koude e-mail weinig gemeen met een softwarebedrijf dat kappers als klant heeft. De ene mailt een handvol functies binnen grote organisaties, de andere een eigenaar die de hele dag staat te knippen.": {
+"en": "Two companies in the same industry can need completely different campaigns. A software company that sells to hospitals has little in common, as far as cold email goes, with a software company that has hairdressers as clients. One emails a handful of job titles within large organisations, the other an owner who is cutting hair all day."
+},
+"Kijk daarom eerst naar wie de mail ontvangt. Verkoopt een andere klant van het bureau aan dezelfde mensen als jij, dan is dat een bruikbare vergelijking, ook als hij iets heel anders levert. Dan is bekend welke functie reageert en welke openingszin werkt.": {
+"en": "So look first at who receives the email. If another client of the agency sells to the same people as you do, that is a useful comparison, even if they supply something very different. It is then known which job title replies and which opening line works."
+},
+"Daarna komt het soort aanbod. Iets wat iedereen kent, vraagt een andere mail dan een product dat je eerst moet uitleggen. Hetzelfde geldt voor een aankoop van een paar honderd euro tegenover een traject van een half jaar.": {
+"en": "After that comes the type of offer. Something everyone knows calls for a different email than a product you first have to explain. The same goes for a purchase of a few hundred euros compared with a process that takes six months."
+},
+"Wat onze cases daarover laten zien": {
+"en": "What our cases show about this"
+},
+"Op onze homepage staan acht campagnes in acht branches. Dit zijn er vijf, met wie er gemaild werd en wat eruit kwam:": {
+"en": "Our homepage shows eight campaigns in eight industries. These are five of them, with who was emailed and what came out of it:"
+},
+"Wie het bedrijf is": {
+"en": "Who the company is"
+},
+"Wie we mailden": {
+"en": "Who we emailed"
+},
+"Wat eruit kwam": {
+"en": "What came out of it"
+},
+"Leverancier van isolatie": {
+"en": "Insulation supplier"
+},
+"Bouw- en renovatiebedrijven, en architecten in een eigen campagne": {
+"en": "Construction and renovation companies, and architects in a separate campaign"
+},
+"42 positieve reacties in 14 dagen": {
+"en": "42 positive replies in 14 days"
+},
+"Maker van prefab dakgoten": {
+"en": "Manufacturer of prefab gutters"
+},
+"Dakdekkers en aannemers": {
+"en": "Roofers and contractors"
+},
+"12 positieve reacties in drie weken": {
+"en": "12 positive replies in three weeks"
+},
+"Aanbieder van aanvragen voor de bouw": {
+"en": "Provider of job requests for construction"
+},
+"118 positieve reacties van april tot augustus 2026": {
+"en": "118 positive replies from April to August 2026"
+},
+"Opleider in de zorg": {
+"en": "Training provider in healthcare"
+},
+"Praktijkopleiders en managers bij ziekenhuizen en zorginstellingen": {
+"en": "Practical trainers and managers at hospitals and care institutions"
+},
+"28 positieve reacties in drie weken": {
+"en": "28 positive replies in three weeks"
+},
+"Beslissers bij bedrijven die op bestaande klanten leken": {
+"en": "Decision-makers at companies resembling existing clients"
+},
+"De eerste drie leveren iets heel verschillends en mailden toch alle drie de bouw. Daar zit de overlap. Wat we bij de een leren over hoe een aannemer reageert, nemen we mee naar de volgende.": {
+"en": "The first three supply very different things and yet all three emailed the construction sector. That is where the overlap is. What we learn from one about how a contractor responds, we take along to the next."
+},
+"Een cijfer uit een andere markt is nog geen voorspelling voor die van jou. Hoe je cases van een bureau leest, staat in": {
+"en": "A figure from another market is not a prediction for yours. How to read an agency’s cases is explained in"
+},
+"eerst resultaat zien voordat je tekent": {
+"en": "seeing results before you sign"
+},
+". Alle cases met cijfers vind je op": {
+"en": ". You can find all cases with figures on"
+},
+"de casepagina": {
+"en": "the case page"
+},
+"Zo leren we een nieuwe markt kennen": {
+"en": "How we get to know a new market"
+},
+"We beginnen bij je beste klanten. Waarom kozen ze voor jou, wie hakte de knoop door en wat was er aan de hand toen ze belden? Uit die antwoorden komt de doelgroep. Hoe dat gaat, lees je in": {
+"en": "We start with your best clients. Why did they choose you, who made the final decision and what was going on when they called? The target group comes out of those answers. How that works is explained in"
+},
+"Dan vragen we naar de bezwaren die je steeds hoort. Die zijn goud waard. Bij de leverancier van isolatie uit de tabel ging elke opvolgmail in op één bezwaar dat ze in gesprekken vaak tegenkwamen. Zo’n mail schrijf je alleen als de klant het je vertelt.": {
+"en": "Then we ask about the objections you keep hearing. They are worth their weight in gold. For the insulation supplier in the table, every follow-up email addressed one objection they often came across in conversations. You can only write an email like that if the client tells you."
+},
+"Vervolgens krijg je de lijst en de teksten te zien. Staat er een bedrijf op dat er niet hoort, dan haal je het eruit. Klinkt een zin zoals niemand in jouw vak praat, dan passen we hem aan. Pas na jouw akkoord gaat de campagne live.": {
+"en": "You then get to see the list and the copy. If there is a company on it that does not belong there, you take it out. If a sentence sounds like nobody in your trade talks, we change it. The campaign only goes live after your approval."
+},
+"Daarna leert de markt het ons. We lezen elke reactie zelf, ook de afwijzingen. Schrijven er drie mensen dat ze dit al via hun brancheorganisatie regelen, dan weten we iets wat vooraf nergens stond.": {
+"en": "After that the market teaches us. We read every reply ourselves, including the rejections. If three people write that they already arrange this through their trade association, we know something that was not written down anywhere beforehand."
+},
+"Wanneer je branche wel verschil maakt": {
+"en": "When your industry does make a difference"
+},
+"Soms zegt je markt meer over de kans van slagen dan het bureau. Verkoop je aan een groep van minder dan ongeveer 1.000 bedrijven, dan raden we koude e-mail af. De campagne is dan snel door de lijst heen, hoe goed iemand je vak ook kent.": {
+"en": "Sometimes your market says more about the chance of success than the agency does. If you sell to a group of fewer than around 1,000 companies, we advise against cold email. The campaign then gets through the list quickly, however well someone knows your trade."
+},
+"In een vak waar vertrouwen alles is, zoals accountancy of advies, verandert vooral het doel van de mail. Die hoeft dan niets te verkopen. Hij opent een gesprek, en het vertrouwen bouw jij daarna zelf op.": {
+"en": "In a trade where trust is everything, such as accountancy or consultancy, it is mainly the goal of the email that changes. It does not have to sell anything. It opens a conversation, and you build the trust yourself after that."
+},
+"Wat je een bureau kunt vragen": {
+"en": "What you can ask an agency"
+},
+"Met wie vergelijken jullie mij, en waarom?": {
+"en": "Who are you comparing me with, and why?"
+},
+"Een goed antwoord gaat over de ontvanger en het aanbod. Een naam krijg je niet altijd. Wij noemen een klant alleen bij naam als die dat goed vindt, en vertellen dan wel wat voor bedrijf het is en wie er gemaild werd.": {
+"en": "A good answer is about the recipient and the offer. You will not always get a name. We only name a client if they agree to it, and otherwise we do tell you what kind of company it is and who was emailed."
+},
+"Wat denken jullie dat wij doen?": {
+"en": "What do you think we do?"
+},
+"Laat het bureau dit in twee zinnen zeggen. Je hoort meteen of iemand je site heeft gelezen.": {
+"en": "Have the agency say it in two sentences. You will hear straight away whether someone has read your website."
+},
+"Wie zou je bij mijn klanten als eerste mailen?": {
+"en": "Who would you email first at my clients?"
+},
+"Hier merk je of er over je markt is nagedacht. Een functie met een reden erbij is een beter teken dan de opmerking dat ze jouw branche goed kennen.": {
+"en": "This is where you notice whether someone has thought about your market. A job title with a reason is a better sign than the remark that they know your industry well."
+},
+"Stel ze ons gerust in de fitcheck. Weten we iets niet over je vak, dan zeggen we dat en vragen we door.": {
+"en": "Feel free to ask us these in the fit check. If there is something we do not know about your trade, we will say so and ask further."
+},
+"Moet een leadgeneratiebureau mijn branche kennen?": {
+"en": "Does a lead generation agency need to know my industry?"
+},
+"Dat helpt, en het is zelden doorslaggevend. Het bureau moet vooral weten hoe je jouw klanten bereikt. De kennis van je vak komt van jou, en jij keurt de teksten goed.": {
+"en": "It helps, and it is rarely decisive. Above all, the agency needs to know how to reach your clients. The knowledge of your trade comes from you, and you approve the copy."
+},
+"In welke branches heeft Link2Leads campagnes gedraaid?": {
+"en": "In which industries has Link2Leads run campaigns?"
+},
+"Op de homepage staan acht cases, onder meer in software, isolatie, de bouw, zorgopleidingen en social return. Bij elke case staan de cijfers.": {
+"en": "The homepage shows eight cases, including software, insulation, construction, healthcare training and social return. Each case comes with its figures."
+},
+"Kunnen jullie een vergelijkbare klant bij naam noemen?": {
+"en": "Can you name a comparable client?"
+},
+"Als die klant dat goed vindt wel. Anders vertellen we wat voor bedrijf het is, wie we mailden en wat eruit kwam.": {
+"en": "Yes, if that client agrees to it. Otherwise we tell you what kind of company it is, who we emailed and what came out of it."
+},
+"Wie zorgt dat de mails klinken als ons vak?": {
+"en": "Who makes sure the emails sound like our trade?"
+},
+"Dat doen we samen. Wij schrijven op basis van wat je ons in de onboarding vertelt. Jij leest alles na en keurt het goed voordat de campagne live gaat.": {
+"en": "We do that together. We write based on what you tell us during onboarding. You read everything and approve it before the campaign goes live."
+},
+"Is er een markt waarvoor jullie nee zeggen?": {
+"en": "Is there a market you say no to?"
+},
+"Ja. Is je doelgroep kleiner dan ongeveer 1.000 bedrijven, dan raden we koude e-mail af. Dat hoor je in de fitcheck.": {
+"en": "Yes. If your target group is smaller than around 1,000 companies, we advise against cold email. We will tell you that in the fit check."
+},
+"Wil je horen hoe wij naar jouw markt kijken?": {
+"en": "Would you like to hear how we look at your market?"
+},
+"In de gratis fitcheck van 30 minuten vertellen we wie we bij jouw klanten zouden mailen en waarom. Past koude e-mail niet bij je markt, dan hoor je dat ook.": {
+"en": "In the free 30-minute fit check we tell you who we would email at your clients and why. If cold email does not suit your market, we will tell you that too."
+},
+"Prijzen · 7 min": {
+"en": "Prices · 7 min"
+},
+"Waarom betalen per resultaat bij koude e-mail duurder kan uitpakken dan het klinkt, en welke garantie je wel kunt krijgen.": {
+"en": "Why paying per result in cold email can turn out more expensive than it sounds, and which guarantee you can get."
+},
+"Wat een vergelijkbare klant je wel en niet vertelt, hoe wij een nieuwe markt leren kennen en welke vragen je een bureau kunt stellen.": {
+"en": "What a comparable client does and does not tell you, how we get to know a new market and which questions you can ask an agency."
 }
 };
