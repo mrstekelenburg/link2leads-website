@@ -14929,5 +14929,221 @@ window.L2L_I18N_DATA = {
 },
 "Dit is bellen, geen cold e-mail. Let op: consumenten, zzp’ers en vof’s bellen mag in Nederland sinds 1 juli 2026 in de regel alleen nog met toestemming vooraf. Die wijziging gaat over telefoon en niet over e-mail; wat er precies veranderde staat in": {
 "en": "This is calling, not cold email. Note: since 1 July 2026, calling consumers, sole traders and general partnerships in the Netherlands generally requires prior consent. That change concerns the phone and not email; what exactly changed is set out in"
+},
+"Met de": {
+"en": "With the"
+},
+"Welk bewijs je vooraf mag vragen": {
+"en": "What proof you can ask for in advance"
+},
+"30 december 2026": {
+"en": "30 December 2026"
+},
+"Leadgeneratie: ervaring in jouw branche nodig? | Link2Leads": {
+"en": "Lead generation: is experience in your industry needed? | Link2Leads"
+},
+"Moet een leadgeneratiebureau jouw branche kennen? Wat een vergelijkbare klant echt zegt, hoe wij je markt leren kennen en wat je een bureau kunt vragen.": {
+"en": "Does a lead generation agency need to know your industry? What a comparable client really tells you, how we get to know your market and what you can ask an agency."
+},
+"Hebben jullie ervaring in mijn branche?": {
+"en": "Do you have experience in my industry?"
+},
+"Hebben jullie ervaring": {
+"en": "Do you have experience"
+},
+"in mijn branche?": {
+"en": "in my industry?"
+},
+"Wat een vergelijkbare klant je wel en niet vertelt, hoe wij een markt leren kennen die nieuw voor ons is en welke vragen je een bureau kunt stellen.": {
+"en": "What a comparable client does and does not tell you, how we get to know a market that is new to us and which questions you can ask an agency."
+},
+"Op een van onze eigen mails kwam deze week een scherpe vraag terug. We hadden geschreven dat we voor een vergelijkbaar bedrijf gesprekken hadden geregeld. De ontvanger wilde weten welk bedrijf dat dan was, of in elk geval wat wij dachten dat zijn bedrijf deed.": {
+"en": "One of our own emails got a sharp question in return this week. We had written that we had arranged conversations for a comparable company. The recipient wanted to know which company that was, or at least what we thought his company did."
+},
+"Terecht. ‘Vergelijkbaar’ is snel opgeschreven, en als ondernemer wil je weten of iemand jouw markt snapt voordat je hem namens jou laat mailen. Dus: moet een bureau ervaring hebben in jouw branche?": {
+"en": "Fair enough. ‘Comparable’ is easily written, and as a business owner you want to know whether someone understands your market before you let them send emails on your behalf. So: does an agency need experience in your industry?"
+},
+"Het helpt, en het is zelden doorslaggevend. Een koude mail wordt gelezen door jouw klant. Het telt daarom zwaarder of een bureau weet hoe je díe bereikt dan of het eerder voor een bedrijf als het jouwe werkte.": {
+"en": "It helps, and it is rarely decisive. A cold email is read by your client. So it matters more whether an agency knows how to reach them than whether it has worked for a company like yours before."
+},
+"Wat er over je vak in de mails moet staan, komt van jou. Wij vragen het uit, schrijven het op en jij keurt het goed voordat er iets uitgaat.": {
+"en": "What the emails need to say about your trade comes from you. We ask the questions, write it down and you approve it before anything goes out."
+},
+"Wat je met die vraag wilt weten": {
+"en": "What you want to find out with that question"
+},
+"Meestal zitten er twee zorgen achter. De eerste is dat je mail straks klinkt als iets van een buitenstaander, met woorden die in jouw vak niemand gebruikt. Zo’n mail kost je geloofwaardigheid bij precies de bedrijven die je wilt hebben.": {
+"en": "There are usually two concerns behind it. The first is that your email will sound like it was written by an outsider, with words nobody in your trade uses. An email like that costs you credibility with exactly the companies you want."
+},
+"De tweede is dat jij het leergeld betaalt. Als een bureau nog moet uitzoeken hoe jouw markt werkt, wil je niet dat dat op jouw kosten gebeurt.": {
+"en": "The second is that you pay for the learning curve. If an agency still has to find out how your market works, you do not want that to happen at your expense."
+},
+"Beide zorgen kun je toetsen. Daar heb je meer aan dan aan een lijst met logo’s uit je eigen branche.": {
+"en": "You can test both concerns. That gets you further than a list of logos from your own industry."
+},
+"Vergelijkbaar in wat?": {
+"en": "Comparable in what way?"
+},
+"Twee bedrijven in dezelfde branche kunnen totaal verschillende campagnes nodig hebben. Een softwarebedrijf dat aan ziekenhuizen verkoopt, heeft voor koude e-mail weinig gemeen met een softwarebedrijf dat kappers als klant heeft. De ene mailt een handvol functies binnen grote organisaties, de andere een eigenaar die de hele dag staat te knippen.": {
+"en": "Two companies in the same industry can need completely different campaigns. A software company that sells to hospitals has little in common, as far as cold email goes, with a software company that has hairdressers as clients. One emails a handful of job titles within large organisations, the other an owner who is cutting hair all day."
+},
+"Kijk daarom eerst naar wie de mail ontvangt. Verkoopt een andere klant van het bureau aan dezelfde mensen als jij, dan is dat een bruikbare vergelijking, ook als hij iets heel anders levert. Dan is bekend welke functie reageert en welke openingszin werkt.": {
+"en": "So look first at who receives the email. If another client of the agency sells to the same people as you do, that is a useful comparison, even if they supply something very different. It is then known which job title replies and which opening line works."
+},
+"Daarna komt het soort aanbod. Iets wat iedereen kent, vraagt een andere mail dan een product dat je eerst moet uitleggen. Hetzelfde geldt voor een aankoop van een paar honderd euro tegenover een traject van een half jaar.": {
+"en": "After that comes the type of offer. Something everyone knows calls for a different email than a product you first have to explain. The same goes for a purchase of a few hundred euros compared with a process that takes six months."
+},
+"Wat onze cases daarover laten zien": {
+"en": "What our cases show about this"
+},
+"Op onze homepage staan acht campagnes in acht branches. Dit zijn er vijf, met wie er gemaild werd en wat eruit kwam:": {
+"en": "Our homepage shows eight campaigns in eight industries. These are five of them, with who was emailed and what came out of it:"
+},
+"Wie het bedrijf is": {
+"en": "Who the company is"
+},
+"Wie we mailden": {
+"en": "Who we emailed"
+},
+"Wat eruit kwam": {
+"en": "What came out of it"
+},
+"Leverancier van isolatie": {
+"en": "Insulation supplier"
+},
+"Bouw- en renovatiebedrijven, en architecten in een eigen campagne": {
+"en": "Construction and renovation companies, and architects in a separate campaign"
+},
+"42 positieve reacties in 14 dagen": {
+"en": "42 positive replies in 14 days"
+},
+"Maker van prefab dakgoten": {
+"en": "Manufacturer of prefab gutters"
+},
+"Dakdekkers en aannemers": {
+"en": "Roofers and contractors"
+},
+"12 positieve reacties in drie weken": {
+"en": "12 positive replies in three weeks"
+},
+"Aanbieder van aanvragen voor de bouw": {
+"en": "Provider of job requests for construction"
+},
+"118 positieve reacties van april tot augustus 2026": {
+"en": "118 positive replies from April to August 2026"
+},
+"Opleider in de zorg": {
+"en": "Training provider in healthcare"
+},
+"Praktijkopleiders en managers bij ziekenhuizen en zorginstellingen": {
+"en": "Practical trainers and managers at hospitals and care institutions"
+},
+"28 positieve reacties in drie weken": {
+"en": "28 positive replies in three weeks"
+},
+"Beslissers bij bedrijven die op bestaande klanten leken": {
+"en": "Decision-makers at companies resembling existing clients"
+},
+"De eerste drie leveren iets heel verschillends en mailden toch alle drie de bouw. Daar zit de overlap. Wat we bij de een leren over hoe een aannemer reageert, nemen we mee naar de volgende.": {
+"en": "The first three supply very different things and yet all three emailed the construction sector. That is where the overlap is. What we learn from one about how a contractor responds, we take along to the next."
+},
+"Een cijfer uit een andere markt is nog geen voorspelling voor die van jou. Hoe je cases van een bureau leest, staat in": {
+"en": "A figure from another market is not a prediction for yours. How to read an agency’s cases is explained in"
+},
+"eerst resultaat zien voordat je tekent": {
+"en": "seeing results before you sign"
+},
+". Alle cases met cijfers vind je op": {
+"en": ". You can find all cases with figures on"
+},
+"de casepagina": {
+"en": "the case page"
+},
+"Zo leren we een nieuwe markt kennen": {
+"en": "How we get to know a new market"
+},
+"We beginnen bij je beste klanten. Waarom kozen ze voor jou, wie hakte de knoop door en wat was er aan de hand toen ze belden? Uit die antwoorden komt de doelgroep. Hoe dat gaat, lees je in": {
+"en": "We start with your best clients. Why did they choose you, who made the final decision and what was going on when they called? The target group comes out of those answers. How that works is explained in"
+},
+"Dan vragen we naar de bezwaren die je steeds hoort. Die zijn goud waard. Bij de leverancier van isolatie uit de tabel ging elke opvolgmail in op één bezwaar dat ze in gesprekken vaak tegenkwamen. Zo’n mail schrijf je alleen als de klant het je vertelt.": {
+"en": "Then we ask about the objections you keep hearing. They are worth their weight in gold. For the insulation supplier in the table, every follow-up email addressed one objection they often came across in conversations. You can only write an email like that if the client tells you."
+},
+"Vervolgens krijg je de lijst en de teksten te zien. Staat er een bedrijf op dat er niet hoort, dan haal je het eruit. Klinkt een zin zoals niemand in jouw vak praat, dan passen we hem aan. Pas na jouw akkoord gaat de campagne live.": {
+"en": "You then get to see the list and the copy. If there is a company on it that does not belong there, you take it out. If a sentence sounds like nobody in your trade talks, we change it. The campaign only goes live after your approval."
+},
+"Daarna leert de markt het ons. We lezen elke reactie zelf, ook de afwijzingen. Schrijven er drie mensen dat ze dit al via hun brancheorganisatie regelen, dan weten we iets wat vooraf nergens stond.": {
+"en": "After that the market teaches us. We read every reply ourselves, including the rejections. If three people write that they already arrange this through their trade association, we know something that was not written down anywhere beforehand."
+},
+"Wanneer je branche wel verschil maakt": {
+"en": "When your industry does make a difference"
+},
+"Soms zegt je markt meer over de kans van slagen dan het bureau. Verkoop je aan een groep van minder dan ongeveer 1.000 bedrijven, dan raden we koude e-mail af. De campagne is dan snel door de lijst heen, hoe goed iemand je vak ook kent.": {
+"en": "Sometimes your market says more about the chance of success than the agency does. If you sell to a group of fewer than around 1,000 companies, we advise against cold email. The campaign then gets through the list quickly, however well someone knows your trade."
+},
+"In een vak waar vertrouwen alles is, zoals accountancy of advies, verandert vooral het doel van de mail. Die hoeft dan niets te verkopen. Hij opent een gesprek, en het vertrouwen bouw jij daarna zelf op.": {
+"en": "In a trade where trust is everything, such as accountancy or consultancy, it is mainly the goal of the email that changes. It does not have to sell anything. It opens a conversation, and you build the trust yourself after that."
+},
+"Wat je een bureau kunt vragen": {
+"en": "What you can ask an agency"
+},
+"Met wie vergelijken jullie mij, en waarom?": {
+"en": "Who are you comparing me with, and why?"
+},
+"Een goed antwoord gaat over de ontvanger en het aanbod. Een naam krijg je niet altijd. Wij noemen een klant alleen bij naam als die dat goed vindt, en vertellen dan wel wat voor bedrijf het is en wie er gemaild werd.": {
+"en": "A good answer is about the recipient and the offer. You will not always get a name. We only name a client if they agree to it, and otherwise we do tell you what kind of company it is and who was emailed."
+},
+"Wat denken jullie dat wij doen?": {
+"en": "What do you think we do?"
+},
+"Laat het bureau dit in twee zinnen zeggen. Je hoort meteen of iemand je site heeft gelezen.": {
+"en": "Have the agency say it in two sentences. You will hear straight away whether someone has read your website."
+},
+"Wie zou je bij mijn klanten als eerste mailen?": {
+"en": "Who would you email first at my clients?"
+},
+"Hier merk je of er over je markt is nagedacht. Een functie met een reden erbij is een beter teken dan de opmerking dat ze jouw branche goed kennen.": {
+"en": "This is where you notice whether someone has thought about your market. A job title with a reason is a better sign than the remark that they know your industry well."
+},
+"Stel ze ons gerust in de fitcheck. Weten we iets niet over je vak, dan zeggen we dat en vragen we door.": {
+"en": "Feel free to ask us these in the fit check. If there is something we do not know about your trade, we will say so and ask further."
+},
+"Moet een leadgeneratiebureau mijn branche kennen?": {
+"en": "Does a lead generation agency need to know my industry?"
+},
+"Dat helpt, en het is zelden doorslaggevend. Het bureau moet vooral weten hoe je jouw klanten bereikt. De kennis van je vak komt van jou, en jij keurt de teksten goed.": {
+"en": "It helps, and it is rarely decisive. Above all, the agency needs to know how to reach your clients. The knowledge of your trade comes from you, and you approve the copy."
+},
+"In welke branches heeft Link2Leads campagnes gedraaid?": {
+"en": "In which industries has Link2Leads run campaigns?"
+},
+"Op de homepage staan acht cases, onder meer in software, isolatie, de bouw, zorgopleidingen en social return. Bij elke case staan de cijfers.": {
+"en": "The homepage shows eight cases, including software, insulation, construction, healthcare training and social return. Each case comes with its figures."
+},
+"Kunnen jullie een vergelijkbare klant bij naam noemen?": {
+"en": "Can you name a comparable client?"
+},
+"Als die klant dat goed vindt wel. Anders vertellen we wat voor bedrijf het is, wie we mailden en wat eruit kwam.": {
+"en": "Yes, if that client agrees to it. Otherwise we tell you what kind of company it is, who we emailed and what came out of it."
+},
+"Wie zorgt dat de mails klinken als ons vak?": {
+"en": "Who makes sure the emails sound like our trade?"
+},
+"Dat doen we samen. Wij schrijven op basis van wat je ons in de onboarding vertelt. Jij leest alles na en keurt het goed voordat de campagne live gaat.": {
+"en": "We do that together. We write based on what you tell us during onboarding. You read everything and approve it before the campaign goes live."
+},
+"Is er een markt waarvoor jullie nee zeggen?": {
+"en": "Is there a market you say no to?"
+},
+"Ja. Is je doelgroep kleiner dan ongeveer 1.000 bedrijven, dan raden we koude e-mail af. Dat hoor je in de fitcheck.": {
+"en": "Yes. If your target group is smaller than around 1,000 companies, we advise against cold email. We will tell you that in the fit check."
+},
+"Wil je horen hoe wij naar jouw markt kijken?": {
+"en": "Would you like to hear how we look at your market?"
+},
+"In de gratis fitcheck van 30 minuten vertellen we wie we bij jouw klanten zouden mailen en waarom. Past koude e-mail niet bij je markt, dan hoor je dat ook.": {
+"en": "In the free 30-minute fit check we tell you who we would email at your clients and why. If cold email does not suit your market, we will tell you that too."
+},
+"Wat een vergelijkbare klant je wel en niet vertelt, hoe wij een nieuwe markt leren kennen en welke vragen je een bureau kunt stellen.": {
+"en": "What a comparable client does and does not tell you, how we get to know a new market and which questions you can ask an agency."
 }
 };

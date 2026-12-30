@@ -1,3 +1,8 @@
+**30 december 2026: nieuw kennisartikel**
+- Nieuw: `/kennis/ervaring-in-mijn-branche` (Hebben jullie ervaring in mijn branche?). Zelfde sjabloon als de andere kennisartikelen. De vraag kwam deze week terug op een eigen campagnemail. Alleen cijfers die al op de site staan, geen namen.
+- `kennis.html`: kaart vooraan en item in het ItemList-schema. `sitemap.xml`, `llms.txt` en `llms-full.txt` bijgewerkt.
+- Engels in `assets/i18n/l2l-i18n-data.js`, deze pagina's en `/kennis` op `l2l-i18n.js?v=124`.
+
 **29 december 2026: drie artikelen versterkt op basis van Search Console, en belregels gecorrigeerd**
 - `kennis/mag-koude-email-nederland.html` (best gelezen artikel, rond plek 10): titel en kop op "koude acquisitie per e-mail", tabel met wat mag per e-mail en telefoon. Belregels gecorrigeerd: ze gelden volgens de ACM ook voor zzp'ers en vof's. Zelfde correctie in `cold-email-bureaus-nederland.html` en `kennis/wat-kost-b2b-leadgeneratie.html`.
 - `kennis/sales-uitbesteden.html`: titel, prijstabel en stuk "Wanneer kun je sales uitbesteden?".
